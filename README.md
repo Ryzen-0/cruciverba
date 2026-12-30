@@ -140,4 +140,4 @@ coperta da almeno una parola.
 ## Requisiti
 
 - Nessun dipendenza: HTML/CSS/JS vanilla + Python 3 stdlib (solo per il
-  generatore).
+  generatore)..
