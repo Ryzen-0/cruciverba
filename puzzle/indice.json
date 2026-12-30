@@ -69,6 +69,20 @@
       "titolo": "Final Fantasy 010",
       "sottotitolo": "Cruciverba a tema Final Fantasy",
       "difficolta": "Alto"
+    },
+    {
+      "id": "011-readyplayer",
+      "file": "011-readyplayer.json",
+      "titolo": "Ready Player One 011",
+      "sottotitolo": "Cruciverba a tema Ready Player One e Two",
+      "difficolta": "Alto"
+    },
+    {
+      "id": "012-readyplayer",
+      "file": "012-readyplayer.json",
+      "titolo": "Ready Player One 012",
+      "sottotitolo": "Cruciverba a tema Ready Player One e Two",
+      "difficolta": "Alto"
     }
   ]
 }

@@ -1,0 +1,736 @@
+{
+  "id": "011-readyplayer",
+  "titolo": "Ready Player One 011",
+  "sottotitolo": "Cruciverba a tema Ready Player One e Two",
+  "difficolta": "Alto",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2026-12-30",
+  "griglia": {
+    "righe": 17,
+    "colonne": 17,
+    "caselleNere": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        2,
+        12
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        14
+      ],
+      [
+        4,
+        15
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        6,
+        15
+      ],
+      [
+        6,
+        16
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        7,
+        14
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        7,
+        16
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        8,
+        16
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        10,
+        7
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        9
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        7
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        9
+      ],
+      [
+        13,
+        10
+      ],
+      [
+        13,
+        11
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        14,
+        11
+      ],
+      [
+        14,
+        13
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        15,
+        3
+      ],
+      [
+        15,
+        4
+      ],
+      [
+        15,
+        5
+      ],
+      [
+        15,
+        7
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        15,
+        9
+      ],
+      [
+        15,
+        10
+      ],
+      [
+        15,
+        11
+      ],
+      [
+        15,
+        13
+      ],
+      [
+        15,
+        15
+      ],
+      [
+        16,
+        6
+      ],
+      [
+        16,
+        7
+      ],
+      [
+        16,
+        16
+      ]
+    ]
+  },
+  "soluzione": [
+    "...CREDITI...C..S",
+    "..M...A...VINAYAK",
+    "GREGARIOUS...B..Y",
+    "U.T...T..PARZIVAL",
+    "N.A...O..I...N..A",
+    "D.V.A..ACERERAK.R",
+    "A.E.R....L...T...",
+    "M.R.COLUMBUS.O...",
+    "..S.H....E..O.A..",
+    "C.OHIO.ZORK.LUDUS",
+    "H...V.W..G..O.V.H",
+    "IOI.I.U.....G.E.E",
+    "P..DORKSLAYER.N.R",
+    "T.W...O.....A.T.M",
+    "U.ALMANACCO.M.U.E",
+    "N.D...G.....M.R.R",
+    "EVELYN..WARGAMES."
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 3,
+      "testo": "La valuta virtuale del gioco"
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 6,
+      "testo": "Il gunter appassionato di samurai, ucciso dai mercenari aziendali, il cui vero nome era Toshiro"
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 13,
+      "testo": "Il mobile arcade da collezione"
+    },
+    {
+      "numero": 4,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 16,
+      "testo": "Nome di battesimo della gunter dal nome in codice con lo zero, nota anche come Lo"
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 2,
+      "testo": "L'universo digitale condiviso al centro di entrambi i romanzi"
+    },
+    {
+      "numero": 6,
+      "direzione": "orizzontale",
+      "riga": 1,
+      "colonna": 10,
+      "testo": "Cognome della cantante indiana legata sentimentalmente ad Aech"
+    },
+    {
+      "numero": 7,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 0,
+      "testo": "Il primo nome della Simulation Systems, l'azienda fondata dal creatore"
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 0,
+      "testo": "Il robot gigante dello scontro finale"
+    },
+    {
+      "numero": 8,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 9,
+      "testo": "Il regista dell'adattamento cinematografico del 2018"
+    },
+    {
+      "numero": 9,
+      "direzione": "orizzontale",
+      "riga": 3,
+      "colonna": 9,
+      "testo": "L'avatar usato da Wade, dedicato al cavaliere del Santo Graal"
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 4,
+      "testo": "La raccolta di memorie del creatore"
+    },
+    {
+      "numero": 11,
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 7,
+      "testo": "L'intelligenza artificiale che difende la chiave di rame dentro la Tomb of Horrors"
+    },
+    {
+      "numero": 12,
+      "direzione": "orizzontale",
+      "riga": 7,
+      "colonna": 4,
+      "testo": "La città dell'Ohio con sede delle due grandi multinazionali del settore"
+    },
+    {
+      "numero": 13,
+      "direzione": "verticale",
+      "riga": 8,
+      "colonna": 12,
+      "testo": "La proiezione tridimensionale"
+    },
+    {
+      "numero": 14,
+      "direzione": "verticale",
+      "riga": 8,
+      "colonna": 14,
+      "testo": "Il classico per console a 8 bit che contiene il primo uovo di Pasqua della storia"
+    },
+    {
+      "numero": 15,
+      "direzione": "verticale",
+      "riga": 9,
+      "colonna": 0,
+      "testo": "La musica sintetica a otto bit"
+    },
+    {
+      "numero": 16,
+      "direzione": "orizzontale",
+      "riga": 9,
+      "colonna": 2,
+      "testo": "Lo stato americano che ospita la città sede delle due società rivali"
+    },
+    {
+      "numero": 17,
+      "direzione": "orizzontale",
+      "riga": 9,
+      "colonna": 7,
+      "testo": "Il gioco testuale che vale la chiave di giada a chi lo completa"
+    },
+    {
+      "numero": 18,
+      "direzione": "orizzontale",
+      "riga": 9,
+      "colonna": 12,
+      "testo": "Il pianeta virtuale che ospita la scuola online e la Tomb of Horrors"
+    },
+    {
+      "numero": 19,
+      "direzione": "verticale",
+      "riga": 9,
+      "colonna": 16,
+      "testo": "La cittadina delle commedie adolescenziali anni Ottanta che ispira uno dei mondi della seconda caccia"
+    },
+    {
+      "numero": 20,
+      "direzione": "verticale",
+      "riga": 10,
+      "colonna": 6,
+      "testo": "Compagno di squadra di L0hengrin nel gruppo che dà la caccia all'arma contro Anorak"
+    },
+    {
+      "numero": 21,
+      "direzione": "orizzontale",
+      "riga": 11,
+      "colonna": 0,
+      "testo": "La multinazionale delle telecomunicazioni che vuole controllare il metaverso (sigla)"
+    },
+    {
+      "numero": 22,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 3,
+      "testo": "La leggendaria spada capace di distruggere l'avatar corrotto del creatore"
+    },
+    {
+      "numero": 23,
+      "direzione": "verticale",
+      "riga": 13,
+      "colonna": 2,
+      "testo": "Il protagonista orfano che vive in un accampamento roulotte nei paraggi di Oklahoma City"
+    },
+    {
+      "numero": 24,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 2,
+      "testo": "La guida cartacea ai segreti"
+    },
+    {
+      "numero": 25,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 0,
+      "testo": "Nome di battesimo della nonna materna di Art3mis, legata alle sue riserve sull'interfaccia neurale"
+    },
+    {
+      "numero": 26,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 8,
+      "testo": "Il film del 1983 la cui interpretazione apre il primo varco"
+    }
+  ]
+}
