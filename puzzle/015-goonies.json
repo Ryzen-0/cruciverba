@@ -1,0 +1,746 @@
+{
+  "id": "015-goonies",
+  "titolo": "I Goonies 015",
+  "sottotitolo": "Cruciverba a tema Goonies",
+  "difficolta": "Alto",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2026-12-30",
+  "griglia": {
+    "righe": 17,
+    "colonne": 17,
+    "caselleNere": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        4,
+        15
+      ],
+      [
+        5,
+        16
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        6,
+        15
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        12,
+        8
+      ],
+      [
+        12,
+        9
+      ],
+      [
+        12,
+        10
+      ],
+      [
+        12,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        5
+      ],
+      [
+        14,
+        6
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        14,
+        11
+      ],
+      [
+        14,
+        12
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        15,
+        2
+      ],
+      [
+        15,
+        3
+      ],
+      [
+        15,
+        4
+      ],
+      [
+        15,
+        5
+      ],
+      [
+        15,
+        6
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        15,
+        9
+      ],
+      [
+        15,
+        10
+      ],
+      [
+        15,
+        11
+      ],
+      [
+        15,
+        12
+      ],
+      [
+        15,
+        13
+      ],
+      [
+        15,
+        15
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        16,
+        11
+      ]
+    ]
+  },
+  "soluzione": [
+    "........GIOIELLI.",
+    "SECCHIO.A.......W",
+    "....A...N..AGATHA",
+    "..P.Y...C.....I.N",
+    "..N.S.B.I...F.M.G",
+    "CHESTERCOPPERPOT.",
+    "Y.U.A.A.....U.N.C",
+    "N.M.C.N.SCOGLIERA",
+    "D.A.K.D..O..L...N",
+    "I.T.R..B.H.BABY.N",
+    "L.I.O.MIKEY.T...O",
+    "A.C.C..L.N.GOLF.N",
+    "U.I.K..A....R...B",
+    "P....DINAMITE.F.E",
+    "ELGIN..C.....DATA",
+    "R......I......R.C",
+    "..CONTRATTO.SLOTH"
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 8,
+      "testo": "Le gemme preziose e le perle contenute nello scrigno finale sul ponte della nave"
+    },
+    {
+      "numero": 1,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 8,
+      "testo": "Il rampino automatico lanciato dall'inventore per salvarsi dalle cadute"
+    },
+    {
+      "numero": 2,
+      "direzione": "orizzontale",
+      "riga": 1,
+      "colonna": 0,
+      "testo": "Il recipiente legato alla corda del pozzo su cui i ragazzi si aggrappano per tentare la risalita"
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 4,
+      "testo": "Il grande faraglione visibile sullo sfondo di alcune riprese sulla costa."
+    },
+    {
+      "numero": 4,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 16,
+      "testo": "Il cognome del giovane inventore appassionato di gadget."
+    },
+    {
+      "numero": 5,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 11,
+      "testo": "Il nome proprio della capobanda che i figli chiamano Mamma."
+    },
+    {
+      "numero": 6,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 14,
+      "testo": "Il comando di governo sul ponte del galeone, accanto ai resti del capitano"
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 2,
+      "testo": "Vengono sgonfiati alla bici del fratello maggiore per impedirgli di inseguire il gruppo"
+    },
+    {
+      "numero": 8,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 6,
+      "testo": "Il fratello maggiore sportivo del protagonista, costretto a restare in casa a fare da babysitter"
+    },
+    {
+      "numero": 9,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 12,
+      "testo": "L'elettrodomestico minacciato dalla banda per estorcere la verità al ragazzo goloso"
+    },
+    {
+      "numero": 10,
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 0,
+      "testo": "L'esploratore scomparso mentre cercava il bottino del capitano; i ragazzi trovano i suoi resti."
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 0,
+      "testo": "La cantante che appare in un breve cameo e interpreta il tema principale del film."
+    },
+    {
+      "numero": 11,
+      "direzione": "verticale",
+      "riga": 6,
+      "colonna": 16,
+      "testo": "La località costiera dell'Oregon presso cui si trova Haystack Rock."
+    },
+    {
+      "numero": 12,
+      "direzione": "orizzontale",
+      "riga": 7,
+      "colonna": 8,
+      "testo": "La parete rocciosa a picco sul mare dove sbuca l'uscita segreta della caverna"
+    },
+    {
+      "numero": 13,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 9,
+      "testo": "Il cognome del ragazzo goloso che stringe amicizia con il gigante."
+    },
+    {
+      "numero": 14,
+      "direzione": "verticale",
+      "riga": 9,
+      "colonna": 7,
+      "testo": "Il meccanismo che fa scattare l'autodistruzione della grotta se si prende il tesoro sbagliato"
+    },
+    {
+      "numero": 15,
+      "direzione": "orizzontale",
+      "riga": 9,
+      "colonna": 11,
+      "testo": "La prima parte del nome dello snack «Ruth» usato per conquistare il gigante"
+    },
+    {
+      "numero": 16,
+      "direzione": "orizzontale",
+      "riga": 10,
+      "colonna": 6,
+      "testo": "Il giovane protagonista con l'apparecchio ai denti e l'inalatore, guida del gruppo"
+    },
+    {
+      "numero": 17,
+      "direzione": "orizzontale",
+      "riga": 11,
+      "colonna": 11,
+      "testo": "Lo sport elitario legato al progetto del campo che rischia di distruggere le case"
+    },
+    {
+      "numero": 18,
+      "direzione": "orizzontale",
+      "riga": 13,
+      "colonna": 5,
+      "testo": "L'esplosivo usato per far saltare i massi o liberare il passaggio nel finale"
+    },
+    {
+      "numero": 19,
+      "direzione": "verticale",
+      "riga": 13,
+      "colonna": 14,
+      "testo": "La costruzione costiera in rovina usata come punto di riferimento per l'allineamento"
+    },
+    {
+      "numero": 20,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 0,
+      "testo": "Il nome del ricco imprenditore, padre del ragazzo che corteggia Andy."
+    },
+    {
+      "numero": 21,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 13,
+      "testo": "L'inventore del gruppo, sempre armato di gadget geniali e spesso difettosi"
+    },
+    {
+      "numero": 22,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 2,
+      "testo": "Il documento che il padre del protagonista sta per firmare per cedere la casa."
+    },
+    {
+      "numero": 23,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 12,
+      "testo": "Il gigante dal cuore d'oro legato con le catene, che salva i ragazzi nel finale"
+    }
+  ]
+}

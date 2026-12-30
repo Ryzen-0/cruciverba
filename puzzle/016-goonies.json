@@ -1,0 +1,735 @@
+{
+  "id": "016-goonies",
+  "titolo": "I Goonies 016",
+  "sottotitolo": "Cruciverba a tema Goonies",
+  "difficolta": "Alto",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2026-12-30",
+  "griglia": {
+    "righe": 17,
+    "colonne": 17,
+    "caselleNere": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        6,
+        15
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        7,
+        14
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        7,
+        16
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        9,
+        16
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        9
+      ],
+      [
+        12,
+        7
+      ],
+      [
+        12,
+        8
+      ],
+      [
+        12,
+        9
+      ],
+      [
+        12,
+        10
+      ],
+      [
+        12,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        13,
+        6
+      ],
+      [
+        14,
+        0
+      ],
+      [
+        14,
+        2
+      ],
+      [
+        14,
+        4
+      ],
+      [
+        14,
+        6
+      ],
+      [
+        14,
+        7
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        14,
+        11
+      ],
+      [
+        14,
+        12
+      ],
+      [
+        14,
+        13
+      ],
+      [
+        14,
+        14
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        15,
+        2
+      ],
+      [
+        15,
+        9
+      ],
+      [
+        15,
+        10
+      ],
+      [
+        15,
+        11
+      ],
+      [
+        15,
+        12
+      ],
+      [
+        15,
+        13
+      ],
+      [
+        15,
+        14
+      ],
+      [
+        15,
+        15
+      ],
+      [
+        16,
+        4
+      ],
+      [
+        16,
+        5
+      ],
+      [
+        16,
+        6
+      ],
+      [
+        16,
+        7
+      ],
+      [
+        16,
+        8
+      ],
+      [
+        16,
+        9
+      ]
+    ]
+  },
+  "soluzione": [
+    "ORBO.CYNDILAUPER.",
+    "..I..H..........T",
+    "SACCHETTO.GALEONE",
+    "P.I..S..........S",
+    "I.C..TUBI.SECCHIO",
+    "E.L..E.I.W..A...R",
+    "L.E.FRULLATORE..O",
+    "B.T..C.A.N..M....",
+    "E.T..O.N.GIOIELLI",
+    "R.A..P.C....C....",
+    "G..R.P.I....H...A",
+    ".P.O.E.A..FRANCIS",
+    "CINTURA.....E...T",
+    ".O.E.P.WILLYLORBO",
+    ".V.L.O..........R",
+    ".R.LOTNEY.......I",
+    "JAKE......CAVERNA"
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 0,
+      "testo": "L'appellativo con cui è noto nella versione italiana il leggendario pirata del Seicento"
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 2,
+      "testo": "Il mezzo a due ruote usato dal gruppo per raggiungere il locale sulla costa"
+    },
+    {
+      "numero": 3,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 5,
+      "testo": "La cantante che appare in un breve cameo e interpreta il tema principale del film."
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 5,
+      "testo": "L'esploratore scomparso mentre cercava il bottino del capitano; i ragazzi trovano i suoi resti."
+    },
+    {
+      "numero": 4,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 16,
+      "testo": "Il ricco bottino nascosto nella grotta marina e cercato dai ragazzi."
+    },
+    {
+      "numero": 5,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 0,
+      "testo": "L'involucro delle biglie in cui vengono custoditi i diamanti nel finale"
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 0,
+      "testo": "L'autore del soggetto e produttore del film."
+    },
+    {
+      "numero": 6,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 10,
+      "testo": "L'imponente nave pirata nascosta nella grotta sotterranea alla fine del percorso"
+    },
+    {
+      "numero": 7,
+      "direzione": "orizzontale",
+      "riga": 4,
+      "colonna": 5,
+      "testo": "I condotti metallici su cui i ragazzi battono per chiedere aiuto dal sottosuolo"
+    },
+    {
+      "numero": 8,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 7,
+      "testo": "Il meccanismo che fa scattare l'autodistruzione della grotta se si prende il tesoro sbagliato"
+    },
+    {
+      "numero": 9,
+      "direzione": "orizzontale",
+      "riga": 4,
+      "colonna": 10,
+      "testo": "Il recipiente legato alla corda del pozzo su cui i ragazzi si aggrappano per tentare la risalita"
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 12,
+      "testo": "Il cognome della cheerleader che si unisce alla spedizione."
+    },
+    {
+      "numero": 11,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 9,
+      "testo": "Il cognome del giovane inventore appassionato di gadget."
+    },
+    {
+      "numero": 12,
+      "direzione": "orizzontale",
+      "riga": 6,
+      "colonna": 4,
+      "testo": "L'elettrodomestico minacciato dalla banda per estorcere la verità al ragazzo goloso"
+    },
+    {
+      "numero": 13,
+      "direzione": "orizzontale",
+      "riga": 8,
+      "colonna": 9,
+      "testo": "Le gemme preziose e le perle contenute nello scrigno finale sul ponte della nave"
+    },
+    {
+      "numero": 14,
+      "direzione": "verticale",
+      "riga": 10,
+      "colonna": 3,
+      "testo": "Gli accessori laterali sulla piccola bici rosa usata dal fratello maggiore per inseguire i ragazzi"
+    },
+    {
+      "numero": 15,
+      "direzione": "verticale",
+      "riga": 10,
+      "colonna": 16,
+      "testo": "La cittadina costiera dell'Oregon in cui vivono i ragazzi e da cui parte l'avventura"
+    },
+    {
+      "numero": 16,
+      "direzione": "verticale",
+      "riga": 11,
+      "colonna": 1,
+      "testo": "Il mostro marino citato nella scena finale della versione tagliata ma ricordato dal gruppo"
+    },
+    {
+      "numero": 17,
+      "direzione": "orizzontale",
+      "riga": 11,
+      "colonna": 10,
+      "testo": "Il figlio della banda con il parrucchino, spesso preso in giro dal fratello"
+    },
+    {
+      "numero": 18,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 0,
+      "testo": "L'accessorio da cui il ragazzo inventore tira fuori il gancio o la fionda automatica"
+    },
+    {
+      "numero": 19,
+      "direzione": "orizzontale",
+      "riga": 13,
+      "colonna": 7,
+      "testo": "Il nome completo con cui è conosciuto il capitano pirata a cui appartiene il galeone."
+    },
+    {
+      "numero": 20,
+      "direzione": "orizzontale",
+      "riga": 15,
+      "colonna": 3,
+      "testo": "Il nome di battesimo del gigante prigioniero, fratello dei due criminali."
+    },
+    {
+      "numero": 21,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 0,
+      "testo": "Il figlio della banda di criminali che ama cantare l'opera lirica durante gli inseguimenti"
+    },
+    {
+      "numero": 22,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 10,
+      "testo": "L'ampia grotta sotterranea invasa dall'acqua dove si nasconde il tesoro"
+    }
+  ]
+}

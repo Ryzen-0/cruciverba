@@ -97,6 +97,20 @@
       "titolo": "Ritorno al Futuro 014",
       "sottotitolo": "Cruciverba a tema Ritorno al Futuro",
       "difficolta": "Alto"
+    },
+    {
+      "id": "015-goonies",
+      "file": "015-goonies.json",
+      "titolo": "I Goonies 015",
+      "sottotitolo": "Cruciverba a tema Goonies",
+      "difficolta": "Alto"
+    },
+    {
+      "id": "016-goonies",
+      "file": "016-goonies.json",
+      "titolo": "I Goonies 016",
+      "sottotitolo": "Cruciverba a tema Goonies",
+      "difficolta": "Alto"
     }
   ]
 }
