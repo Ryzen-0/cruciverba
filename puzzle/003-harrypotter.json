@@ -1,0 +1,424 @@
+{
+  "id": "003-harrypotter",
+  "titolo": "Harry Potter 003",
+  "sottotitolo": "Cruciverba a tema Harry Potter",
+  "difficolta": "Alto",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2026-12-29",
+  "griglia": {
+    "righe": 13,
+    "colonne": 13,
+    "caselleNere": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        7
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        9
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        12,
+        0
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        12,
+        11
+      ]
+    ]
+  },
+  "soluzione": [
+    "....STREGA..Q",
+    "KRUM.A......I",
+    "...E.R..F...L",
+    "GRATTASTINCHI",
+    "R..R.N..R.A.N",
+    "I.NOTTETEMPO.",
+    "M..P.A..B.I..",
+    "M.COLLOPORTUS",
+    "S..L.L..L.A.I",
+    "O..V.E..T.N.R",
+    "N..E.G...DONI",
+    ".AUROR......U",
+    "...E.ARTHUR.S"
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 4,
+      "testo": "Donna dotata di poteri magici"
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 5,
+      "testo": "Costringe a ballare freneticamente"
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 12,
+      "testo": "La creatura pacifica capace di riconoscere chi ha il cuore puro"
+    },
+    {
+      "numero": 4,
+      "direzione": "orizzontale",
+      "riga": 1,
+      "colonna": 0,
+      "testo": "Viktor, celebre Cercatore bulgaro e campione di Durmstrang al Torneo Tremaghi"
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 3,
+      "testo": "La rete di camini collegati che consente ai maghi di spostarsi o comunicare a distanza."
+    },
+    {
+      "numero": 6,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 8,
+      "testo": "Scopa velocissima di punta"
+    },
+    {
+      "numero": 7,
+      "direzione": "orizzontale",
+      "riga": 3,
+      "colonna": 0,
+      "testo": "Il gatto dal pelo fulvo e dal muso schiacciato di Hermione, in realtà incrocio tra un gatto e un Kneazle."
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 0,
+      "testo": "Il cacciatore di taglie incaricato di dare la caccia a Newt e alle creature che protegge."
+    },
+    {
+      "numero": 8,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 10,
+      "testo": "Guida la squadra e sceglie le tattiche di gioco"
+    },
+    {
+      "numero": 9,
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 2,
+      "testo": "L'autobus notturno viola a tre piani per maghi in difficoltà"
+    },
+    {
+      "numero": 10,
+      "direzione": "orizzontale",
+      "riga": 7,
+      "colonna": 2,
+      "testo": "Sigilla magicamente porte e accessi"
+    },
+    {
+      "numero": 11,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 12,
+      "testo": "Il padrino di Harry, fuggito da Azkaban e membro dei Malandrini"
+    },
+    {
+      "numero": 12,
+      "direzione": "orizzontale",
+      "riga": 10,
+      "colonna": 9,
+      "testo": "Le tre Reliquie della Morte: Bacchetta, Pietra e Mantello"
+    },
+    {
+      "numero": 13,
+      "direzione": "orizzontale",
+      "riga": 11,
+      "colonna": 1,
+      "testo": "I cacciatori di maghi oscuri al servizio del Ministero"
+    },
+    {
+      "numero": 14,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 5,
+      "testo": "Il patriarca dei Weasley, appassionato di oggetti babbani"
+    }
+  ]
+}

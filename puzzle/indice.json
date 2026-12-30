@@ -1,0 +1,74 @@
+{
+  "puzzle": [
+    {
+      "id": "001-harrypotter",
+      "file": "001-harrypotter.json",
+      "titolo": "Harry Potter 001",
+      "sottotitolo": "Cruciverba a tema Harry Potter",
+      "difficolta": "Alto"
+    },
+    {
+      "id": "002-harrypotter",
+      "file": "002-harrypotter.json",
+      "titolo": "Harry Potter 002",
+      "sottotitolo": "Cruciverba a tema Harry Potter",
+      "difficolta": "Alto"
+    },
+    {
+      "id": "003-harrypotter",
+      "file": "003-harrypotter.json",
+      "titolo": "Harry Potter 003",
+      "sottotitolo": "Cruciverba a tema Harry Potter",
+      "difficolta": "Alto"
+    },
+    {
+      "id": "004-signoreanelli",
+      "file": "004-signoreanelli.json",
+      "titolo": "Signore degli Anelli 004",
+      "sottotitolo": "Cruciverba a tema Signore degli Anelli",
+      "difficolta": "Medio"
+    },
+    {
+      "id": "005-harrypotter",
+      "file": "005-harrypotter.json",
+      "titolo": "Harry Potter 005",
+      "sottotitolo": "Cruciverba a tema Harry Potter",
+      "difficolta": "Alto"
+    },
+    {
+      "id": "006-ralphspaccatutto",
+      "file": "006-ralphspaccatutto.json",
+      "titolo": "Ralph Spaccatutto 006",
+      "sottotitolo": "Cruciverba a tema Ralph Spaccatutto",
+      "difficolta": "Alto"
+    },
+    {
+      "id": "007-streetfighter",
+      "file": "007-streetfighter.json",
+      "titolo": "Street Fighter 007",
+      "sottotitolo": "Cruciverba a tema Street Fighter",
+      "difficolta": "Alto"
+    },
+    {
+      "id": "008-warcraft",
+      "file": "008-warcraft.json",
+      "titolo": "World of Warcraft 008",
+      "sottotitolo": "Cruciverba a tema Warcraft",
+      "difficolta": "Alto"
+    },
+    {
+      "id": "009-retrogaming",
+      "file": "009-retrogaming.json",
+      "titolo": "Retrogaming 009",
+      "sottotitolo": "Cruciverba a tema Warcraft",
+      "difficolta": "Alto"
+    },
+    {
+      "id": "010-finalfantasy",
+      "file": "010-finalfantasy.json",
+      "titolo": "Final Fantasy 010",
+      "sottotitolo": "Cruciverba a tema Final Fantasy",
+      "difficolta": "Alto"
+    }
+  ]
+}

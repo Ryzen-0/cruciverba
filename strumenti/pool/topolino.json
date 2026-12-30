@@ -1,0 +1,346 @@
+{
+  "tema": "Topolino",
+  "descrizione": "Personaggi, luoghi, organizzazioni, oggetti, saghe e pubblicazioni del fumetto Disney italiano, con particolare attenzione agli universi di Topolino, Paperino, Paperone e Paperinik. Le definizioni non contengono la soluzione.",
+  "parole": [
+    {
+      "parola": "TOPOLINO",
+      "definizione": "Il celebre topo detective che collabora spesso con il commissario della sua città."
+    },
+    {
+      "parola": "MINNI",
+      "definizione": "La fidanzata del celebre detective, elegante e intraprendente, amica di Clarabella."
+    },
+    {
+      "parola": "PLUTO",
+      "definizione": "Il cane fedele e pasticcione che accompagna il topo nelle sue avventure."
+    },
+    {
+      "parola": "PIPPO",
+      "definizione": "L'amico dinoccolato del detective, famoso per i ragionamenti imprevedibili."
+    },
+    {
+      "parola": "ORAZIO",
+      "definizione": "Il cavallo antropomorfo amico del gruppo, spesso impegnato in lavori da meccanico."
+    },
+    {
+      "parola": "CLARABELLA",
+      "definizione": "La mucca amica di Minni e compagna di Orazio."
+    },
+    {
+      "parola": "BASETTONI",
+      "definizione": "Il commissario di polizia che affida spesso indagini delicate al suo amico detective."
+    },
+    {
+      "parola": "MANETTA",
+      "definizione": "L'ispettore che affianca il commissario nelle indagini della polizia cittadina."
+    },
+    {
+      "parola": "MACCHIANERA",
+      "definizione": "Il criminale misterioso che firma i propri colpi con una macchia d'inchiostro."
+    },
+    {
+      "parola": "GAMBADILEGNO",
+      "definizione": "Il malvivente dalla protesi alla gamba, nemico ricorrente del detective."
+    },
+    {
+      "parola": "TRUDY",
+      "definizione": "La compagna del celebre bandito, spesso coinvolta nei suoi piani."
+    },
+    {
+      "parola": "TOPESIO",
+      "definizione": "Il gatto criminale che in alcune storie si scontra con il detective."
+    },
+    {
+      "parola": "MORTIMER",
+      "definizione": "Il rivale vanitoso che cerca di conquistare la fidanzata del topo."
+    },
+    {
+      "parola": "ETABETA",
+      "definizione": "L'eccentrico visitatore proveniente dal futuro, con un gonnellino pieno di oggetti sorprendenti."
+    },
+    {
+      "parola": "INDIANAPIPPS",
+      "definizione": "L'archeologo avventuroso, parodia dei celebri esploratori cinematografici, ghiotto di liquirizie."
+    },
+    {
+      "parola": "EURASIATOST",
+      "definizione": "La giovane archeologa che accompagna il detective in avventure legate a civiltà misteriose."
+    },
+    {
+      "parola": "ZAPOTEC",
+      "definizione": "Il professore che custodisce una macchina capace di condurre i protagonisti in epoche lontane."
+    },
+    {
+      "parola": "MARLIN",
+      "definizione": "Lo scienziato che ha ideato il dispositivo temporale nascosto nei sotterranei del museo."
+    },
+    {
+      "parola": "ATOMINOBIPBIP",
+      "definizione": "La piccola creatura azzurra proveniente dalla Dimensione Delta, dotata di poteri straordinari."
+    },
+    {
+      "parola": "ENIGM",
+      "definizione": "Lo scienziato della Dimensione Delta che ha dato origine a una delle più sorprendenti creature alleate del topo."
+    },
+    {
+      "parola": "PAPERINO",
+      "definizione": "Il papero vestito alla marinara, noto per la sfortuna e il carattere irascibile."
+    },
+    {
+      "parola": "PAPERONDEPAPERONI",
+      "definizione": "Il ricchissimo magnate scozzese che vive in una cassaforte sulla collina di Paperopoli."
+    },
+    {
+      "parola": "PAPERINA",
+      "definizione": "La fidanzata del papero con la casacca da marinaio, appassionata di moda e vita mondana."
+    },
+    {
+      "parola": "QUI",
+      "definizione": "Uno dei tre nipotini, solitamente riconoscibile dal berretto blu."
+    },
+    {
+      "parola": "QUO",
+      "definizione": "Uno dei tre fratellini, solitamente riconoscibile dal berretto rosso."
+    },
+    {
+      "parola": "QUA",
+      "definizione": "Il terzo dei nipotini, solitamente riconoscibile dal berretto verde."
+    },
+    {
+      "parola": "GASTONE",
+      "definizione": "Il cugino dalla fortuna sfacciata che manda su tutte le furie il papero più sfortunato."
+    },
+    {
+      "parola": "PAPEROGA",
+      "definizione": "Il cugino stralunato che si appassiona a mode improbabili e trascina gli altri in disastri."
+    },
+    {
+      "parola": "PICODEPAPERIS",
+      "definizione": "Il parente sapientissimo dei paperi, consultato per le sue conoscenze enciclopediche."
+    },
+    {
+      "parola": "PAPERINOPAPEROTTO",
+      "definizione": "La versione infantile del papero marinaio, protagonista di storie ambientate in campagna."
+    },
+    {
+      "parola": "PAPERETTAYEYE",
+      "definizione": "La nipote di Doretta Doremì, adolescente vivace con la passione per la musica e il giornalismo."
+    },
+    {
+      "parola": "NONNAPAPERA",
+      "definizione": "La padrona della fattoria di campagna, famosa per le sue torte e la sua ospitalità."
+    },
+    {
+      "parola": "CICCIO",
+      "definizione": "Il parente pigro e vorace che trascorre molto tempo alla fattoria di campagna."
+    },
+    {
+      "parola": "ARCHIMEDEPITAGORICO",
+      "definizione": "L'inventore di Paperopoli, sempre pronto a costruire marchingegni per amici e concittadini."
+    },
+    {
+      "parola": "EDI",
+      "definizione": "Il piccolo robot a forma di lampadina che aiuta l'inventore nel suo laboratorio."
+    },
+    {
+      "parola": "ROCKERDUCK",
+      "definizione": "Il miliardario rivale che rosicchia il cappello quando perde una sfida d'affari."
+    },
+    {
+      "parola": "CUORDIPIETRAFAMEDORO",
+      "definizione": "Il magnate sudafricano che contende al ricco scozzese il primato della ricchezza."
+    },
+    {
+      "parola": "BRIGITTA",
+      "definizione": "La papera intraprendente che tenta da anni di conquistare il cuore del miliardario."
+    },
+    {
+      "parola": "FILOSGANGA",
+      "definizione": "L'imprenditore pasticcione che avvia spesso attività commerciali insieme a una socia intraprendente."
+    },
+    {
+      "parola": "BATTISTA",
+      "definizione": "Il maggiordomo fedele che si occupa della residenza e delle necessità del suo principale."
+    },
+    {
+      "parola": "MISSPAPERETT",
+      "definizione": "La segretaria diligente che gestisce appuntamenti e incombenze nell'ufficio del magnate."
+    },
+    {
+      "parola": "AMELIA",
+      "definizione": "La strega vesuviana che cerca continuamente di sottrarre una preziosa monetina al miliardario."
+    },
+    {
+      "parola": "GENNARINO",
+      "definizione": "Il corvo parlante che accompagna la fattucchiera nelle sue incursioni."
+    },
+    {
+      "parola": "GEDEONE",
+      "definizione": "Il fratello del magnate, direttore del quotidiano cittadino Il Grillo Parlante."
+    },
+    {
+      "parola": "SGRIZZOPAPERO",
+      "definizione": "Il cugino imprevedibile e irruento che finisce spesso nelle situazioni più disastrose."
+    },
+    {
+      "parola": "DELLA",
+      "definizione": "La madre dei tre fratellini, sorella del papero dalla casacca da marinaio."
+    },
+    {
+      "parola": "MATILDA",
+      "definizione": "La sorella più mite del ricco scozzese, legata alle vicende del clan familiare."
+    },
+    {
+      "parola": "ORTENSIA",
+      "definizione": "La sorella dal carattere focoso del magnate, madre del papero marinaio."
+    },
+    {
+      "parola": "QUACKMORE",
+      "definizione": "Il padre del papero marinaio e marito di Ortensia."
+    },
+    {
+      "parola": "BANDABASSOTTI",
+      "definizione": "La famiglia di ladri che escogita continuamente piani per svaligiare la grande cassaforte."
+    },
+    {
+      "parola": "NONNOBASSOTTO",
+      "definizione": "L'anziano capobanda che dirige i tentativi di furto dei suoi parenti."
+    },
+    {
+      "parola": "GIOVANIMARMOTTE",
+      "definizione": "L'associazione scout di cui fanno parte i tre fratellini."
+    },
+    {
+      "parola": "PAPERINIK",
+      "definizione": "L'identità segreta che il papero sfortunato indossa per combattere criminali e prepotenti."
+    },
+    {
+      "parola": "PAPERINIKA",
+      "definizione": "La versione mascherata della fidanzata del papero marinaio, protagonista di alcune avventure."
+    },
+    {
+      "parola": "FANTOMIUS",
+      "definizione": "Il ladro gentiluomo degli anni Venti che ispirò la nascita di un celebre giustiziere mascherato."
+    },
+    {
+      "parola": "DOLLYPAPRIKA",
+      "definizione": "La complice e compagna del ladro gentiluomo che viveva a Villa Rosa."
+    },
+    {
+      "parola": "UNO",
+      "definizione": "L'intelligenza artificiale che controlla i sistemi della torre e assiste il vendicatore mascherato."
+    },
+    {
+      "parola": "LYLALAY",
+      "definizione": "L'androide della Tempolizia che lavora anche come giornalista televisiva a Paperopoli."
+    },
+    {
+      "parola": "XADHOOM",
+      "definizione": "La mutante proveniente da Xerba, capace di manipolare l'energia come una stella vivente."
+    },
+    {
+      "parola": "EVERETTDUCKLAIR",
+      "definizione": "Lo scienziato alieno che ha progettato la torre tecnologica e la sua intelligenza artificiale."
+    },
+    {
+      "parola": "EVRON",
+      "definizione": "Il pianeta d'origine della specie extraterrestre che minaccia la Terra."
+    },
+    {
+      "parola": "EVRONIANI",
+      "definizione": "La specie aliena che si nutre di emozioni e tenta di conquistare il nostro pianeta."
+    },
+    {
+      "parola": "PKNA",
+      "definizione": "La prima serie a fumetti che sviluppa in chiave fantascientifica le imprese del papero mascherato."
+    },
+    {
+      "parola": "PK2",
+      "definizione": "La seconda serie editoriale che prosegue le avventure futuristiche dell'eroe di Paperopoli."
+    },
+    {
+      "parola": "PKNE",
+      "definizione": "La collana che riporta in scena il personaggio in nuove avventure fantascientifiche."
+    },
+    {
+      "parola": "PAPERINIKAPPGRADE",
+      "definizione": "La testata che ha ospitato una nuova fase editoriale del giustiziere mascherato."
+    },
+    {
+      "parola": "TEMPOPOLIZIA",
+      "definizione": "L'organizzazione del futuro incaricata di impedire che il corso della storia venga alterato."
+    },
+    {
+      "parola": "MOLDROCK",
+      "definizione": "Il tiranno del pianeta Corona, avversario centrale nella saga fantascientifica."
+    },
+    {
+      "parola": "XERBA",
+      "definizione": "Il pianeta d'origine della potente alleata xerbiana del papero mascherato."
+    },
+    {
+      "parola": "PAPEROPOLI",
+      "definizione": "La città in cui si trovano la grande cassaforte, la fattoria di campagna e le abitazioni dei paperi."
+    },
+    {
+      "parola": "TOPOLINIA",
+      "definizione": "La città in cui il detective, il commissario e i loro amici affrontano misteri e criminali."
+    },
+    {
+      "parola": "CALISOTA",
+      "definizione": "Lo stato immaginario della costa occidentale americana in cui si trovano le due città dei fumetti."
+    },
+    {
+      "parola": "VILLAROSA",
+      "definizione": "La dimora storica che fungeva da rifugio per il ladro gentiluomo e la sua complice."
+    },
+    {
+      "parola": "COLLINAAMMAZZAMOTORI",
+      "definizione": "Il rilievo di Paperopoli su cui sorge la cassaforte più famosa dei fumetti."
+    },
+    {
+      "parola": "DIMENSIONEDELTA",
+      "definizione": "Il mondo scientifico e futuristico da cui proviene il piccolo alleato azzurro del detective."
+    },
+    {
+      "parola": "PACIFICUS",
+      "definizione": "Il pianeta errante governato dalla principessa che visse una tormentata storia d'amore con un papero."
+    },
+    {
+      "parola": "BAIASILENZIOSA",
+      "definizione": "I fondali sotto cui si trova il regno sottomarino legato alle avventure di una principessa."
+    },
+    {
+      "parola": "QUACKTOWN",
+      "definizione": "Il paesino vicino alla fattoria in cui si svolgono le avventure dell'alter ego infantile del papero."
+    },
+    {
+      "parola": "FATTORIACOOT",
+      "definizione": "La tenuta di campagna in cui il giovane protagonista trascorre la propria infanzia."
+    },
+    {
+      "parola": "NUMEROUNO",
+      "definizione": "La monetina che il magnate considera il cimelio più prezioso della propria storia personale."
+    },
+    {
+      "parola": "NEGRITAS",
+      "definizione": "Le celebri caramelle di liquirizia amate dall'archeologo avventuroso della famiglia dei pippidi."
+    },
+    {
+      "parola": "GIPPIPPA",
+      "definizione": "L'automobile caratteristica dell'archeologo che ama le spedizioni e i reperti antichi."
+    },
+    {
+      "parola": "LEPRIVIOLA",
+      "definizione": "La misteriosa organizzazione al centro di alcune indagini archeologiche di Eurasia."
+    },
+    {
+      "parola": "DUCKLAIRTOWER",
+      "definizione": "Il grattacielo tecnologico di Paperopoli che nasconde un piano segreto e un'intelligenza artificiale."
+    },
+    {
+      "parola": "TOPOLINOLIBRETTO",
+      "definizione": "La storica rivista tascabile italiana che pubblica le avventure a fumetti dei personaggi Disney."
+    }
+  ]
+}

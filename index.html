@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cruciverba — Natale</title>
+  <link rel="stylesheet" href="assets/stile.css?v=6">
+</head>
+<body>
+  <header>
+    <h1 id="titolo">Cruciverba</h1>
+    <p id="sottotitolo" class="sottotitolo"></p>
+    <div class="meta">
+      <span id="difficolta" class="badge"></span>
+      <span id="progresso" class="badge"></span>
+      <label class="tastiera-toggle">
+        <input type="checkbox" id="tastieraOn"> Tastiera su schermo
+      </label>
+    </div>
+  </header>
+
+  <main>
+    <section id="griglia-contenitore" aria-label="Griglia del cruciverba">
+      <div id="griglia" role="grid"></div>
+    </section>
+
+    <aside id="pannello">
+      <div id="indizio-corrente" class="indizio-corrente">
+        Seleziona una casella per iniziare
+      </div>
+
+      <div class="azioni">
+        <button id="btn-verifica" type="button">Verifica</button>
+        <button id="btn-suggerimento" type="button">Suggerimento</button>
+        <button id="btn-soluzione" type="button">Soluzione</button>
+        <button id="btn-pulisci" type="button">Pulisci</button>
+        <button id="btn-stampa" type="button" class="btn-stampa">Stampa</button>
+      </div>
+
+      <div class="liste-indizi">
+        <div class="colonna-indizi">
+          <h2>Orizzontali</h2>
+          <ol id="indizi-orizzontali"></ol>
+        </div>
+        <div class="colonna-indizi">
+          <h2>Verticali</h2>
+          <ol id="indizi-verticali"></ol>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <div id="tastiera" class="tastiera" hidden></div>
+
+  <div id="banner-completato" class="banner" hidden>
+    <div class="banner-contenuto">
+      <h2>🎉 Complimenti!</h2>
+      <p>Hai completato il cruciverba in <span id="tempo-finale"></span>.</p>
+      <button id="btn-chiudi-banner" type="button">Chiudi</button>
+    </div>
+  </div>
+
+  <script src="assets/motore.js?v=6"></script>
+</body>
+</html>

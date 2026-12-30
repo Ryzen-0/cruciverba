@@ -1,0 +1,762 @@
+{
+  "id": "010-finalfantasy",
+  "titolo": "Final Fantasy 010",
+  "sottotitolo": "Cruciverba a tema Final Fantasy",
+  "difficolta": "Alto",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2026-12-29",
+  "griglia": {
+    "righe": 17,
+    "colonne": 17,
+    "caselleNere": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        13
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        12
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        3,
+        16
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        14
+      ],
+      [
+        4,
+        16
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        5,
+        16
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        16
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        7,
+        16
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        8,
+        16
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        7
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        12,
+        7
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        10
+      ],
+      [
+        13,
+        11
+      ],
+      [
+        13,
+        12
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        14,
+        3
+      ],
+      [
+        14,
+        4
+      ],
+      [
+        14,
+        6
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        15,
+        3
+      ],
+      [
+        15,
+        4
+      ],
+      [
+        15,
+        6
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        15,
+        10
+      ],
+      [
+        15,
+        11
+      ],
+      [
+        15,
+        12
+      ],
+      [
+        15,
+        13
+      ],
+      [
+        15,
+        15
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        16,
+        10
+      ],
+      [
+        16,
+        11
+      ],
+      [
+        16,
+        12
+      ],
+      [
+        16,
+        13
+      ],
+      [
+        16,
+        14
+      ],
+      [
+        16,
+        15
+      ]
+    ]
+  },
+  "soluzione": [
+    ".....BEHEMOTH..S.",
+    "CLOUD....A...A.H.",
+    "..D..M...T.L.REIZ",
+    "L.I.CODAFENICE.V.",
+    "O.N..L...R.G.C.A.",
+    "CHOCOBO..I.H..T..",
+    "K....O.E.A.TERRA.",
+    "ELISIR.S...N..I..",
+    ".....O.NOCTIS.P..",
+    "D.M....A.R.N..L.T",
+    "E.A.....GILGAMESH",
+    "L.SEIFER.S....T.U",
+    "I.A..I..STEINER.N",
+    "TOMBERRY.A....I.D",
+    "A.U..A.U.LAGUNA.A",
+    "..N..G.N.L....D.G",
+    ".LEVIATANO......A"
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 5,
+      "testo": "L'imponente belva cornuta e muscolosa che spesso lancia Meteor morendo"
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 9,
+      "testo": "Le sfere cristalline di energia Mako usate per lanciare magie nel settimo capitolo"
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 15,
+      "testo": "L'elegante spirito d'invocazione del ghiaccio che colpisce con Polvere di Diamante"
+    },
+    {
+      "numero": 4,
+      "direzione": "orizzontale",
+      "riga": 1,
+      "colonna": 0,
+      "testo": "L'ex-SOLDATO dai capelli biondi a punta che impugna un'enorme spada nel settimo capitolo"
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 2,
+      "testo": "Il cavaliere invocabile a cavallo di Sleipnir che taglia in due i nemici con Zantetsuken"
+    },
+    {
+      "numero": 6,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 13,
+      "testo": "La versione suprema della magia che riporta in vita ripristinando tutti gli HP"
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 5,
+      "testo": "La gigantesca pianta carnivora piena di tentacoli, famosa per l'Alito Fetido"
+    },
+    {
+      "numero": 8,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 11,
+      "testo": "L'ex-soldatessa del tredicesimo capitolo armata di spada-fucile"
+    },
+    {
+      "numero": 9,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 13,
+      "testo": "La magia bianca usata per riportare in vita un alleato caduto"
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 0,
+      "testo": "Il ladro (o cacciatore di tesori) del sesto capitolo membro dei Returners"
+    },
+    {
+      "numero": 11,
+      "direzione": "orizzontale",
+      "riga": 3,
+      "colonna": 4,
+      "testo": "L'oggetto fondamentale per rianimare un compagno sconfitto in battaglia"
+    },
+    {
+      "numero": 12,
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 0,
+      "testo": "Il celebre uccello giallo piumato usato come cavalcatura in tutta la saga"
+    },
+    {
+      "numero": 13,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 14,
+      "testo": "Il celebre gioco di carte collezionabili nato nell'ottavo capitolo"
+    },
+    {
+      "numero": 14,
+      "direzione": "verticale",
+      "riga": 6,
+      "colonna": 7,
+      "testo": "L'incantesimo di magia bianca che cura quasi tutti gli status alterati"
+    },
+    {
+      "numero": 15,
+      "direzione": "orizzontale",
+      "riga": 6,
+      "colonna": 11,
+      "testo": "La giovane donna dai capelli verdi o biondi con un raro legame con gli Esper nel sesto capitolo"
+    },
+    {
+      "numero": 16,
+      "direzione": "orizzontale",
+      "riga": 7,
+      "colonna": 0,
+      "testo": "Il rarissimo oggetto che rigenera completamente HP e MP di un alleato"
+    },
+    {
+      "numero": 17,
+      "direzione": "orizzontale",
+      "riga": 8,
+      "colonna": 7,
+      "testo": "Il principe ereditario di Lucis in viaggio stradale con i suoi tre amici nel quindicesimo capitolo"
+    },
+    {
+      "numero": 18,
+      "direzione": "verticale",
+      "riga": 8,
+      "colonna": 9,
+      "testo": "L'elemento sacro che dà luce ed equilibrio ai mondi dei capitoli classici"
+    },
+    {
+      "numero": 19,
+      "direzione": "verticale",
+      "riga": 9,
+      "colonna": 0,
+      "testo": "L'amico d'infanzia di origini umili che scala il potere in Ivalice nel capitolo tattico"
+    },
+    {
+      "numero": 20,
+      "direzione": "verticale",
+      "riga": 9,
+      "colonna": 2,
+      "testo": "La lunghissima katana associata spesso al nemico del settimo capitolo o al samurai"
+    },
+    {
+      "numero": 21,
+      "direzione": "verticale",
+      "riga": 9,
+      "colonna": 16,
+      "testo": "La versione di terzo livello dell'incantesimo di tuono nella traduzione classica"
+    },
+    {
+      "numero": 22,
+      "direzione": "orizzontale",
+      "riga": 10,
+      "colonna": 8,
+      "testo": "L'eccentrico collezionista di spade leggendarie che viaggia tra le dimensioni"
+    },
+    {
+      "numero": 23,
+      "direzione": "orizzontale",
+      "riga": 11,
+      "colonna": 2,
+      "testo": "Il rivale biondo e ambizioso del Garden di Balamb, cavaliere della strega"
+    },
+    {
+      "numero": 24,
+      "direzione": "verticale",
+      "riga": 11,
+      "colonna": 5,
+      "testo": "La versione di terzo livello dell'incantesimo di fuoco nella traduzione classica"
+    },
+    {
+      "numero": 25,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 8,
+      "testo": "Il goffo ma lealissimo capitano dei Cavalieri di Plutone nel nono capitolo"
+    },
+    {
+      "numero": 26,
+      "direzione": "orizzontale",
+      "riga": 13,
+      "colonna": 0,
+      "testo": "Il piccolo mostro verde incappucciato armato di lanterna e coltello da cucina"
+    },
+    {
+      "numero": 27,
+      "direzione": "verticale",
+      "riga": 13,
+      "colonna": 7,
+      "testo": "L'invocatrice del decimo capitolo in pellegrinaggio per sconfiggere Sin"
+    },
+    {
+      "numero": 28,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 9,
+      "testo": "Il soldato di Galbadia sognatore e un po' impacciato, futuro presidente di Esthar"
+    },
+    {
+      "numero": 29,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 1,
+      "testo": "L'enorme serpente marino invocabile, signore degli abissi e delle maree"
+    }
+  ]
+}

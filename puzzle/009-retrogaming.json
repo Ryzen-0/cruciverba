@@ -1,0 +1,764 @@
+{
+  "id": "009-retrogaming",
+  "titolo": "Retrogaming 009",
+  "sottotitolo": "Cruciverba a tema Warcraft",
+  "difficolta": "Alto",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2026-12-29",
+  "griglia": {
+    "righe": 17,
+    "colonne": 17,
+    "caselleNere": [
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        0,
+        13
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        2,
+        16
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        3,
+        16
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        4,
+        14
+      ],
+      [
+        4,
+        16
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        16
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        6,
+        16
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        7,
+        14
+      ],
+      [
+        7,
+        16
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        16
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        9,
+        16
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        14
+      ],
+      [
+        11,
+        16
+      ],
+      [
+        12,
+        0
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        12,
+        8
+      ],
+      [
+        12,
+        9
+      ],
+      [
+        12,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        12
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        0
+      ],
+      [
+        14,
+        2
+      ],
+      [
+        14,
+        4
+      ],
+      [
+        14,
+        5
+      ],
+      [
+        14,
+        6
+      ],
+      [
+        14,
+        7
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        14,
+        11
+      ],
+      [
+        15,
+        9
+      ],
+      [
+        15,
+        10
+      ],
+      [
+        15,
+        11
+      ],
+      [
+        15,
+        12
+      ],
+      [
+        15,
+        13
+      ],
+      [
+        15,
+        14
+      ],
+      [
+        15,
+        15
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        16,
+        2
+      ],
+      [
+        16,
+        3
+      ],
+      [
+        16,
+        4
+      ],
+      [
+        16,
+        5
+      ],
+      [
+        16,
+        6
+      ],
+      [
+        16,
+        7
+      ],
+      [
+        16,
+        9
+      ]
+    ]
+  },
+  "soluzione": [
+    "BEATEMUP.W.......",
+    ".......R.I..M....",
+    ".INTELLIVISION...",
+    ".....E.N..T.R..D.",
+    ".S...M.C..R.T..O.",
+    "CAPCOM.E.MEGAMAN.",
+    ".M.A.I.O..E.L..K.",
+    "HUDSON.F..T.K..E.",
+    ".S.T.G.P..FLOPPY.",
+    "...L.SNES.I.M..K.",
+    ".S.E...R..G.B.DOS",
+    ".H.VGA.S.CHEAT.N.",
+    ".O.A...I..T.T.CGA",
+    "SOUNDBLASTER..R.T",
+    ".T.I....E.R.EXTRA",
+    "METALSLUG.......R",
+    ".R......A.GETTONI"
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 0,
+      "testo": "Il picchiaduro a scorrimento con orde di nemici, come Final Fight"
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 7,
+      "testo": "Il gioco d'azione del 1989 con animazioni fluidissime e un'ora per salvare la principessa"
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 9,
+      "testo": "La console dal motion control, che fece giocare anche i principianti"
+    },
+    {
+      "numero": 4,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 12,
+      "testo": "Il torneo di lotta con grafica digitalizzata e celebri mosse finali cruente"
+    },
+    {
+      "numero": 5,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 1,
+      "testo": "La storica console Mattel con il caratteristico controller a disco e tastierino"
+    },
+    {
+      "numero": 6,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 5,
+      "testo": "Il puzzle in cui bisogna salvare piccoli esserini verdi dai capelli blu prima che cadano"
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 10,
+      "testo": "Il picchiaduro a incontri che rese famose le mosse speciali a mezza luna"
+    },
+    {
+      "numero": 8,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 15,
+      "testo": "La scimmia che lancia botti tra le travi, il primo platform di successo"
+    },
+    {
+      "numero": 9,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 1,
+      "testo": "La cacciatrice di taglie in armatura, eroina spaziale"
+    },
+    {
+      "numero": 10,
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 0,
+      "testo": "L'azienda giapponese di Street Fighter e Resident Evil"
+    },
+    {
+      "numero": 11,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 3,
+      "testo": "La saga gotica dei cacciatori di vampiri armati di frusta"
+    },
+    {
+      "numero": 12,
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 9,
+      "testo": "Il robot blu di Capcom, rivale del Dr. Wily"
+    },
+    {
+      "numero": 13,
+      "direzione": "orizzontale",
+      "riga": 7,
+      "colonna": 0,
+      "testo": "L'azienda giapponese di Bomberman, storica delle console"
+    },
+    {
+      "numero": 14,
+      "direzione": "orizzontale",
+      "riga": 8,
+      "colonna": 10,
+      "testo": "Il disco magnetico quadrato usato per salvare giochi e programmi prima dei CD"
+    },
+    {
+      "numero": 15,
+      "direzione": "orizzontale",
+      "riga": 9,
+      "colonna": 5,
+      "testo": "La console Nintendo a 16 bit, grande rivale della Mega Drive"
+    },
+    {
+      "numero": 16,
+      "direzione": "verticale",
+      "riga": 10,
+      "colonna": 1,
+      "testo": "Lo sparatutto a scorrimento, il genere arcade per eccellenza"
+    },
+    {
+      "numero": 17,
+      "direzione": "orizzontale",
+      "riga": 10,
+      "colonna": 14,
+      "testo": "Il sistema operativo a riga di comando dei primi PC"
+    },
+    {
+      "numero": 18,
+      "direzione": "orizzontale",
+      "riga": 11,
+      "colonna": 3,
+      "testo": "Lo standard grafico a 256 colori dei PC classici"
+    },
+    {
+      "numero": 19,
+      "direzione": "orizzontale",
+      "riga": 11,
+      "colonna": 9,
+      "testo": "Il codice per ottenere trucchi e vantaggi nella partita"
+    },
+    {
+      "numero": 20,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 14,
+      "testo": "Il vecchio standard grafico con palette a quattro colori"
+    },
+    {
+      "numero": 20,
+      "direzione": "verticale",
+      "riga": 12,
+      "colonna": 14,
+      "testo": "Il monitor a tubo catodico, lo schermo di una volta"
+    },
+    {
+      "numero": 21,
+      "direzione": "verticale",
+      "riga": 12,
+      "colonna": 16,
+      "testo": "L'azienda pioniera dei cabinati, fondata da Nolan Bushnell"
+    },
+    {
+      "numero": 22,
+      "direzione": "orizzontale",
+      "riga": 13,
+      "colonna": 0,
+      "testo": "La storica scheda audio che diede voce e musica ai giochi su PC negli anni Novanta"
+    },
+    {
+      "numero": 23,
+      "direzione": "verticale",
+      "riga": 13,
+      "colonna": 8,
+      "testo": "La casa del riccio velocissimo, costruttrice di Mega Drive e Master System"
+    },
+    {
+      "numero": 24,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 12,
+      "testo": "La vita aggiuntiva, conquistata di solito a un certo punteggio"
+    },
+    {
+      "numero": 25,
+      "direzione": "orizzontale",
+      "riga": 15,
+      "colonna": 0,
+      "testo": "Lo sparatutto a scorrimento noto per i carri armati tondi e la grafica animata a mano"
+    },
+    {
+      "numero": 26,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 10,
+      "testo": "Le monete che davano vita alle macchine della sala giochi"
+    }
+  ]
+}

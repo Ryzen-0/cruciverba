@@ -1,0 +1,782 @@
+{
+  "tema": "Warcraft / World of Warcraft",
+  "descrizione": "Personaggi, razze, fazioni, città, regioni, artefatti, classi e professioni dell’universo di Warcraft, con nomi e terminologia italiana verificati soprattutto tramite Wowhead IT. Le soluzioni sono scritte senza spazi né apostrofi.",
+  "parole": [
+    {
+      "parola": "AZEROTH",
+      "definizione": "Il mondo al centro delle guerre tra le grandi potenze e le razze di Warcraft."
+    },
+    {
+      "parola": "ALLEANZA",
+      "definizione": "La coalizione che riunisce umani, nani, gnomi, elfi della notte e altri popoli."
+    },
+    {
+      "parola": "ORDA",
+      "definizione": "La confederazione nata dall'unione di orchi, tauren, troll e altri popoli."
+    },
+    {
+      "parola": "FLAGELLO",
+      "definizione": "L'armata di non morti asservita al sovrano del Trono di Ghiaccio."
+    },
+    {
+      "parola": "REIETTI",
+      "definizione": "I non morti che si liberarono dal dominio del loro antico sovrano e seguirono Sylvanas."
+    },
+    {
+      "parola": "LEGIONEINFUOCATA",
+      "definizione": "L'esercito demoniaco guidato dal titano caduto, deciso a corrompere o distruggere i mondi."
+    },
+    {
+      "parola": "CONCILIODELLOMBRA",
+      "definizione": "La cabala di stregoni orchi guidata da Gul'dan e legata alla magia demoniaca."
+    },
+    {
+      "parola": "CULTODEIDANNATI",
+      "definizione": "L'organizzazione che diffonde la piaga della non morte e serve il sovrano del Flagello."
+    },
+    {
+      "parola": "KIRINTOR",
+      "definizione": "La cerchia di maghi che dirige la politica e la difesa della città sospesa."
+    },
+    {
+      "parola": "MANODARGENTO",
+      "definizione": "L'antico ordine di paladini fondato per difendere Azeroth con il potere della Luce."
+    },
+    {
+      "parola": "CROCIATADARGENTO",
+      "definizione": "La confraternita che riunisce forze diverse per combattere il Flagello a Nordania."
+    },
+    {
+      "parola": "SPADADEBANO",
+      "definizione": "L'ordine di cavalieri della morte che si ribellò al controllo del Re dei Lich."
+    },
+    {
+      "parola": "MARTELLODELCREPUSCOLO",
+      "definizione": "Il culto fanatico che venera gli Dei Antichi e prepara l'avvento del crepuscolo."
+    },
+    {
+      "parola": "THRALL",
+      "definizione": "Lo sciamano orco che guidò il suo popolo fuori dalla schiavitù e fu capo dell'Orda."
+    },
+    {
+      "parola": "JAINA",
+      "definizione": "La maga umana che guidò i sopravvissuti di Theramore ed è figlia dell'ammiraglio Proudmoore."
+    },
+    {
+      "parola": "ARTHAS",
+      "definizione": "Il principe di Lordaeron che, dopo aver impugnato una lama maledetta, divenne il Re dei Lich."
+    },
+    {
+      "parola": "BOLVAR",
+      "definizione": "Il paladino che accettò di indossare l'elmo del dominio per contenere il Flagello dopo Arthas."
+    },
+    {
+      "parola": "SYLVANAS",
+      "definizione": "L'ex generale dei raminghi di Quel'Thalas che divenne la regina dei Reietti."
+    },
+    {
+      "parola": "ILLIDAN",
+      "definizione": "Il cacciatore di demoni noto come Traditore, fratello di Malfurion."
+    },
+    {
+      "parola": "MEDIVH",
+      "definizione": "Il Guardiano di Tirisfal che aprì il varco attraverso cui gli orchi raggiunsero Azeroth."
+    },
+    {
+      "parola": "KELTHUZAD",
+      "definizione": "L'arcilich che servì il Flagello e fu uno dei principali luogotenenti del Re dei Lich."
+    },
+    {
+      "parola": "CTHUN",
+      "definizione": "L'antica entità del Vuoto imprigionata sotto le rovine di Ahn'Qiraj."
+    },
+    {
+      "parola": "RAGNAROS",
+      "definizione": "Il signore elementale del fuoco evocato dai nani Ferroscuro nelle profondità del Monte Roccianera."
+    },
+    {
+      "parola": "NELTHARION",
+      "definizione": "Il nome originario dell'Aspetto Draconico Nero prima della sua corruzione."
+    },
+    {
+      "parola": "ALAMORTE",
+      "definizione": "Il nome con cui è conosciuto il drago nero dopo la corruzione inflitta dagli Dei Antichi."
+    },
+    {
+      "parola": "KILJADEN",
+      "definizione": "Il signore eredar che ingannò gli orchi e li spinse a servire la Legione Infuocata."
+    },
+    {
+      "parola": "ARCHIMONDE",
+      "definizione": "Il comandante demoniaco che guidò l'invasione della Legione durante la Terza Guerra."
+    },
+    {
+      "parola": "GARROSH",
+      "definizione": "Il capoguerra che trasformò la capitale orchesca in una fortezza e fu processato dopo la sua caduta."
+    },
+    {
+      "parola": "ANDUIN",
+      "definizione": "Il figlio di Varian che ereditò il trono di Roccavento e divenne re dell'Alleanza."
+    },
+    {
+      "parola": "REXXAR",
+      "definizione": "Il campione mezzorco dell'Orda, celebre per combattere al fianco delle proprie bestie."
+    },
+    {
+      "parola": "AZSHARA",
+      "definizione": "L'antica sovrana degli Alti Nobili che, dopo la Separazione, divenne regina dei naga."
+    },
+    {
+      "parola": "ELUNE",
+      "definizione": "La divinità lunare venerata soprattutto dai sacerdoti e dai druidi degli elfi della notte."
+    },
+    {
+      "parola": "ALEXSTRASZA",
+      "definizione": "L'Aspetto dei draghi rossi, associata alla vita e alla protezione di Azeroth."
+    },
+    {
+      "parola": "NERZHUL",
+      "definizione": "Lo sciamano orco il cui spirito fu imprigionato nel Trono di Ghiaccio e divenne il primo Re dei Lich."
+    },
+    {
+      "parola": "MANNOROTH",
+      "definizione": "Il signore dell'abisso il cui sangue corruppe gli orchi che accettarono il patto demoniaco."
+    },
+    {
+      "parola": "TYRANDE",
+      "definizione": "La Somma Sacerdotessa della dea lunare e guida spirituale degli elfi della notte."
+    },
+    {
+      "parola": "MALFURION",
+      "definizione": "Il druido più celebre di Azeroth, compagno di Tyrande e fratello di Illidan."
+    },
+    {
+      "parola": "GROMMASH",
+      "definizione": "Il capo dei Cantaguerra che guidò gli orchi in battaglia e affrontò Mannoroth."
+    },
+    {
+      "parola": "KHADGAR",
+      "definizione": "L'arcimago che fu apprendista di Medivh e in seguito divenne una figura centrale nella lotta alla Legione."
+    },
+    {
+      "parola": "YSERA",
+      "definizione": "L'Aspetto dei draghi verdi, legata al Sogno di Smeraldo e alla protezione della natura."
+    },
+    {
+      "parola": "NOZDORMU",
+      "definizione": "L'Aspetto dei draghi di bronzo, custode delle linee temporali."
+    },
+    {
+      "parola": "MALYGOS",
+      "definizione": "L'Aspetto dei draghi blu, un tempo custode della magia arcana."
+    },
+    {
+      "parola": "VOLJIN",
+      "definizione": "Il capo dei troll Lanciascura che succedette a Garrosh come capoguerra."
+    },
+    {
+      "parola": "CAIRNE",
+      "definizione": "Il saggio capo dei tauren Zoccolo Sanguinario, padre di Baine."
+    },
+    {
+      "parola": "BAINE",
+      "definizione": "Il figlio di Cairne che guida il popolo tauren da Picco del Tuono."
+    },
+    {
+      "parola": "VARIAN",
+      "definizione": "Il re di Roccavento che combatté in prima linea durante la guerra contro l'Orda e la Legione."
+    },
+    {
+      "parola": "KATHERINE",
+      "definizione": "La matriarca della famiglia Proudmoore e madre di Jaina, legata al governo di Kul Tiras."
+    },
+    {
+      "parola": "TURALYON",
+      "definizione": "Il paladino umano che guidò l'Alleanza nella Seconda Guerra e combatté poi con l'Esercito della Luce."
+    },
+    {
+      "parola": "ALLERIA",
+      "definizione": "La ranger elfa Ventolesto che in seguito studiò e utilizzò i poteri del Vuoto."
+    },
+    {
+      "parola": "VELEN",
+      "definizione": "Il profeta dei draenei che guidò il suo popolo in fuga dalla persecuzione della Legione."
+    },
+    {
+      "parola": "GULDAN",
+      "definizione": "Lo stregone orco che servì la Legione e fu il principale artefice della corruzione del suo popolo."
+    },
+    {
+      "parola": "DUROTAN",
+      "definizione": "Il capo del clan dei Lupi Bianchi e padre di Thrall."
+    },
+    {
+      "parola": "ORGRIM",
+      "definizione": "Il capo dell'Orda che si alleò con Thrall e diede il nome alla capitale degli orchi."
+    },
+    {
+      "parola": "LOTHAR",
+      "definizione": "Il campione umano di Roccavento, figura leggendaria della Prima e della Seconda Guerra."
+    },
+    {
+      "parola": "KAELTHASSOLEALTO",
+      "definizione": "Il principe degli elfi del sangue che cercò una fonte di magia per il proprio popolo."
+    },
+    {
+      "parola": "MAIEV",
+      "definizione": "La custode elfa della notte che inseguì Illidan dopo la sua liberazione dalla prigionia."
+    },
+    {
+      "parola": "CENARIUS",
+      "definizione": "Il semidio della natura che insegnò le arti druidiche a Malfurion."
+    },
+    {
+      "parola": "XAVIUS",
+      "definizione": "L'antico consigliere di Azshara trasformato in satiro e artefice di corruzioni legate all'Incubo."
+    },
+    {
+      "parola": "NZOTH",
+      "definizione": "L'ultimo degli Dei Antichi a essere sconfitto, legato alla città sommersa di Ny'alotha."
+    },
+    {
+      "parola": "YSHAARJ",
+      "definizione": "L'antico Dio che lasciò su Pandaria una terribile eredità sotto forma di emozioni corrotte."
+    },
+    {
+      "parola": "YOGGSARON",
+      "definizione": "L'entità del Vuoto imprigionata nelle profondità della fortezza dei Titani a Nordania."
+    },
+    {
+      "parola": "SARGERAS",
+      "definizione": "Il titano caduto che fondò la Legione Infuocata per annientare ogni forma di vita."
+    },
+    {
+      "parola": "AMANTHUL",
+      "definizione": "Il più antico e potente membro del Pantheon dei Titani, associato al tempo."
+    },
+    {
+      "parola": "AGGRAMAR",
+      "definizione": "Il titano guerriero che un tempo fu luogotenente di Sargeras."
+    },
+    {
+      "parola": "KALECGOS",
+      "definizione": "Il drago blu che succedette a Malygos come Aspetto della magia."
+    },
+    {
+      "parola": "WRATHION",
+      "definizione": "Il giovane drago nero che cercò di guidare Azeroth verso un futuro senza la Legione."
+    },
+    {
+      "parola": "GARONA",
+      "definizione": "La mezzorco assassina coinvolta negli eventi della Prima Guerra e nella morte di Re Llane."
+    },
+    {
+      "parola": "UTHER",
+      "definizione": "Il paladino umano che addestrò Arthas e fu ucciso dal suo ex allievo."
+    },
+    {
+      "parola": "TIRION",
+      "definizione": "Il Gran Signore paladino che guidò la Crociata d'Argento contro il Re dei Lich."
+    },
+    {
+      "parola": "SAURFANG",
+      "definizione": "Il veterano orco noto per il suo onore e per il ruolo avuto nelle guerre dell'Orda."
+    },
+    {
+      "parola": "MAGNI",
+      "definizione": "Il re dei nani Barbabronzea trasformato in diamante dopo un rituale nelle profondità di Azeroth."
+    },
+    {
+      "parola": "BRANN",
+      "definizione": "L'esploratore nano Barbabronzea, membro della Lega degli Esploratori."
+    },
+    {
+      "parola": "THALYSSRA",
+      "definizione": "La guida dei Nobili Oscuri che si ribellò alla reggente Elisande a Suramar."
+    },
+    {
+      "parola": "LIADRIN",
+      "definizione": "La paladina elfa del sangue che guida i Cavalieri del Sangue."
+    },
+    {
+      "parola": "MURADIN",
+      "definizione": "Il principe nano Barbabronzea creduto morto dopo la spedizione contro Arthas."
+    },
+    {
+      "parola": "ONYXIA",
+      "definizione": "La dragonessa nera che si infiltrò nella nobiltà umana sotto mentite spoglie."
+    },
+    {
+      "parola": "NEFARIAN",
+      "definizione": "Il figlio di Alamorte che guidò esperimenti sui draghi nella sua fortezza."
+    },
+    {
+      "parola": "ANUBARAK",
+      "definizione": "L'antico re nerubiano trasformato in servitore del Re dei Lich."
+    },
+    {
+      "parola": "SINDRAGOSA",
+      "definizione": "La potente dragonessa blu riportata in vita come drago del gelo dal Re dei Lich."
+    },
+    {
+      "parola": "HOGGER",
+      "definizione": "Il famigerato gnoll che terrorizza i viaggiatori nella Foresta di Elwynn."
+    },
+    {
+      "parola": "KAZZAK",
+      "definizione": "Il signore della rovina demoniaco che sorvegliò a lungo il Portale Oscuro."
+    },
+    {
+      "parola": "ZULJIN",
+      "definizione": "Il capo dei troll Amani che combatté contro gli elfi del sangue e l'Alleanza."
+    },
+    {
+      "parola": "TAUREN",
+      "definizione": "Il popolo taurino delle praterie di Mulgore, tradizionalmente alleato degli orchi."
+    },
+    {
+      "parola": "DRAENEI",
+      "definizione": "Il popolo esiliato da Argus che trovò rifugio su Draenor e infine su Azeroth."
+    },
+    {
+      "parola": "ORCO",
+      "definizione": "La razza guerriera originaria di Draenor, legata alla cultura dei clan e allo sciamanesimo."
+    },
+    {
+      "parola": "TROLL",
+      "definizione": "Il popolo dalle antiche tradizioni tribali, legato al culto degli spiriti chiamati loa."
+    },
+    {
+      "parola": "GOBLIN",
+      "definizione": "La razza mercantile famosa per i suoi traffici, gli esplosivi e le invenzioni rischiose."
+    },
+    {
+      "parola": "WORGEN",
+      "definizione": "Gli abitanti di Gilneas colpiti da una maledizione che li trasforma in creature lupine."
+    },
+    {
+      "parola": "MAGHAR",
+      "definizione": "Gli orchi di Draenor che non furono contaminati dal sangue demoniaco."
+    },
+    {
+      "parola": "PANDAREN",
+      "definizione": "Il popolo di Pandaria noto per la cultura monastica e la tradizione delle birre."
+    },
+    {
+      "parola": "NAGA",
+      "definizione": "Gli antichi elfi trasformati in creature marine dopo la Separazione."
+    },
+    {
+      "parola": "QIRAJI",
+      "definizione": "Gli insettoidi che servono C'Thun e abitano le rovine di Ahn'Qiraj."
+    },
+    {
+      "parola": "ARAKKOA",
+      "definizione": "Il popolo alato originario di Draenor, legato alle guglie e ai misteri di Arak."
+    },
+    {
+      "parola": "DRACTHYR",
+      "definizione": "I guerrieri draconici creati da Neltharion e risvegliati nelle Isole dei Draghi."
+    },
+    {
+      "parola": "NOBILIOSCURI",
+      "definizione": "Gli elfi sopravvissuti a Suramar, trasformati dall'energia del Pozzo della Notte."
+    },
+    {
+      "parola": "DUROTAR",
+      "definizione": "La regione arida di Kalimdor in cui gli orchi fondarono la loro nuova patria."
+    },
+    {
+      "parola": "ORGRIMMAR",
+      "definizione": "La capitale dell'Orda costruita nella regione di Durotar."
+    },
+    {
+      "parola": "STRATHOLME",
+      "definizione": "La città di Lordaeron in cui Arthas ordinò il massacro degli abitanti contagiati dalla piaga."
+    },
+    {
+      "parola": "LORDAERON",
+      "definizione": "L'antico regno umano governato dalla dinastia di Terenas Menethil."
+    },
+    {
+      "parola": "DALARAN",
+      "definizione": "La città magica dei Kirin Tor, trasferita più volte grazie alla magia."
+    },
+    {
+      "parola": "DARNASSUS",
+      "definizione": "L'antica capitale degli elfi della notte costruita sui rami di Teldrassil."
+    },
+    {
+      "parola": "TELDRASSIL",
+      "definizione": "L'albero-mondo che ospitava Darnassus prima di essere incendiato."
+    },
+    {
+      "parola": "EXODAR",
+      "definizione": "La nave dei draenei precipitata sull'Isola Brumazzurra e trasformata nella loro capitale."
+    },
+    {
+      "parola": "LUNARGENTA",
+      "definizione": "La capitale degli elfi del sangue, ricostruita attorno alle rovine del Pozzo Solare."
+    },
+    {
+      "parola": "QUELTHALAS",
+      "definizione": "Il regno ancestrale degli elfi del sangue, devastato dall'invasione del Flagello."
+    },
+    {
+      "parola": "NAXXRAMAS",
+      "definizione": "La necropoli volante utilizzata come roccaforte da Kel'Thuzad."
+    },
+    {
+      "parola": "ULDUAR",
+      "definizione": "La vasta struttura dei Titani a Nordania che contiene Yogg-Saron."
+    },
+    {
+      "parola": "SILITHUS",
+      "definizione": "La regione desertica di Kalimdor che custodisce antiche rovine e un'enorme spaccatura nel terreno."
+    },
+    {
+      "parola": "AHNQIRAJ",
+      "definizione": "Il complesso di templi e rovine dei qiraji, costruito attorno alla prigione di C'Thun."
+    },
+    {
+      "parola": "DRAENOR",
+      "definizione": "Il pianeta natale degli orchi, devastato dai portali aperti da Ner'zhul."
+    },
+    {
+      "parola": "NAGRAND",
+      "definizione": "La vasta regione verde di Draenor, ricca di pianure, corsi d'acqua e insediamenti dei clan."
+    },
+    {
+      "parola": "KALIMDOR",
+      "definizione": "Il grande continente occidentale di Azeroth, patria di orchi, tauren ed elfi della notte."
+    },
+    {
+      "parola": "GILNEAS",
+      "definizione": "Il regno umano isolazionista i cui abitanti furono colpiti dalla maledizione dei worgen."
+    },
+    {
+      "parola": "VALSHARAH",
+      "definizione": "La regione boscosa delle Isole Disperse considerata la culla del druidismo."
+    },
+    {
+      "parola": "SURAMAR",
+      "definizione": "L'antica città elfica, rimasta isolata per millenni grazie a una barriera magica."
+    },
+    {
+      "parola": "TANARIS",
+      "definizione": "La regione desertica di Kalimdor in cui sorge la città neutrale di Gadgetzan."
+    },
+    {
+      "parola": "ROCCAVENTO",
+      "definizione": "La capitale umana dell'Alleanza, affacciata sul Mare Grande."
+    },
+    {
+      "parola": "FORGIARDENTE",
+      "definizione": "La capitale sotterranea dei nani Barbabronzea, situata tra le montagne di Dun Morogh."
+    },
+    {
+      "parola": "SEPULCRA",
+      "definizione": "La città sotterranea dei Reietti costruita tra le rovine della vecchia capitale umana."
+    },
+    {
+      "parola": "NORDANIA",
+      "definizione": "Il continente ghiacciato in cui si trova il Trono di Ghiaccio."
+    },
+    {
+      "parola": "TERREESTERNE",
+      "definizione": "I resti frammentati del pianeta Draenor, raggiungibili attraverso il Portale Oscuro."
+    },
+    {
+      "parola": "PANDARIA",
+      "definizione": "Il continente nascosto dalle nebbie, dimora dei pandaren."
+    },
+    {
+      "parola": "KULTIRAS",
+      "definizione": "La nazione marittima umana governata dalla famiglia Proudmoore."
+    },
+    {
+      "parola": "ZANDALAR",
+      "definizione": "L'antico impero dei troll che custodisce le origini delle loro tradizioni e dei loro loa."
+    },
+    {
+      "parola": "ISOLEDEIDRAGHI",
+      "definizione": "L'arcipelago remoto che gli stormi draconici hanno reclamato dopo un lungo sonno."
+    },
+    {
+      "parola": "VALDRAKKEN",
+      "definizione": "La città fortificata che ospita il cuore politico e spirituale degli stormi draconici."
+    },
+    {
+      "parola": "ORIBOS",
+      "definizione": "La città eterna delle Terre d'Ombra, punto d'incontro delle anime appena giunte nell'aldilà."
+    },
+    {
+      "parola": "SELVARDEN",
+      "definizione": "Il regno boschivo dell'aldilà governato dalla Regina dell'Inverno."
+    },
+    {
+      "parola": "BASTIONE",
+      "definizione": "Il reame celeste in cui i kyrian si preparano a guidare le anime."
+    },
+    {
+      "parola": "MALDRAXXUS",
+      "definizione": "Il reame dell'aldilà in cui le casate guerriere competono per il predominio militare."
+    },
+    {
+      "parola": "REVENDRETH",
+      "definizione": "Il regno gotico in cui i Venthyr sottopongono le anime orgogliose a un percorso di redenzione."
+    },
+    {
+      "parola": "PICCODELTUONO",
+      "definizione": "La città tauren costruita su alture naturali nella regione di Mulgore."
+    },
+    {
+      "parola": "MULGORE",
+      "definizione": "Le praterie verdi che costituiscono la patria tradizionale dei tauren."
+    },
+    {
+      "parola": "SAVANE",
+      "definizione": "La vasta regione di Kalimdor attraversata da canyon e piste carovaniere."
+    },
+    {
+      "parola": "ROVOTORTO",
+      "definizione": "La valle tropicale dei Regni Orientali, nota per le sue giungle e la Baia del Bottino."
+    },
+    {
+      "parola": "DUNMOROGH",
+      "definizione": "La regione montuosa innevata in cui si trova la capitale dei nani."
+    },
+    {
+      "parola": "ELWYNN",
+      "definizione": "La foresta verdeggiante che circonda la capitale umana e ospita i primi avventurieri."
+    },
+    {
+      "parola": "TIRISFAL",
+      "definizione": "Le radure settentrionali dei Regni Orientali, vicine alle rovine della vecchia capitale."
+    },
+    {
+      "parola": "TERREINFETTE",
+      "definizione": "Le zone dei Regni Orientali sconvolte dalla piaga dei non morti."
+    },
+    {
+      "parola": "FONTEFREDDA",
+      "definizione": "La regione innevata di Kalimdor in cui vivono draghi blu e creature del gelo."
+    },
+    {
+      "parola": "UNGORO",
+      "definizione": "Il cratere primordiale di Kalimdor popolato da dinosauri e piante gigantesche."
+    },
+    {
+      "parola": "TANAAN",
+      "definizione": "La giungla di Draenor in cui sorgeva il Portale Oscuro della linea temporale alternativa."
+    },
+    {
+      "parola": "GORGROND",
+      "definizione": "La regione rocciosa di Draenor dominata da creature gigantesche e macchine da guerra."
+    },
+    {
+      "parola": "GUGLIEDIARAK",
+      "definizione": "Le alte formazioni rocciose di Draenor abitate dagli arakkoa."
+    },
+    {
+      "parola": "CORONADIGHIACCIO",
+      "definizione": "La regione settentrionale di Nordania che ospita la roccaforte del sovrano del Flagello."
+    },
+    {
+      "parola": "FIORDOULULANTE",
+      "definizione": "La regione costiera di Nordania caratterizzata da scogliere, foreste e insediamenti vrykul."
+    },
+    {
+      "parola": "TUNDRABOREALE",
+      "definizione": "La distesa ghiacciata occidentale di Nordania, abitata anche dai tuskarr."
+    },
+    {
+      "parola": "SHOLAZAR",
+      "definizione": "Il bacino verdeggiante di Nordania, ricco di vita e protetto dai custodi titanici."
+    },
+    {
+      "parola": "CAVERNEDELTEMPO",
+      "definizione": "Il complesso di caverne sorvegliato dagli stormi di bronzo per proteggere le linee temporali."
+    },
+    {
+      "parola": "MONTEHYJAL",
+      "definizione": "La montagna sacra di Kalimdor, teatro della battaglia contro Archimonde."
+    },
+    {
+      "parola": "TEMPIONERO",
+      "definizione": "La fortezza nelle Terre Esterne conquistata da Illidan e dai suoi alleati."
+    },
+    {
+      "parola": "GADGETZAN",
+      "definizione": "La città neutrale dei goblin nel deserto di Tanaris."
+    },
+    {
+      "parola": "THERAMORE",
+      "definizione": "L'isola-fortezza fondata da Jaina nelle Paludi della Polvere."
+    },
+    {
+      "parola": "KARAZHAN",
+      "definizione": "La torre arcana in cui viveva il Guardiano Medivh, situata al Passo Ventomorto."
+    },
+    {
+      "parola": "GNOMEREGAN",
+      "definizione": "L'antica capitale degli gnomi, evacuata dopo una catastrofe contaminante."
+    },
+    {
+      "parola": "SHATTRATH",
+      "definizione": "La città-rifugio delle Terre Esterne, abitata da naaru, Aldor e Veggenti."
+    },
+    {
+      "parola": "ZULGURUB",
+      "definizione": "La città sacra dei troll Gurubashi, legata al loa Hakkar."
+    },
+    {
+      "parola": "ZULAMAN",
+      "definizione": "La fortezza dei troll Amani guidati in passato da Zul'jin."
+    },
+    {
+      "parola": "PORTALEOSCURO",
+      "definizione": "Il gigantesco passaggio dimensionale che rese possibile l'invasione orchesca di Azeroth."
+    },
+    {
+      "parola": "GELIDANIMA",
+      "definizione": "La lama runica che Arthas raccolse a Nordania e che divorò la sua anima."
+    },
+    {
+      "parola": "MARTELFATO",
+      "definizione": "L'arma leggendaria dello sciamano Thrall, divenuta artefatto della specializzazione Potenziamento."
+    },
+    {
+      "parola": "BRANDICENERE",
+      "definizione": "La spada sacra legata ad Alexandros Mograine e poi impugnata da Tirion Fordring."
+    },
+    {
+      "parola": "ATIESH",
+      "definizione": "Il bastone leggendario associato ai Guardiani di Tirisfal e in particolare a Medivh."
+    },
+    {
+      "parola": "GOREHOWL",
+      "definizione": "L'ascia leggendaria impugnata da Grommash e tramandata nella sua famiglia."
+    },
+    {
+      "parola": "SHALAMAYNE",
+      "definizione": "La spada composta da due lame che apparteneva al re Varian Wrynn."
+    },
+    {
+      "parola": "PIETRADELRITORNO",
+      "definizione": "L'oggetto che riporta l'avventuriero al luogo in cui ha fissato la propria dimora."
+    },
+    {
+      "parola": "ELMODELDOMINIO",
+      "definizione": "Il copricapo che conferiva il controllo sul Flagello a chi sedeva sul Trono di Ghiaccio."
+    },
+    {
+      "parola": "GUERRIERO",
+      "definizione": "La classe marziale che alimenta le proprie tecniche combattive con l'ira."
+    },
+    {
+      "parola": "PALADINO",
+      "definizione": "Il campione che unisce armi, armatura pesante e poteri della Luce."
+    },
+    {
+      "parola": "CACCIATORE",
+      "definizione": "La classe che combatte a distanza e può addestrare bestie come compagni."
+    },
+    {
+      "parola": "LADRO",
+      "definizione": "La classe specializzata in furtività, veleni, imboscate e colpi precisi."
+    },
+    {
+      "parola": "SACERDOTE",
+      "definizione": "La classe che padroneggia sia la magia sacra sia le arti dell'Ombra."
+    },
+    {
+      "parola": "SCIAMANO",
+      "definizione": "L'incantatore che invoca gli elementi e si affida a totem e spiriti."
+    },
+    {
+      "parola": "MAGO",
+      "definizione": "La classe che manipola le scuole arcana, del fuoco e del gelo."
+    },
+    {
+      "parola": "STREGONE",
+      "definizione": "L'incantatore che piega energie demoniache e magie di afflizione al proprio volere."
+    },
+    {
+      "parola": "DRUIDO",
+      "definizione": "La classe che assume forme animali e attinge alla forza della natura."
+    },
+    {
+      "parola": "CAVALIEREDELLAMORTE",
+      "definizione": "Il combattente runico risvegliato dal potere del Flagello."
+    },
+    {
+      "parola": "CACCIATOREDIDEMONI",
+      "definizione": "Il guerriero che sacrifica parte della propria umanità per combattere le forze demoniache."
+    },
+    {
+      "parola": "MONACO",
+      "definizione": "La classe delle arti marziali nata dalla tradizione dei pandaren."
+    },
+    {
+      "parola": "EVOCATORE",
+      "definizione": "La classe draconica che utilizza i poteri degli stormi dei draghi."
+    },
+    {
+      "parola": "TALENTO",
+      "definizione": "La scelta che permette di personalizzare abilità e stile di combattimento del personaggio."
+    },
+    {
+      "parola": "GLIFO",
+      "definizione": "L'iscrizione che modifica l'aspetto o alcuni effetti di determinate abilità."
+    },
+    {
+      "parola": "INCURSIONE",
+      "definizione": "L'attività di gruppo su larga scala in cui si affrontano boss molto potenti."
+    },
+    {
+      "parola": "SPEDIZIONE",
+      "definizione": "L'istanza progettata per gruppi ridotti di avventurieri."
+    },
+    {
+      "parola": "ERBALISMO",
+      "definizione": "La professione di raccolta delle piante usate soprattutto per preparare pozioni."
+    },
+    {
+      "parola": "ESTRAZIONE",
+      "definizione": "La professione che permette di raccogliere minerali e filoni metallici."
+    },
+    {
+      "parola": "ALCHIMIA",
+      "definizione": "La professione che trasforma erbe e reagenti in pozioni, elisir e trasmutazioni."
+    },
+    {
+      "parola": "INCANTAMENTO",
+      "definizione": "La professione che applica poteri magici a equipaggiamento e accessori."
+    },
+    {
+      "parola": "INGEGNERIA",
+      "definizione": "La professione che realizza dispositivi, congegni, esplosivi e cavalcature meccaniche."
+    },
+    {
+      "parola": "RUNOGRAFIA",
+      "definizione": "La professione che crea glifi, contratti e oggetti tramite l'uso di pigmenti e inchiostri."
+    },
+    {
+      "parola": "OREFICERIA",
+      "definizione": "La professione che taglia gemme e realizza anelli e collane."
+    },
+    {
+      "parola": "SARTORIA",
+      "definizione": "La professione che lavora i tessuti per creare abiti, borse e armature di stoffa."
+    },
+    {
+      "parola": "CONCIATURA",
+      "definizione": "La professione che trasforma pelli e scaglie in armature e oggetti resistenti."
+    },
+    {
+      "parola": "CUCINA",
+      "definizione": "La professione che prepara pietanze capaci di fornire benefici temporanei."
+    }
+  ]
+}

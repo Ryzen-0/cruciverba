@@ -1,0 +1,570 @@
+{
+  "tema": "Street Fighter",
+  "descrizione": "Personaggi, luoghi, organizzazioni, stili di combattimento e tecniche della saga Street Fighter, includendo videogiochi, fumetti e manga, film e serie animate. I nomi seguono per quanto possibile la denominazione usata nelle edizioni italiane ed europee.",
+  "parole": [
+    {
+      "parola": "RYU",
+      "definizione": "Il guerriero giapponese itinerante, allievo di Gouken, alla ricerca di avversari sempre più forti."
+    },
+    {
+      "parola": "KENMASTERS",
+      "definizione": "Amico d'infanzia e compagno di allenamento del protagonista giapponese; combatte con tecniche simili."
+    },
+    {
+      "parola": "CHUNLI",
+      "definizione": "L'agente dell'Interpol esperta di arti marziali, impegnata a smantellare un'organizzazione criminale."
+    },
+    {
+      "parola": "GUILE",
+      "definizione": "Il militare statunitense riconoscibile dal ciuffo biondo, deciso a vendicare il suo amico Nash."
+    },
+    {
+      "parola": "BLANKA",
+      "definizione": "Il combattente dalla pelle verde cresciuto nella giungla brasiliana, capace di generare scariche elettriche."
+    },
+    {
+      "parola": "ZANGIEF",
+      "definizione": "Il gigantesco wrestler russo soprannominato Ciclone Rosso."
+    },
+    {
+      "parola": "DHALSIM",
+      "definizione": "Il maestro indiano di yoga che allunga gli arti e sputa fuoco."
+    },
+    {
+      "parola": "EHONDA",
+      "definizione": "Il lottatore di sumo giapponese che rappresenta con orgoglio la propria disciplina."
+    },
+    {
+      "parola": "BALROG",
+      "definizione": "Il pugile statunitense brutale e al servizio del dittatore psichico."
+    },
+    {
+      "parola": "VEGA",
+      "definizione": "Il combattente spagnolo mascherato, armato di artigli e ossessionato dalla bellezza."
+    },
+    {
+      "parola": "MBISON",
+      "definizione": "Il dittatore che guida Shadaloo e domina il potere psichico."
+    },
+    {
+      "parola": "SAGAT",
+      "definizione": "Il campione thailandese di Muay Thai, segnato da una cicatrice sul petto."
+    },
+    {
+      "parola": "CAMMYWHITE",
+      "definizione": "La combattente britannica appartenente all'unità speciale Delta Red, un tempo legata alle Dolls."
+    },
+    {
+      "parola": "FEILONG",
+      "definizione": "L'attore e artista marziale di Hong Kong ispirato alle icone del cinema kung fu."
+    },
+    {
+      "parola": "DEEJAY",
+      "definizione": "Il kickboxer giamaicano che unisce combattimento e musica dance."
+    },
+    {
+      "parola": "THAWK",
+      "definizione": "Il guerriero della tribù Thunderfoot, deciso a riconquistare le terre del suo popolo."
+    },
+    {
+      "parola": "AKUMA",
+      "definizione": "Il demone guerriero che padroneggia la tecnica estrema chiamata Shun Goku Satsu."
+    },
+    {
+      "parola": "GOUKEN",
+      "definizione": "Il maestro che ha addestrato Ryu e Ken nell'arte dell'Ansatsuken."
+    },
+    {
+      "parola": "DANHIBIKI",
+      "definizione": "Il combattente eccentrico che si proclama maestro di uno stile personale e cerca di superare i rivali."
+    },
+    {
+      "parola": "SAKURAKASUGANO",
+      "definizione": "La studentessa giapponese che ammira Ryu e ne imita le tecniche."
+    },
+    {
+      "parola": "ROSE",
+      "definizione": "La chiromante genovese che combatte usando il potere dell'anima."
+    },
+    {
+      "parola": "GEN",
+      "definizione": "L'anziano assassino cinese che alterna due stili di combattimento letali."
+    },
+    {
+      "parola": "GUY",
+      "definizione": "Il ninja esperto del Bushinryu, proveniente dalla saga di Final Fight."
+    },
+    {
+      "parola": "CODY",
+      "definizione": "L'ex galeotto di Metro City, un tempo eroe di strada e poi sindaco."
+    },
+    {
+      "parola": "ADON",
+      "definizione": "Il thailandese allievo di Sagat che vuole dimostrare la propria superiorità nella Muay Thai."
+    },
+    {
+      "parola": "BIRDIE",
+      "definizione": "Il gigantesco teppista britannico, inizialmente avversario e poi alleato della resistenza contro Shadaloo."
+    },
+    {
+      "parola": "SODOM",
+      "definizione": "Il criminale americano appassionato di cultura giapponese, associato alla banda Mad Gear."
+    },
+    {
+      "parola": "ROLENTO",
+      "definizione": "L'ex militare che sogna di trasformare Metro City in uno stato militarizzato."
+    },
+    {
+      "parola": "KARINKANZUKI",
+      "definizione": "La ricca rivale scolastica di Sakura, erede di una potente famiglia giapponese."
+    },
+    {
+      "parola": "RMIKA",
+      "definizione": "La wrestler giapponese che idolatra Zangief e combatte con grande teatralità."
+    },
+    {
+      "parola": "NASH",
+      "definizione": "Il soldato amico di Guile, noto in alcune opere anche con il nome Charlie."
+    },
+    {
+      "parola": "JUNI",
+      "definizione": "Una delle giovani assassine controllate da Shadaloo e appartenenti al gruppo delle Dolls."
+    },
+    {
+      "parola": "JULI",
+      "definizione": "La combattente delle Dolls legata alla storia di T. Hawk."
+    },
+    {
+      "parola": "EVILRYU",
+      "definizione": "La versione corrotta del guerriero giapponese, dominata da un'energia oscura."
+    },
+    {
+      "parola": "ORO",
+      "definizione": "L'eremita ultracentenario che combatte tenendo un braccio immobilizzato."
+    },
+    {
+      "parola": "IBUKI",
+      "definizione": "La giovane ninja che frequenta una scuola e sogna una vita meno movimentata."
+    },
+    {
+      "parola": "MAKOTO",
+      "definizione": "La karateka giapponese che vuole riportare in auge il dojo della propria famiglia."
+    },
+    {
+      "parola": "ALEX",
+      "definizione": "Il lottatore americano di New York che affronta la scena dei combattimenti professionistici."
+    },
+    {
+      "parola": "DUDLEY",
+      "definizione": "Il pugile britannico elegante, famoso per il suo stile raffinato sul ring."
+    },
+    {
+      "parola": "ELENA",
+      "definizione": "La principessa africana esperta di capoeira, proveniente da una famiglia reale del Kenya."
+    },
+    {
+      "parola": "HUGO",
+      "definizione": "Il gigantesco wrestler tedesco che cerca un compagno per formare una squadra imbattibile."
+    },
+    {
+      "parola": "NECRO",
+      "definizione": "Il combattente russo sottoposto a esperimenti che gli hanno conferito arti elastici."
+    },
+    {
+      "parola": "TWELVE",
+      "definizione": "L'essere artificiale mutaforma creato dalla Società Segreta."
+    },
+    {
+      "parola": "REMY",
+      "definizione": "Il combattente francese che porta rancore verso il padre e usa uno stile basato sui calci."
+    },
+    {
+      "parola": "SEAN",
+      "definizione": "Il giovane brasiliano che diventa allievo di Ken e cerca di dimostrare il proprio valore."
+    },
+    {
+      "parola": "YUN",
+      "definizione": "Uno dei gemelli cinesi che combattono con uno stile rapido e acrobatico."
+    },
+    {
+      "parola": "YANG",
+      "definizione": "Il fratello gemello del precedente, esperto di tecniche agili e precise."
+    },
+    {
+      "parola": "URIEN",
+      "definizione": "Il potente membro della Società Segreta che ambisce a rovesciarne il vertice."
+    },
+    {
+      "parola": "GILL",
+      "definizione": "Il leader della Società Segreta, dotato di poteri legati a fuoco e ghiaccio."
+    },
+    {
+      "parola": "ABEL",
+      "definizione": "Il combattente francese senza memoria che cerca indizi sul proprio passato e su Seth."
+    },
+    {
+      "parola": "CVIPER",
+      "definizione": "L'agente segreta statunitense che utilizza un equipaggiamento da combattimento tecnologico."
+    },
+    {
+      "parola": "RUFUS",
+      "definizione": "Il corpulento artista marziale americano convinto di essere il più forte del paese."
+    },
+    {
+      "parola": "ELFUERTE",
+      "definizione": "Il cuoco e lottatore messicano che trasforma ogni incontro in uno spettacolo culinario."
+    },
+    {
+      "parola": "SETH",
+      "definizione": "Il corpo artificiale che dirige l'organizzazione S.I.N. e possiede un nucleo energetico nel torso."
+    },
+    {
+      "parola": "JURIHAN",
+      "definizione": "La combattente sudcoreana sadica e imprevedibile, legata in passato a Shadaloo."
+    },
+    {
+      "parola": "HAKAN",
+      "definizione": "Il lottatore turco che utilizza una particolare tecnica di lotta a base d'olio."
+    },
+    {
+      "parola": "DECAPRE",
+      "definizione": "Una delle assassine mascherate create come copie di Cammy."
+    },
+    {
+      "parola": "POISON",
+      "definizione": "La manager e combattente dai capelli rosa, già legata alla banda Mad Gear."
+    },
+    {
+      "parola": "LAURA",
+      "definizione": "La lottatrice brasiliana che pratica jiu-jitsu e appartiene alla famiglia Matsuda."
+    },
+    {
+      "parola": "RASHID",
+      "definizione": "Il combattente mediorientale che sfrutta la tecnologia e le correnti d'aria."
+    },
+    {
+      "parola": "FANG",
+      "definizione": "Il membro di Shadaloo specializzato in veleni e tecniche insidiose."
+    },
+    {
+      "parola": "KOLIN",
+      "definizione": "La collaboratrice di Urien che agisce nell'ombra per la Società Segreta."
+    },
+    {
+      "parola": "ED",
+      "definizione": "Il giovane combattente cresciuto sotto l'influenza di Shadaloo, dotato di poteri psichici."
+    },
+    {
+      "parola": "ABIGAIL",
+      "definizione": "Il gigante canadese che guida una banda di Metro City e ama le automobili."
+    },
+    {
+      "parola": "MENAT",
+      "definizione": "La giovane apprendista egiziana di una chiromante genovese, capace di usare una sfera mistica."
+    },
+    {
+      "parola": "ZEKU",
+      "definizione": "Il maestro ninja che ha guidato Guy e custodisce un'antica tradizione."
+    },
+    {
+      "parola": "FALKE",
+      "definizione": "La combattente addestrata da Shadaloo, capace di canalizzare energia attraverso un bastone."
+    },
+    {
+      "parola": "KAGE",
+      "definizione": "L'incarnazione oscura nata dalla parte malvagia del guerriero più famoso della saga."
+    },
+    {
+      "parola": "LUCIA",
+      "definizione": "La detective di Metro City che combatte usando tecniche di polizia e calci acrobatici."
+    },
+    {
+      "parola": "ELEVEN",
+      "definizione": "Il prototipo artificiale capace di assumere l'aspetto e le capacità di altri combattenti."
+    },
+    {
+      "parola": "LUKE",
+      "definizione": "Il lottatore di arti marziali miste che allena giovani combattenti e apre la storia del sesto capitolo."
+    },
+    {
+      "parola": "JAMIE",
+      "definizione": "Il ballerino di Chinatown che si ispira ai gemelli Yun e Yang."
+    },
+    {
+      "parola": "KIMBERLY",
+      "definizione": "La ninja statunitense allieva di Guy, appassionata di cultura pop e vernice spray."
+    },
+    {
+      "parola": "LILY",
+      "definizione": "La giovane combattente della tribù Thunderfoot che comunica con gli spiriti della natura."
+    },
+    {
+      "parola": "MANON",
+      "definizione": "La modella francese campionessa di judo, determinata a unire eleganza e combattimento."
+    },
+    {
+      "parola": "MARISA",
+      "definizione": "La possente orafa italiana con radici greche, ispirata dall'antica arena romana."
+    },
+    {
+      "parola": "JP",
+      "definizione": "Il facoltoso stratega di Nayshall che controlla una rete di investimenti e usa poteri psichici."
+    },
+    {
+      "parola": "AKI",
+      "definizione": "La combattente dagli artigli velenosi, discepola di F.A.N.G."
+    },
+    {
+      "parola": "TERRYBOGARD",
+      "definizione": "Il lottatore ospite proveniente dalla saga SNK Fatal Fury, riconoscibile dal berretto e dalla giacca rossa."
+    },
+    {
+      "parola": "MAISHIRANUI",
+      "definizione": "La kunoichi ospite proveniente dalla serie Fatal Fury, maestra delle fiamme e della danza ninja."
+    },
+    {
+      "parola": "INGRID",
+      "definizione": "La misteriosa viaggiatrice dimensionale introdotta in Capcom Fighting Evolution e poi apparsa nella serie Alpha."
+    },
+    {
+      "parola": "YASMINE",
+      "definizione": "La combattente filippina che pratica Eskrima e cerca il fratello scomparso."
+    },
+    {
+      "parola": "ARJUN",
+      "definizione": "Il combattente indiano ex poliziotto che cerca giustizia attraverso tecniche di respirazione yoga."
+    },
+    {
+      "parola": "BOSCH",
+      "definizione": "Il giovane rivale del protagonista nella modalità storia del sesto capitolo, originario di Nayshall."
+    },
+    {
+      "parola": "RETSU",
+      "definizione": "Il monaco esperto di karate che compare nel primo capitolo della saga."
+    },
+    {
+      "parola": "GEKI",
+      "definizione": "Il ninja mascherato appartenente al gruppo di avversari del gioco originale."
+    },
+    {
+      "parola": "LEE",
+      "definizione": "Il maestro cinese di arti marziali che affronta i protagonisti nelle prime sfide."
+    },
+    {
+      "parola": "EAGLE",
+      "definizione": "Il combattente britannico che utilizza due bastoni da combattimento."
+    },
+    {
+      "parola": "MAKI",
+      "definizione": "La ninja proveniente da Final Fight 2, legata alla scuola Bushinryu."
+    },
+    {
+      "parola": "VULCANOROSSO",
+      "definizione": "Il combattente italiano della serie EX, le cui tecniche richiamano celebri luoghi della penisola."
+    },
+    {
+      "parola": "SKULLOMANIA",
+      "definizione": "Il supereroe mascherato dalla tuta scheletrica apparso negli episodi EX."
+    },
+    {
+      "parola": "KAIRI",
+      "definizione": "Il guerriero tormentato della serie EX, legato a una stirpe di combattenti."
+    },
+    {
+      "parola": "GARUDA",
+      "definizione": "Il demone guerriero apparso nella serie EX, dotato di lame e armatura."
+    },
+    {
+      "parola": "DOCTRINEDARK",
+      "definizione": "L'ex soldato della serie EX che combatte con armi esplosive e strumenti da guerra."
+    },
+    {
+      "parola": "BLAIRDAME",
+      "definizione": "La combattente aristocratica apparsa negli episodi EX, esperta di arti marziali."
+    },
+    {
+      "parola": "PULLUMPURNA",
+      "definizione": "La giovane combattente indiana della serie EX, proveniente da una famiglia facoltosa."
+    },
+    {
+      "parola": "DARUNMISTER",
+      "definizione": "Il lottatore indiano della serie EX, esperto di prese e proiezioni."
+    },
+    {
+      "parola": "DOWLAI",
+      "definizione": "Il padre di Chun-Li nella serie animata giapponese del 1994."
+    },
+    {
+      "parola": "ZOLDER",
+      "definizione": "L'antagonista originale che compare in diversi episodi della serie animata Victory."
+    },
+    {
+      "parola": "RAJIN",
+      "definizione": "Il combattente avversario che appare nella serie animata dedicata alle avventure di Ryu e Ken."
+    },
+    {
+      "parola": "DONUH",
+      "definizione": "Il personaggio originale che affianca gli antagonisti nella serie animata del 1994."
+    },
+    {
+      "parola": "ELIZAMASTERS",
+      "definizione": "La fidanzata di Ken che compare nel film animato tratto dal secondo capitolo."
+    },
+    {
+      "parola": "SAWADA",
+      "definizione": "Il capitano giapponese creato per il film live action del 1994 e per il relativo videogioco."
+    },
+    {
+      "parola": "BLADE",
+      "definizione": "Il soldato cyborg al servizio del dittatore nel videogioco tratto dal film del 1994."
+    },
+    {
+      "parola": "DONSAUVAGE",
+      "definizione": "Il personaggio creato per il film cinematografico del 2026, interpretato da Eric André."
+    },
+    {
+      "parola": "SHADALOO",
+      "definizione": "L'organizzazione criminale internazionale guidata dal dittatore dai poteri psichici."
+    },
+    {
+      "parola": "DELTARED",
+      "definizione": "L'unità speciale britannica di cui fa parte la combattente dai capelli biondi."
+    },
+    {
+      "parola": "MADGEAR",
+      "definizione": "La banda criminale che controllava vaste zone di Metro City nelle storie di Final Fight."
+    },
+    {
+      "parola": "ILLUMINATI",
+      "definizione": "La Società Segreta che muove gli eventi dietro le quinte nel terzo capitolo."
+    },
+    {
+      "parola": "SIN",
+      "definizione": "La rete criminale e scientifica legata agli esperimenti di Shadaloo."
+    },
+    {
+      "parola": "DOLLS",
+      "definizione": "Il gruppo di giovani assassine sottoposte al controllo del dittatore."
+    },
+    {
+      "parola": "KANZUKIZAIBATSU",
+      "definizione": "Il potente conglomerato industriale appartenente alla famiglia di Karin."
+    },
+    {
+      "parola": "METROCITY",
+      "definizione": "La città americana teatro delle vicende di Final Fight e delle avventure di Cody e Guy."
+    },
+    {
+      "parola": "NAYSHALL",
+      "definizione": "La città immaginaria del Medio Oriente in cui è ambientata parte della modalità World Tour."
+    },
+    {
+      "parola": "PALAZZOMISTERO",
+      "definizione": "La dimora italiana associata alla chiromante genovese nella serie Alpha."
+    },
+    {
+      "parola": "COLOSSEO",
+      "definizione": "L'arena romana che fa da sfondo a uno degli incontri ambientati in Italia."
+    },
+    {
+      "parola": "GENOVA",
+      "definizione": "La città italiana associata alla combattente che legge il futuro attraverso l'anima."
+    },
+    {
+      "parola": "SUZAKUCASTLE",
+      "definizione": "Il castello giapponese tradizionalmente associato allo scenario del guerriero errante."
+    },
+    {
+      "parola": "KANZUKIESTATE",
+      "definizione": "La residenza della famiglia più ricca e influente legata a Karin."
+    },
+    {
+      "parola": "HADOKEN",
+      "definizione": "L'onda di energia lanciata con le mani, tecnica simbolo della scuola di Ryu e Ken."
+    },
+    {
+      "parola": "SHORYUKEN",
+      "definizione": "Il montante in salto reso celebre dai due allievi di Gouken."
+    },
+    {
+      "parola": "TATSUMAKISENPUKYAKU",
+      "definizione": "La tecnica rotante in cui il guerriero si avvita in aria colpendo con una serie di calci."
+    },
+    {
+      "parola": "SHINKUHADOKEN",
+      "definizione": "La versione potenziata dell'onda energetica usata nelle tecniche supreme."
+    },
+    {
+      "parola": "DENJINHADOKEN",
+      "definizione": "La variante caricata elettricamente dell'attacco energetico del guerriero giapponese."
+    },
+    {
+      "parola": "ZANKUHADOKEN",
+      "definizione": "La tecnica aerea con cui il guerriero demoniaco scaglia proiettili energetici in diagonale."
+    },
+    {
+      "parola": "PSYCHOCRUSHER",
+      "definizione": "L'attacco in cui il dittatore avanza ruotando avvolto da energia psichica."
+    },
+    {
+      "parola": "SONICBOOM",
+      "definizione": "Il proiettile d'aria lanciato dal militare statunitense con un rapido movimento delle braccia."
+    },
+    {
+      "parola": "FLASHKICK",
+      "definizione": "Il calcio acrobatico verso l'alto che caratterizza lo stile del soldato americano."
+    },
+    {
+      "parola": "KIKOKEN",
+      "definizione": "Il proiettile energetico che la combattente cinese scaglia con un movimento delle braccia."
+    },
+    {
+      "parola": "YOGAFLAME",
+      "definizione": "Il soffio infuocato usato dal maestro indiano durante gli scontri."
+    },
+    {
+      "parola": "TIGERSHOT",
+      "definizione": "Il proiettile energetico lanciato dal campione thailandese con un gesto delle braccia."
+    },
+    {
+      "parola": "TIGERUPPERCUT",
+      "definizione": "Il montante caratteristico del campione thailandese di Muay Thai."
+    },
+    {
+      "parola": "SPINNINGPILEDRIVER",
+      "definizione": "La presa rotante devastante eseguita dal wrestler russo."
+    },
+    {
+      "parola": "ELECTRICTHUNDER",
+      "definizione": "La scarica elettrica che il combattente verde sprigiona dal proprio corpo."
+    },
+    {
+      "parola": "HYAKURETSUKYAKU",
+      "definizione": "La raffica di calci rapidissimi eseguita dalla combattente cinese."
+    },
+    {
+      "parola": "ANSATSUKEN",
+      "definizione": "Lo stile marziale tramandato dal maestro che ha addestrato Ryu e Ken."
+    },
+    {
+      "parola": "BUSHINRYU",
+      "definizione": "L'antica disciplina ninja tramandata dal maestro di Guy e dalla sua allieva americana."
+    },
+    {
+      "parola": "SATSUINOHADO",
+      "definizione": "L'energia malvagia che spinge alcuni guerrieri verso una forza distruttiva incontrollata."
+    },
+    {
+      "parola": "PSYCHOPOWER",
+      "definizione": "La forza psichica che alimenta i poteri del capo di Shadaloo."
+    },
+    {
+      "parola": "PSYCHODRIVE",
+      "definizione": "Il dispositivo usato per amplificare l'energia psichica del dittatore."
+    },
+    {
+      "parola": "YOGABLAST",
+      "definizione": "La scarica di energia a distanza usata dal maestro indiano, distinta dal suo soffio infuocato."
+    }
+  ]
+}

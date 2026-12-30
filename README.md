@@ -1,1 +1,143 @@
-# cruciverba.github.io
+# Cruciverba
+
+Cruciverba in italiano, con motore di gioco separato dai dati.
+
+## Struttura
+
+```
+cruciverba/
+├── index.html              # pagina principale (entry point)
+├── assets/
+│   ├── stile.css           # stile
+│   └── motore.js           # motore di gioco (non conosce il contenuto)
+├── puzzle/
+│   ├── indice.json         # manifest: elenco dei puzzle disponibili
+│   ├── 001-natale.json     # dati del puzzle "Natale" (indipendente)
+│   ├── 002-estate.json     # dati del puzzle "Estate" (indipendente)
+│   ├── 003-misto.json      # dati del puzzle "Misto" (estate+informatica)
+│   └── 004-manga.json      # dati del puzzle "Manga" (indipendente)
+└── strumenti/
+    ├── genera_puzzle.py    # generatore/validatore per nuovi puzzle
+    └── pool/
+        ├── natale.json       # pool di parole del tema natalizio (default)
+        ├── estate.json       # pool di parole a tema estivo
+        ├── informatica.json  # pool di parole a tema informatica
+        └── manga.json        # pool di parole a tema manga/anime
+```
+
+Il motore carica `puzzle/indice.json`, sceglie il puzzle (parametro
+`?puzzle=id`, altrimenti il primo) e-ne legge il file JSON. I dati sono
+totalmente separati dal codice: si può aggiungere un puzzle nuovo senza
+toccare `index.html`, `stile.css` o `motore.js`.
+
+## Uso
+
+Servito da Apache (DocumentRoot `/srv/www`):
+
+    http://localhost/proveai/cruciverba/
+
+In pagina c'è un selettore per scegliere il cruciverba: alla selezione
+l'URL viene aggiornato con `?puzzle=id` (condivisibile e persistente al
+refresh).
+
+## Funzioni del motore
+
+- Griglia cliccabile, evidenziazione della parola corrente
+- Tastiera fisica (A–Z, frecce, Backspace, Spazio per cambiare direzione)
+- Tastiera su schermo attivabile (mobile)
+- Elenco indizi orizzontali/verticali cliccabili
+- **Verifica**: segnala in rosso le lettere errate
+- **Suggerimento**: rivela la cella selezionata
+- **Soluzione**: rivela tutto (con conferma)
+- **Pulisci**: azzera la griglia
+- Progresso e banner di completamento con tempo
+- Salvataggio automatico per puzzle (localStorage)
+
+## Schema JSON di un puzzle
+
+```json
+{
+  "id": "001-natale",
+  "titolo": "Natale",
+  "sottotitolo": "Cruciverba a tema delle feste",
+  "difficolta": "Facile",
+  "autore": "...",
+  "data": "2026-12-26",
+  "griglia": {
+    "righe": 11,
+    "colonne": 11,
+    "caselleNere": [[0, 0], [0, 1], ...]
+  },
+  "soluzione": ["C..EPIFANIA", "..."],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 0,
+      "testo": "Quella della messa di mezzanotte"
+    }
+  ]
+}
+```
+
+Note:
+
+- `soluzione`: una stringa per riga; `.` indica casella nera, le lettere
+  sono A–Z maiuscole **senza accenti** (le parole non hanno accenti).
+- `indizi`: `numero` è la numerazione classica (assegnata scansionando le
+  righe); `riga`/`colonna` sono l'indice 0-based della cella iniziale.
+- Le parole si incrociano solo su lettere uguali; ogni corsa bianca di
+  lunghezza ≥ 2 corrisponde a esattamente un indizio.
+
+## Creare un nuovo puzzle
+
+1. Prepara il file delle parole del tema in `strumenti/pool/<tema>.json`
+   (copia `natale.json` come punto di partenza):
+
+   ```json
+   {
+     "tema": "Estate",
+     "parole": [
+       { "parola": "SPIAGGIA", "definizione": "sabbia e mare" },
+       { "parola": "GELATO", "definizione": "dolore al freddo d'estate" }
+     ]
+   }
+   ```
+
+   Regole: parole A–Z **senza accenti** (gli accenti vengono rimossi
+   automaticamente), almeno 3 lettere, definizione obbligatoria. Duplicati
+   e parole troppo corte vengono ignorati con un avviso; il resto è errore.
+2. Genera e prova seed diversi finché la griglia è soddisfacente:
+
+   ```bash
+   cd strumenti
+   python3 genera_puzzle.py --pool pool/estate.json --righe 11 --colonne 11 \
+       --output ../puzzle/003-estate.json --seed 123 --tentativi 400 \
+       --titolo "Estate" --sottotitolo "Cruciverba delle vacanze" --difficolta "Medio"
+   ```
+
+   Senza `--pool` viene usato il default `pool/natale.json`. Con più file
+   i pool vengono uniti in un unico elenco (i duplicati tra pool sono
+   scartati con un avviso): `--pool pool/estate.json pool/informatica.json`.
+   Con `--tutti-i-pool` invece vengono uniti automaticamente **tutti** i file
+   `.json` della cartella `pool/`, senza doverli elencare: il generatore
+   piazza solo le parole che stanno in griglia. Con molti pool la ricerca è
+   più lenta: conviene ridurre `--tentativi` (es. 200–400).
+   Il seed è riproducibile: stesso seed + stesso pool = stesso puzzle.
+   Il plot in console mostra la griglia e la numerazione.
+3. Aggiungi la voce in `puzzle/indice.json`:
+
+   ```json
+   { "id": "002-estate", "file": "002-estate.json",
+     "titolo": "Estate", "sottotitolo": "...", "difficolta": "Medio" }
+   ```
+
+Il generatore valida automaticamente: ogni corsa bianca ≥ 2 deve
+corrispondere a una parola piazzata e ogni cella bianca deve essere
+coperta da almeno una parola.
+
+## Requisiti
+
+- Nessun dipendenza: HTML/CSS/JS vanilla + Python 3 stdlib (solo per il
+  generatore).

@@ -1,0 +1,678 @@
+{
+  "id": "005-harrypotter",
+  "titolo": "Harry Potter 005",
+  "sottotitolo": "Cruciverba a tema Harry Potter",
+  "difficolta": "Alto",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2026-12-29",
+  "griglia": {
+    "righe": 17,
+    "colonne": 17,
+    "caselleNere": [
+      [
+        0,
+        15
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        14
+      ],
+      [
+        4,
+        15
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        6,
+        15
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        12,
+        8
+      ],
+      [
+        12,
+        9
+      ],
+      [
+        12,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        6
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        9
+      ],
+      [
+        13,
+        10
+      ],
+      [
+        13,
+        11
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        7
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        15,
+        3
+      ],
+      [
+        15,
+        4
+      ],
+      [
+        15,
+        5
+      ],
+      [
+        15,
+        6
+      ],
+      [
+        15,
+        7
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        15,
+        9
+      ],
+      [
+        15,
+        10
+      ],
+      [
+        15,
+        11
+      ],
+      [
+        15,
+        13
+      ],
+      [
+        15,
+        15
+      ],
+      [
+        16,
+        12
+      ],
+      [
+        16,
+        13
+      ],
+      [
+        16,
+        15
+      ]
+    ]
+  },
+  "soluzione": [
+    "EXPECTOPATRONUM.W",
+    "..E.............I",
+    "..T.NOTTETEMPO..N",
+    "C.R...H.S..A....G",
+    "O.I...E.E..N.G..A",
+    "D.F.S.S.RAPTOR..R",
+    "A.I.E.E.C..E.I..D",
+    "LACARNUMINFLAMARI",
+    "I.U.P.S.T..L.M..U",
+    "S.S.E...O..O.S..M",
+    "C.TINA.L..R..O..L",
+    "I.O.T.MEZZOSANGUE",
+    "A.T.E..T..N.C.U.V",
+    "..A.S..A....C.I.I",
+    "POLVERE.CONSIGLIO",
+    "..U.........O.I.S",
+    "TESTADIPORCO..N.A"
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 0,
+      "testo": "La formula completa dell'incantesimo che evoca una figura protettiva contro i Dissennatori."
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 2,
+      "testo": "L'incantesimo che immobilizza completamente il corpo del bersaglio."
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 16,
+      "testo": "L'incantesimo che permette di far levitare oggetti."
+    },
+    {
+      "numero": 4,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 4,
+      "testo": "L'autobus notturno viola a tre piani per maghi in difficoltà"
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 6,
+      "testo": "Il fratello maggiore di Newt Scamander, celebre Auror"
+    },
+    {
+      "numero": 6,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 8,
+      "testo": "Il gruppo segreto di difesa addestrato da Harry (E.S.)"
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 11,
+      "testo": "Uno dei Doni della Morte: il capo d'abbigliamento che rende invisibili, tramandato nella famiglia Potter"
+    },
+    {
+      "numero": 8,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 0,
+      "testo": "Il traditore dei Malandrini, Animago topo (Peter Minus)"
+    },
+    {
+      "numero": 9,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 13,
+      "testo": "Il cacciatore di taglie incaricato di dare la caccia a Newt e alle creature che protegge."
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 4,
+      "testo": "La capacità rara di parlare con i serpenti"
+    },
+    {
+      "numero": 11,
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 8,
+      "testo": "Il cognome italiano del primo professore di Difesa contro le Arti Oscure"
+    },
+    {
+      "numero": 12,
+      "direzione": "orizzontale",
+      "riga": 7,
+      "colonna": 0,
+      "testo": "La formula cinematografica usata per incendiare il mantello di un insegnante durante una partita di Quidditch."
+    },
+    {
+      "numero": 13,
+      "direzione": "orizzontale",
+      "riga": 10,
+      "colonna": 2,
+      "testo": "L'Auror americana del MACUSA compagna di Newt"
+    },
+    {
+      "numero": 14,
+      "direzione": "verticale",
+      "riga": 10,
+      "colonna": 7,
+      "testo": "La strega della famiglia Lestrange legata al passato di Newt e Theseus"
+    },
+    {
+      "numero": 15,
+      "direzione": "verticale",
+      "riga": 10,
+      "colonna": 10,
+      "testo": "Il migliore amico di Harry, sesto dei fratelli Weasley, rosso di capelli e di famiglia numerosa"
+    },
+    {
+      "numero": 16,
+      "direzione": "orizzontale",
+      "riga": 11,
+      "colonna": 6,
+      "testo": "Mago con genitori in parte maghi e in parte Babbani"
+    },
+    {
+      "numero": 17,
+      "direzione": "verticale",
+      "riga": 11,
+      "colonna": 12,
+      "testo": "Richiama un oggetto a distanza"
+    },
+    {
+      "numero": 18,
+      "direzione": "verticale",
+      "riga": 11,
+      "colonna": 14,
+      "testo": "La località cinese dove avviene la nascita dei gemelli magici"
+    },
+    {
+      "numero": 19,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 0,
+      "testo": "Ingrediente macinato per pozioni e incantesimi"
+    },
+    {
+      "numero": 20,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 8,
+      "testo": "L'organo legato al governo magico e alla scuola"
+    },
+    {
+      "numero": 21,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 0,
+      "testo": "La taverna appartata di Hogsmeade legata ad Aberforth"
+    }
+  ]
+}

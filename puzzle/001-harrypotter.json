@@ -1,0 +1,404 @@
+{
+  "id": "001-harrypotter",
+  "titolo": "Harry Potter 001",
+  "sottotitolo": "Cruciverba a tema Harry Potter",
+  "difficolta": "Alto",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2026-12-29",
+  "griglia": {
+    "righe": 13,
+    "colonne": 13,
+    "caselleNere": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        9
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        12,
+        0
+      ],
+      [
+        12,
+        1
+      ]
+    ]
+  },
+  "soluzione": [
+    "N.....IMPERIO",
+    "E.M..M.O.....",
+    "W.O..E.L.N..M",
+    "TARANTALLEGRA",
+    "..S..R.I.V..N",
+    "A.MALOCCHIO.G",
+    "N.O..P.C.L..I",
+    "I.R..O.I.LETA",
+    "MEDAGLIONE..M",
+    "A.R..V....V.O",
+    "G.E.REDUCTO.R",
+    "O....R....T.T",
+    "..MALEDIZIONE"
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 0,
+      "testo": "Il magizoologo autore del manuale sulle creature magiche, sempre in viaggio con una valigia piena di animali fantastici."
+    },
+    {
+      "numero": 2,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 6,
+      "testo": "L'anatema che sottomette la volontà altrui"
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 7,
+      "testo": "Creatura mutaforma che assume la forma della paura peggiore"
+    },
+    {
+      "numero": 4,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 2,
+      "testo": "Evoca il Marchio Nero nel cielo"
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 5,
+      "testo": "La rete di camini collegati che consente ai maghi di spostarsi o comunicare a distanza."
+    },
+    {
+      "numero": 6,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 9,
+      "testo": "Lo studente impacciato ma coraggioso che distrusse il serpente di Voldemort"
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 12,
+      "testo": "Il seguace del Signore Oscuro contrassegnato dal Marchio Nero."
+    },
+    {
+      "numero": 8,
+      "direzione": "orizzontale",
+      "riga": 3,
+      "colonna": 0,
+      "testo": "Costringe a ballare freneticamente"
+    },
+    {
+      "numero": 9,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 0,
+      "testo": "Il mago in grado di trasformarsi liberamente in un animale specifico"
+    },
+    {
+      "numero": 10,
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 2,
+      "testo": "L'Auror veterano con un occhio magico capace di ruotare indipendentemente e vedere attraverso molti oggetti."
+    },
+    {
+      "numero": 11,
+      "direzione": "orizzontale",
+      "riga": 7,
+      "colonna": 9,
+      "testo": "La strega della famiglia Lestrange legata al passato di Newt e Theseus"
+    },
+    {
+      "numero": 12,
+      "direzione": "orizzontale",
+      "riga": 8,
+      "colonna": 0,
+      "testo": "L'Horcrux di Salazar Serpeverde cercato da R.A.B."
+    },
+    {
+      "numero": 13,
+      "direzione": "verticale",
+      "riga": 9,
+      "colonna": 10,
+      "testo": "L'impegno magico infrangibile suggellato tra Piton e Narcissa"
+    },
+    {
+      "numero": 14,
+      "direzione": "orizzontale",
+      "riga": 10,
+      "colonna": 4,
+      "testo": "L'incantesimo che frantuma oggetti solidi"
+    },
+    {
+      "numero": 15,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 2,
+      "testo": "La categoria più grave e pericolosa di arti oscure"
+    }
+  ]
+}

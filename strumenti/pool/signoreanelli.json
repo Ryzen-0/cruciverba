@@ -1,0 +1,806 @@
+{
+  "tema": "Il Signore degli Anelli",
+  "descrizione": "Personaggi, luoghi e oggetti della Terra di Mezzo secondo la classica traduzione italiana — pool a tema Tolkien, copre ne Il Signore degli Anelli, ne Lo Hobbit e negli Anelli del Potere",
+  "parole": [
+    {
+      "parola": "HOBBIT",
+      "definizione": "Popolino basso dai piedi pelosi che vive nelle case sotterranee della Contea"
+    },
+    {
+      "parola": "CONTEA",
+      "definizione": "La terra pacifica degli hobbit da cui parte la Compagnia dell'Anello (the Shire)"
+    },
+    {
+      "parola": "BAGGINS",
+      "definizione": "La famiglia hobbit a cui appartengono Bilbo e Frodo"
+    },
+    {
+      "parola": "BILBO",
+      "definizione": "Il hobbit ladro della Contea che trovò l'Unico Anello e vinse il gioco degli indovinelli con Gollum"
+    },
+    {
+      "parola": "FRODO",
+      "definizione": "Il portatore dell'Anello, nipote di Bilbo, che intraprese il viaggio verso Mordor"
+    },
+    {
+      "parola": "SAMVISE",
+      "definizione": "Il leale giardiniere e compagno di Frodo nel viaggio (Samwise Gamgee)"
+    },
+    {
+      "parola": "MERIADOC",
+      "definizione": "Cugino di Frodo, uno dei quattro hobbit della Compagnia, soprannominato Merry"
+    },
+    {
+      "parola": "PIPINO",
+      "definizione": "Il più giovane dei hobbit della Compagnia, del clan dei Took (Peregrin Took)"
+    },
+    {
+      "parola": "TOOK",
+      "definizione": "Il clan hobbit a cui appartengono Meriadoc e Pipino"
+    },
+    {
+      "parola": "GOLLUM",
+      "definizione": "La creatura corrotta dall'Anello, che possedette per secoli; il suo altro io è Sméagol"
+    },
+    {
+      "parola": "SAURON",
+      "definizione": "Il primo Signore Oscuro, forgiatore dell'Unico Anello per dominare tutti i Popoli Liberi"
+    },
+    {
+      "parola": "CELEBRIMBOR",
+      "definizione": "Il fabbro elfo che forgiò gli Anelli del Potere, ingannato da Sauron"
+    },
+    {
+      "parola": "ANELLO",
+      "definizione": "Il prezioso del Signore Oscuro, forgiato nel fuoco del vulcano di Mordor, trovato da Bilbo e destinato a essere distrutto"
+    },
+    {
+      "parola": "PALANTIR",
+      "definizione": "Le pietre vedenti; quella custodita a Isengard fu usata per comunicare con il Signore Oscuro"
+    },
+    {
+      "parola": "GANDALF",
+      "definizione": "Il mago Grigio, poi Bianco, che combatté un Balrog sul ponte di Khazad-dûm"
+    },
+    {
+      "parola": "SARUMAN",
+      "definizione": "Il mago Bianco traditore della Compagnia, signore di Isengard e possessore di un palantir"
+    },
+    {
+      "parola": "RADAGAST",
+      "definizione": "Uno dei cinque maghi, il Brunastro, amico degli animali e delle piante"
+    },
+    {
+      "parola": "ARAGORN",
+      "definizione": "L'erede di Isildur, cresciuto come Ranger del Nord, incoronato re di Gondor"
+    },
+    {
+      "parola": "LEGOLAS",
+      "definizione": "L'elfo arciere, figlio del re dei boschi, compagno della Compagnia"
+    },
+    {
+      "parola": "GIMLI",
+      "definizione": "Il nano che combatte con ascia e martello, figlio di Glóin, amico di Legolas"
+    },
+    {
+      "parola": "BOROMIR",
+      "definizione": "Il figlio del Governatore di Gondor, caduto nel tentativo di prendere l'Anello e redento in battaglia"
+    },
+    {
+      "parola": "DENETHOR",
+      "definizione": "Il Governatore di Gondor, padre di Boromir e Faramir, insidiato dall'Anello"
+    },
+    {
+      "parola": "FARAMIR",
+      "definizione": "Il figlio minore del Governatore di Gondor, che catturò inizialmente gli hobbit sulle rive del fiume"
+    },
+    {
+      "parola": "ELROND",
+      "definizione": "Il signore elfo di Rivendell, di sangue misto elfo e umano, che presiedette il Concilio dell'Anello"
+    },
+    {
+      "parola": "GALADRIEL",
+      "definizione": "La signora elfa dei boschi d'oro, tra le più potenti degli Elfi, che mise alla prova la Compagnia"
+    },
+    {
+      "parola": "CELEBORN",
+      "definizione": "Il signore elfo dei boschi d'oro, marito di Galadriel e padre di Arwen"
+    },
+    {
+      "parola": "ARWEN",
+      "definizione": "La figlia di Elrond, elfa che scelse la mortalità per seguire Aragorn"
+    },
+    {
+      "parola": "RIVENDELL",
+      "definizione": "La valle elfica nascosta del Nord, retta da Elrond, dove si formò la Compagnia dell'Anello"
+    },
+    {
+      "parola": "THORIN",
+      "definizione": "Il signore nano che bramava riavere la Montagna Solitaria dal drago, soprannominato Scudo di Quercia"
+    },
+    {
+      "parola": "SCUDODQUERCIA",
+      "definizione": "Il soprannome di Thorin, guadagnato in battaglia difendendo i nani con uno scudo di quercia (Oakenshield)"
+    },
+    {
+      "parola": "EREBOR",
+      "definizione": "La Montagna Solitaria, il grande regno nano occupato dal drago Smaug"
+    },
+    {
+      "parola": "SMAUG",
+      "definizione": "Il drago che saccheggiò Erebor e fu ucciso da un uomo con una freccia nera"
+    },
+    {
+      "parola": "PUNGOLO",
+      "definizione": "La piccola spada elfa dei hobbit, trovata da Bilbo nel bottino dei troll (Sting)"
+    },
+    {
+      "parola": "ARKENGEMMA",
+      "definizione": "Il grande gioiello bianco dei nani, scoperto a Erebor, simbolo di speranza per Thorin (Arkenstone)"
+    },
+    {
+      "parola": "BARBALBERO",
+      "definizione": "Il più antico e potente degli Ent, che svegliò i pastori alberi di Fangorn (Treebeard)"
+    },
+    {
+      "parola": "ENTI",
+      "definizione": "I pastori camminanti delle foreste, scossi dalle parole dei maghi; Barbalbero è il loro capo"
+    },
+    {
+      "parola": "BOMBADIL",
+      "definizione": "L'enigmatico immortale che vive nella Vecchia Foresta, canta per la sua barca e salvò gli hobbit dai tumuli"
+    },
+    {
+      "parola": "SHELOB",
+      "definizione": "Il ragno gigante discendente di Ungoliant, che abita nel passo verso Mordor"
+    },
+    {
+      "parola": "BALROG",
+      "definizione": "Il demonio di fuoco antico che dimora sotto Moria; Gandalf lo vinse sul ponte di Khazad-dûm"
+    },
+    {
+      "parola": "MORIA",
+      "definizione": "Il grande antico regno nano sotto le Montagne Nebbiose, ora dimora di ombre e demoni (Khazad-dûm)"
+    },
+    {
+      "parola": "GOBLIN",
+      "definizione": "Le creature brutte e malvagie delle tenebre; il loro grande re abita nelle Montagne Nebbiose"
+    },
+    {
+      "parola": "URUK",
+      "definizione": "La razza di orchi più grandi e forti, resistenti alla luce del sole, allevati da Saruman e Sauron"
+    },
+    {
+      "parola": "ORCO",
+      "definizione": "Il soldato del Signore Oscuro, nemico dei Popoli Liberi, nato dal dolore e dall'odio"
+    },
+    {
+      "parola": "ISILDUR",
+      "definizione": "Il figlio di Elendil che tagliò l'Anello dalla mano di Sauron con il frammento di Narsil"
+    },
+    {
+      "parola": "ELENDEL",
+      "definizione": "Il nobile di Númenor, fondatore dei regni di Arnor e Gondor, caduto in battaglia contro Sauron"
+    },
+    {
+      "parola": "NUMENOR",
+      "definizione": "L'isola-regno degli uomini, dono dei Valar, distrutta e sommersa per aver sfidato Sauron"
+    },
+    {
+      "parola": "GONDOR",
+      "definizione": "Il regno degli uomini del Sud, dalla capitale Minas Tirith, alleato di Rohan"
+    },
+    {
+      "parola": "ROHAN",
+      "definizione": "Il regno dei cavalieri a cavallo, guidato da Edoras, in guerra contro Mordor"
+    },
+    {
+      "parola": "THEODEN",
+      "definizione": "Il re di Rohan, stregato dal servitore dal nome di Verme di Lingua, che si riscattò in battaglia"
+    },
+    {
+      "parola": "EOMER",
+      "definizione": "Il nipote focoso del re di Rohan, poi suo maresciallo"
+    },
+    {
+      "parola": "EOWYN",
+      "definizione": "La nipote del re di Rohan, che colpì a morte il Signore dei Nazgûl"
+    },
+    {
+      "parola": "GRIMA",
+      "definizione": "Il consigliere traditore soprannominato Verme di Lingua, che stregò il re di Rohan e servì Saruman"
+    },
+    {
+      "parola": "MORDOR",
+      "definizione": "La terra di tenebre e fuoco, regno di Sauron, dove fu forgiato l'Unico Anello"
+    },
+    {
+      "parola": "OSGILIATH",
+      "definizione": "L'antica città di Gondor divisa dal grande fiume, in rovina durante la guerra"
+    },
+    {
+      "parola": "PELENNOR",
+      "definizione": "Il campo davanti alle porte di Minas Tirith, dove la carica dei cavalieri rohirrim fermò gli orchi"
+    },
+    {
+      "parola": "ANDUIN",
+      "definizione": "Il grande fiume da cui prendono vita Osgiliath e Minas Tirith"
+    },
+    {
+      "parola": "NAZGUL",
+      "definizione": "I nove servi non-morti del Signore Oscuro a cavallo alato; il loro capo è il Re Stregone"
+    },
+    {
+      "parola": "ARDA",
+      "definizione": "Il mondo creato da Tolkien"
+    },
+    {
+      "parola": "HOBBITON",
+      "definizione": "Il villaggio della Contea, casa di Frodo e Sam"
+    },
+    {
+      "parola": "BREE",
+      "definizione": "Il crocevia con la locanda del Puledro"
+    },
+    {
+      "parola": "LOTHLOIEN",
+      "definizione": "Il bosco dorato di Galadriel"
+    },
+    {
+      "parola": "BARADDUR",
+      "definizione": "La fortezza con l'Occhio"
+    },
+    {
+      "parola": "ISENGARD",
+      "definizione": "La torre di Saruman"
+    },
+    {
+      "parola": "FANGORN",
+      "definizione": "La foresta abitata dagli Ent"
+    },
+    {
+      "parola": "MINASTIRITH",
+      "definizione": "La città bianca su sette livelli"
+    },
+    {
+      "parola": "EDORAS",
+      "definizione": "La capitale di Rohan"
+    },
+    {
+      "parola": "ANDURIL",
+      "definizione": "La spada riforgiata di Aragorn"
+    },
+    {
+      "parola": "MITHRIL",
+      "definizione": "Il metallo leggero e resistente"
+    },
+    {
+      "parola": "LEMBAS",
+      "definizione": "Il pane di viaggio elfico"
+    },
+    {
+      "parola": "CORNO",
+      "definizione": "Il corno del richiamo di Gondor"
+    },
+    {
+      "parola": "AMONHEN",
+      "definizione": "La collina della Compagnia"
+    },
+    {
+      "parola": "CARADHRAS",
+      "definizione": "Il passo innevato sulle montagne"
+    },
+    {
+      "parola": "CIRITH",
+      "definizione": "Il passo verso la torre"
+    },
+    {
+      "parola": "VALINOR",
+      "definizione": "Le terre immortali a Occidente"
+    },
+    {
+      "parola": "SILMARILLION",
+      "definizione": "Le cronache della Prima Era"
+    },
+    {
+      "parola": "ILUVATAR",
+      "definizione": "Eru, l'Unico Creatore di Arda e dei Figli d'Illúvatar nel Silmarillion"
+    },
+    {
+      "parola": "AINUR",
+      "definizione": "Gli spiriti angelici creati da Eru prima del mondo, divisi in Valar e Maiar"
+    },
+    {
+      "parola": "VALAR",
+      "definizione": "Le potenze angeliche che diedero forma ad Arda e dimorano in Valinor"
+    },
+    {
+      "parola": "MAIAR",
+      "definizione": "Gli spiriti minori al servizio dei Valar, tra cui Gandalf, Saruman e Sauron"
+    },
+    {
+      "parola": "MANWE",
+      "definizione": "Il Re dei Valar, signore dell'aria e dei venti"
+    },
+    {
+      "parola": "VARDA",
+      "definizione": "La Regina delle Stelle, venerata dagli Elfi come Elbereth"
+    },
+    {
+      "parola": "ULMO",
+      "definizione": "Il Signore delle Acque, spesso vicino ai destini dei Noldor e dei Dúnedain"
+    },
+    {
+      "parola": "AULE",
+      "definizione": "Il Vala fabbro e artefice, creatore dei Nani e maestro di Sauron in origine"
+    },
+    {
+      "parola": "YAVANNA",
+      "definizione": "La Vala delle piante e dei frutti, creatrice degli Ent e dei Due Alberi"
+    },
+    {
+      "parola": "MANDOS",
+      "definizione": "Il Vala giudice dei morti, custode delle aule dove riposano gli spiriti"
+    },
+    {
+      "parola": "NIENNA",
+      "definizione": "La Vala del cordoglio e della compassione, maestra di Olórin (Gandalf)"
+    },
+    {
+      "parola": "TULKAS",
+      "definizione": "Il Vala più forte fisicamente, campione contro Melkor"
+    },
+    {
+      "parola": "MELKOR",
+      "definizione": "Il primo Signore Oscuro, poi chiamato Morgoth dai Noldor"
+    },
+    {
+      "parola": "MORGOTH",
+      "definizione": "Il Vala ribelle che corruppe Arda e rubò i Silmaril"
+    },
+    {
+      "parola": "FEANOR",
+      "definizione": "Il più abile dei Noldor, artefice dei Silmaril e autore del giuramento fatale"
+    },
+    {
+      "parola": "FINGOLFIN",
+      "definizione": "Fratellastro di Fëanor e Alto Re dei Noldor che sfidò Morgoth a duello"
+    },
+    {
+      "parola": "FINROD",
+      "definizione": "Re elfico di Nargothrond, amico degli Uomini e caduto per Beren"
+    },
+    {
+      "parola": "TURGON",
+      "definizione": "Re di Gondolin, la città nascosta tra le montagne"
+    },
+    {
+      "parola": "GONDOLIN",
+      "definizione": "La città segreta dei Noldor nelle Montagne Circondanti, tradita da Maeglin"
+    },
+    {
+      "parola": "BELERIAND",
+      "definizione": "L'antica regione occidentale della Terra di Mezzo, sommersa alla fine della Prima Era"
+    },
+    {
+      "parola": "ANGABAND",
+      "definizione": "La fortezza sotterranea di Morgoth ai piedi del Thangorodrim"
+    },
+    {
+      "parola": "UTUMNO",
+      "definizione": "La prima roccaforte di Morgoth nel profondo Nord"
+    },
+    {
+      "parola": "SILMARIL",
+      "definizione": "I tre gioielli luminosi creati da Fëanor con la luce dei Due Alberi"
+    },
+    {
+      "parola": "TELPERION",
+      "definizione": "L'Albero d'Argento di Valinor, fonte della luce lunare"
+    },
+    {
+      "parola": "LAURELIN",
+      "definizione": "L'Albero d'Oro di Valinor, fonte della luce solare"
+    },
+    {
+      "parola": "UNGOLIANT",
+      "definizione": "L'entità aracnide primordiale che divorò i Due Alberi, madre di Shelob"
+    },
+    {
+      "parola": "BEREN",
+      "definizione": "L'eroe mortale che conquistò un Silmaril dalla corona di Morgoth con Lúthien"
+    },
+    {
+      "parola": "LUTHIEN",
+      "definizione": "La principessa elfica che danzò davanti a Morgoth e scelse la mortalità"
+    },
+    {
+      "parola": "HURIN",
+      "definizione": "Signore di Dor-lómin, maledetto da Morgoth a guardare la rovina dei suoi figli"
+    },
+    {
+      "parola": "TURIN",
+      "definizione": "Figlio di Húrin, tragico eroe legato a Gurthang e al drago Glaurung"
+    },
+    {
+      "parola": "GLAURUNG",
+      "definizione": "Il padre dei draghi, primo drago di fuoco di Morgoth"
+    },
+    {
+      "parola": "ANCALAGON",
+      "definizione": "Il più grande dei draghi alati di Morgoth, abbattuto da Eärendil"
+    },
+    {
+      "parola": "EARENDIL",
+      "definizione": "Il marinaio mezzelfo che solcò i cieli su Vingilot per chiedere aiuto ai Valar"
+    },
+    {
+      "parola": "GORTHAUR",
+      "definizione": "L'antico nome con cui gli Elfi del Beleriand conoscevano Sauron"
+    },
+    {
+      "parola": "THURINGWETHIL",
+      "definizione": "Messaggera vampira al servizio di Sauron nella Prima Era"
+    },
+    {
+      "parola": "NOLDOR",
+      "definizione": "La stirpe degli Elfi più portata all'artigianato e alla conoscenza"
+    },
+    {
+      "parola": "SINDA",
+      "definizione": "Gli Elfi Grigi rimasti nella Terra di Mezzo, come Thingol e Legolas"
+    },
+    {
+      "parola": "VANYAR",
+      "definizione": "La stirpe degli Elfi più vicina ai Valar in Valinor"
+    },
+    {
+      "parola": "TLERI",
+      "definizione": "Gli Elfi del mare, abili navigatori e costruttori di navi"
+    },
+    {
+      "parola": "DUNEDAIN",
+      "definizione": "I discendenti dei Númenóreani rimasti nella Terra di Mezzo"
+    },
+    {
+      "parola": "ARNOR",
+      "definizione": "Il regno del Nord fondato da Elendil, poi frammentato"
+    },
+    {
+      "parola": "ANNUMINAS",
+      "definizione": "Antica capitale di Arnor sulle rive del lago Nenuial"
+    },
+    {
+      "parola": "FORNOST",
+      "definizione": "Ultima capitale del regno settentrionale di Arnor"
+    },
+    {
+      "parola": "ANGMAR",
+      "definizione": "Il regno oscuro del Nord governato dal Re Stregone"
+    },
+    {
+      "parola": "CARNDUM",
+      "definizione": "La capitale di Angmar"
+    },
+    {
+      "parola": "RANGER",
+      "definizione": "I raminghi del Nord che sorvegliavano i confini, come Aragorn"
+    },
+    {
+      "parola": "BARD",
+      "definizione": "L'arciere di Valle che abbatté Smaug con la Freccia Nera"
+    },
+    {
+      "parola": "VALLE",
+      "definizione": "La città umana ai piedi di Erebor, ricostruita dopo la morte di Smaug"
+    },
+    {
+      "parola": "BOSCOATRO",
+      "definizione": "La grande foresta a est dell'Anduin, un tempo Verde Bosco"
+    },
+    {
+      "parola": "THRANDUIL",
+      "definizione": "Il re degli Elfi silvani del Bosco Atro, padre di Legolas"
+    },
+    {
+      "parola": "BEORN",
+      "definizione": "Il mutapelle capace di assumere l'aspetto di un grande orso nero"
+    },
+    {
+      "parola": "BALIN",
+      "definizione": "Nano compagno di Thorin che tentò di riconquistare Moria"
+    },
+    {
+      "parola": "DAIN",
+      "definizione": "Signore dei Nani dei Colli Ferrosi, poi re sotto la Montagna"
+    },
+    {
+      "parola": "GLOIN",
+      "definizione": "Nano compagno di Thorin e padre di Gimli"
+    },
+    {
+      "parola": "BOMBUR",
+      "definizione": "Il più robusto dei nani al seguito di Thorin"
+    },
+    {
+      "parola": "FILI",
+      "definizione": "Uno dei fratelli nani nipoti di Thorin, caduto ai Cinque Eserciti"
+    },
+    {
+      "parola": "KILI",
+      "definizione": "Fratello di Fíli, caduto difendendo Thorin"
+    },
+    {
+      "parola": "AZOG",
+      "definizione": "Il signore degli Orchi di Moria che uccise Thrór"
+    },
+    {
+      "parola": "BOLG",
+      "definizione": "Figlio di Azog, guida dell'esercito alla Battaglia dei Cinque Eserciti"
+    },
+    {
+      "parola": "GRANBURRONE",
+      "definizione": "Altro nome italiano per indicare la valle rifugio di Elrond (Rivendell)"
+    },
+    {
+      "parola": "PUIANERO",
+      "definizione": "La locanda di Brea dove la Compagnia incontra Grampasso"
+    },
+    {
+      "parola": "GRAMPASSO",
+      "definizione": "Il soprannome con cui Aragorn si presenta a Brea"
+    },
+    {
+      "parola": "TUMULI",
+      "definizione": "Le colline infestate dagli spiriti dove gli hobbit furono catturati"
+    },
+    {
+      "parola": "VECCHIAFORESTA",
+      "definizione": "Il bosco ostile ai margini della Contea, patria di Tom Bombadil"
+    },
+    {
+      "parola": "LUNGOLAGO",
+      "definizione": "Esgaroth, la città costruita su palafitte sul Lago Lungo"
+    },
+    {
+      "parola": "NARSIL",
+      "definizione": "La spada di Elendil spezzata nella battaglia contro Sauron"
+    },
+    {
+      "parola": "GLAMDRING",
+      "definizione": "La spada elfica trovata da Gandalf nella tana dei troll, detta Martellenemici"
+    },
+    {
+      "parola": "ORCRIST",
+      "definizione": "La spada elfica di Thorin, detta Fendi-Orchi"
+    },
+    {
+      "parola": "COTEDIMAGLIA",
+      "definizione": "La corazza di mithril donata a Frodo da Bilbo"
+    },
+    {
+      "parola": "FIALA",
+      "definizione": "Il dono di Galadriel contenente la luce della stella di Eärendil"
+    },
+    {
+      "parola": "MIRROR",
+      "definizione": "Lo specchio di Lothlórien che mostra visioni del passato, presente o futuro"
+    },
+    {
+      "parola": "CORNODIGONDOR",
+      "definizione": "Il corno d'argento di Boromir, spezzato alla sua morte"
+    },
+    {
+      "parola": "RISO",
+      "definizione": "Athelas, l'erba curativa usata da Aragorn per guarire i feriti dal Respiro Nero"
+    },
+    {
+      "parola": "ATHELAS",
+      "definizione": "La pianta medicinale nota anche come Erba dei Re"
+    },
+    {
+      "parola": "RESPINERO",
+      "definizione": "Il male portato dai Nazgûl che colpisce Faramir e Éowyn"
+    },
+    {
+      "parola": "MORGUL",
+      "definizione": "La lama avvelenata del Re Stregone che ferì Frodo a Colle Vento"
+    },
+    {
+      "parola": "COLLEVENTO",
+      "definizione": "Amon Sûl, la collina dove Frodo fu colpito dalla lama di Morgul"
+    },
+    {
+      "parola": "BARAD",
+      "definizione": "Radice sindarin per torre, presente in Barad-dûr"
+    },
+    {
+      "parola": "MOUNTDOOM",
+      "definizione": "Orodruin, il vulcano di Mordor dove fu forgiato l'Unico Anello"
+    },
+    {
+      "parola": "ORODRUIN",
+      "definizione": "Il nome elfico del Monte Fato"
+    },
+    {
+      "parola": "NURN",
+      "definizione": "La fertile regione meridionale di Mordor che sfamava gli eserciti di Sauron"
+    },
+    {
+      "parola": "UDUN",
+      "definizione": "La valle fortificata all'ingresso settentrionale di Mordor"
+    },
+    {
+      "parola": "GORGOROTH",
+      "definizione": "L'altopiano desolato e vulcanico di Mordor"
+    },
+    {
+      "parola": "CIRITHUNGOL",
+      "definizione": "Il passo sorvegliato da Shelob e dalla torre degli orchi"
+    },
+    {
+      "parola": "MINASMORGUL",
+      "definizione": "L'antica Minas Ithil, caduta in mano ai Nazgûl"
+    },
+    {
+      "parola": "DOLGULDUR",
+      "definizione": "La fortezza nel sud del Bosco Atro dove si celava il Negromante"
+    },
+    {
+      "parola": "CAVERNE",
+      "definizione": "Le grotte scintillanti di Aglarond, custodite da Gimli e dai Nani"
+    },
+    {
+      "parola": "FOSSO",
+      "definizione": "Il Trombabotti, la valle fortificata di Rohan teatro della battaglia"
+    },
+    {
+      "parola": "HELMSDEEP",
+      "definizione": "Il nome originale del Fosso di Helm"
+    },
+    {
+      "parola": "DUNCLIVO",
+      "definizione": "La valle montuosa ai piedi di Isengard"
+    },
+    {
+      "parola": "ORTHANC",
+      "definizione": "La torre nera di pietra indistruttibile al centro di Isengard"
+    },
+    {
+      "parola": "CANCELLINERO",
+      "definizione": "La fortificazione che chiude l'accesso a Mordor da nord-ovest"
+    },
+    {
+      "parola": "PALUDE",
+      "definizione": "Le Paludi Morti, teatro di antiche battaglie dove affiorano volti"
+    },
+    {
+      "parola": "ITHILIEN",
+      "definizione": "La regione boscosa tra l'Anduin e i monti di Mordor"
+    },
+    {
+      "parola": "HARAD",
+      "definizione": "Le terre desertiche a sud di Gondor, patria degli Haradrim"
+    },
+    {
+      "parola": "RHUN",
+      "definizione": "Le vaste regioni orientali della Terra di Mezzo"
+    },
+    {
+      "parola": "UMBAR",
+      "definizione": "Il porto corsaro a sud di Gondor"
+    },
+    {
+      "parola": "ROHIRRIM",
+      "definizione": "Il popolo di cavalieri di Rohan"
+    },
+    {
+      "parola": "EASTLINGS",
+      "definizione": "Gli uomini dell'Est alleati di Sauron"
+    },
+    {
+      "parola": "DRUADAN",
+      "definizione": "Gli uomini dei boschi che guidarono i Rohirrim verso Minas Tirith"
+    },
+    {
+      "parola": "GHANBURI",
+      "definizione": "Il capo dei Drúedain che aiutò re Théoden"
+    },
+    {
+      "parola": "HALDIR",
+      "definizione": "L'elfo di Lothlórien che guidò la Compagnia ai confini del bosco"
+    },
+    {
+      "parola": "LINDON",
+      "definizione": "Il regno costiero elfico a ovest delle Montagne Azzurre"
+    },
+    {
+      "parola": "MITHLOND",
+      "definizione": "I Porti Grigi, da cui salpano le navi degli Elfi verso Occidente"
+    },
+    {
+      "parola": "CIIRDAN",
+      "definizione": "Il signore dei Porti Grigi, custode di Narya, l'Anello del Fuoco"
+    },
+    {
+      "parola": "NARYA",
+      "definizione": "Uno dei tre anelli elfici, con pietra rossa, portato da Gandalf"
+    },
+    {
+      "parola": "NENYA",
+      "definizione": "L'Anello d'Acqua, con pietra bianca, portato da Galadriel"
+    },
+    {
+      "parola": "VILYA",
+      "definizione": "L'Anello dell'Aria, il più potente dei tre elfici, portato da Elrond"
+    },
+    {
+      "parola": "ANNATAR",
+      "definizione": "Il Signore dei Doni, forma ingannevole assunta da Sauron con i fabbri di Eregion"
+    },
+    {
+      "parola": "EREGION",
+      "definizione": "Il regno elfico dove Celebrimbor forgiò gli Anelli del Potere"
+    },
+    {
+      "parola": "KHAZADDUM",
+      "definizione": "Il nome nanico di Moria, letteralmente Dimora dei Nani"
+    },
+    {
+      "parola": "DURIN",
+      "definizione": "Il capostipite dei Lungobarba, destinato a rinascere più volte"
+    },
+    {
+      "parola": "DISA",
+      "definizione": "Principessa nanica di Khazad-dûm nella serie Gli Anelli del Potere"
+    },
+    {
+      "parola": "ADAR",
+      "definizione": "Capo degli Orchi nelle Terre del Sud nella serie Gli Anelli del Potere"
+    },
+    {
+      "parola": "BRONWYN",
+      "definizione": "Guaritrice umana di Tirharad nella serie Gli Anelli del Potere"
+    },
+    {
+      "parola": "ARONDIR",
+      "definizione": "Elfo silvano di guardia nelle Terre del Sud nella serie Gli Anelli del Potere"
+    },
+    {
+      "parola": "HALBRAND",
+      "definizione": "Identità celata di Sauron nelle Terre del Sud e a Númenor"
+    },
+    {
+      "parola": "MIRIEL",
+      "definizione": "Regina reggente di Númenor nella Seconda Era"
+    },
+    {
+      "parola": "PHARAZON",
+      "definizione": "L'ultimo re di Númenor, trascinato alla rovina dall'orgoglio"
+    },
+    {
+      "parola": "PELAGIR",
+      "definizione": "Importante porto di Númenor e poi di Gondor"
+    },
+    {
+      "parola": "BARADUR",
+      "definizione": "Variante compatta per la fortezza di Sauron"
+    },
+    {
+      "parola": "BLACKSPEECH",
+      "definizione": "La Lingua Nera ideata da Sauron per i suoi servi"
+    },
+    {
+      "parola": "QUENYA",
+      "definizione": "L'Alto Elfico, lingua cerimoniale e poetica dei Noldor"
+    },
+    {
+      "parola": "SINDARIN",
+      "definizione": "La lingua elfica più diffusa nella Terra di Mezzo durante la Terza Era"
+    },
+    {
+      "parola": "KHUZDUL",
+      "definizione": "La lingua segreta dei Nani"
+    }
+  ]
+}

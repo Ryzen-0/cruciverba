@@ -1,0 +1,334 @@
+{
+  "tema": "Natale",
+  "descrizione": "Parole delle feste e dell'inverno — pool predefinito del generatore",
+  "parole": [
+    {
+      "parola": "PANETTONE",
+      "definizione": "Dolce lievitato tipico delle feste, con uvetta e canditi"
+    },
+    {
+      "parola": "CAPODANNO",
+      "definizione": "Il primo giorno dell'anno"
+    },
+    {
+      "parola": "BETLEMME",
+      "definizione": "Città della Giudea dove nacque Gesù"
+    },
+    {
+      "parola": "PROSECCO",
+      "definizione": "Vino spumante veneto, protagonista dei brindisi"
+    },
+    {
+      "parola": "GHIACCIO",
+      "definizione": "Acqua allo stato solido"
+    },
+    {
+      "parola": "BRINDISI",
+      "definizione": "Il gesto con cui si alzano i calici per gli auguri"
+    },
+    {
+      "parola": "PANDORO",
+      "definizione": "Dolce lievitato, spesso farcito con crema"
+    },
+    {
+      "parola": "PRESEPE",
+      "definizione": "La rappresentazione della nascita di Gesù"
+    },
+    {
+      "parola": "PASTORE",
+      "definizione": "Secondo il Vangelo, fu il primo ad andare ad adorare il neonato"
+    },
+    {
+      "parola": "TORRONE",
+      "definizione": "Dolce sardo a base di mandorle e miele"
+    },
+    {
+      "parola": "VIGILIA",
+      "definizione": "La sera che precede una grande festa"
+    },
+    {
+      "parola": "BAMBINO",
+      "definizione": "Il neonato di Betlemme, secondo il Vangelo"
+    },
+    {
+      "parola": "CAMELLO",
+      "definizione": "L'animale montato da uno dei Re Magi"
+    },
+    {
+      "parola": "INCENSO",
+      "definizione": "Resina aromatica bruciata in chiesa; uno dei doni dei Magi"
+    },
+    {
+      "parola": "STELLA",
+      "definizione": "L'astro che guidò i Magi a Betlemme"
+    },
+    {
+      "parola": "ALBERO",
+      "definizione": "Quello di Natale, addobbato con luci e palline"
+    },
+    {
+      "parola": "REGALO",
+      "definizione": "Ciò che si scarta sotto l'albero"
+    },
+    {
+      "parola": "ANGELO",
+      "definizione": "Il messaggero alato che annunziò la nascita di Gesù ai pastori"
+    },
+    {
+      "parola": "SLITTA",
+      "definizione": "Quella di Babbo Natale, trainata dalle renne"
+    },
+    {
+      "parola": "NASTRO",
+      "definizione": "La striscia con cui si imballa un pacco"
+    },
+    {
+      "parola": "BEFANA",
+      "definizione": "Secondo la tradizione, arriva l'6 gennaio su una scopa"
+    },
+    {
+      "parola": "TISANA",
+      "definizione": "Bevanda calda, spesso alle spezie, per il freddo invernale"
+    },
+    {
+      "parola": "MIRRA",
+      "definizione": "Resina profumata, uno dei doni dei Magi"
+    },
+    {
+      "parola": "CALZA",
+      "definizione": "Quella che si appende al camino per Babbo Natale"
+    },
+    {
+      "parola": "RENNA",
+      "definizione": "Quella dal naso rosso che trascina la slitta di Babbo Natale"
+    },
+    {
+      "parola": "COMETA",
+      "definizione": "Astro con la coda, a volte associato alla stella di Betlemme"
+    },
+    {
+      "parola": "INNO",
+      "definizione": "Canto di lode; es.: un ___ di Natale"
+    },
+    {
+      "parola": "NEVE",
+      "definizione": "Quella che imbianca i tetti la notte di Natale"
+    },
+    {
+      "parola": "MAGI",
+      "definizione": "I tre re venuti d'Oriente: Gaspare, Melchiorre e Baldassarre"
+    },
+    {
+      "parola": "LUCI",
+      "definizione": "Quelle che scintillano sull'albero di Natale"
+    },
+    {
+      "parola": "CENA",
+      "definizione": "Il pasto della Vigilia, spesso a base di pesce"
+    },
+    {
+      "parola": "ORO",
+      "definizione": "Il dono più prezioso dei Magi"
+    },
+    {
+      "parola": "DICEMBRE",
+      "definizione": "Il dodicesimo mese dell'anno, in cui nasce Gesù"
+    },
+    {
+      "parola": "INVERNO",
+      "definizione": "La stagione della neve e delle feste"
+    },
+    {
+      "parola": "GENNAIO",
+      "definizione": "Il mese dell'Epifania"
+    },
+    {
+      "parola": "EPIFANIA",
+      "definizione": "La festa del 6 gennaio, quando la Befana porta i doni"
+    },
+    {
+      "parola": "AUGURI",
+      "definizione": "Quelli che si fanno a Capodanno"
+    },
+    {
+      "parola": "BARBA",
+      "definizione": "Quella bianca di Babbo Natale"
+    },
+    {
+      "parola": "ROSSO",
+      "definizione": "Il colore del cappuccio di Babbo Natale"
+    },
+    {
+      "parola": "BIANCO",
+      "definizione": "Il colore della barba di Babbo Natale"
+    },
+    {
+      "parola": "ASINO",
+      "definizione": "L'animale del presepe, insieme al bue"
+    },
+    {
+      "parola": "BUE",
+      "definizione": "L'animale del presepe, insieme all'asino"
+    },
+    {
+      "parola": "CALICE",
+      "definizione": "Quello che si alza durante il brindisi"
+    },
+    {
+      "parola": "VINO",
+      "definizione": "Quello rosso della cena della Vigilia"
+    },
+    {
+      "parola": "PINO",
+      "definizione": "La conifera che diventa albero di Natale"
+    },
+    {
+      "parola": "CHIESA",
+      "definizione": "Quella della messa di mezzanotte"
+    },
+    {
+      "parola": "GIUDEA",
+      "definizione": "La regione della Palestina dove nacque Gesù"
+    },
+    {
+      "parola": "VANGELO",
+      "definizione": "Uno dei quattro racconti della vita di Gesù"
+    },
+    {
+      "parola": "USANZA",
+      "definizione": "Il costume che si ripete di anno in anno"
+    },
+    {
+      "parola": "TAZZA",
+      "definizione": "Quella per la cioccolata calda, di inverno"
+    },
+    {
+      "parola": "PISTA",
+      "definizione": "Quella innevata per gli sci"
+    },
+    {
+      "parola": "LAINA",
+      "definizione": "Il filato per i maglioni caldi"
+    },
+    {
+      "parola": "PALLA",
+      "definizione": "La sfera appesa all'albero di Natale"
+    },
+    {
+      "parola": "GUANTO",
+      "definizione": "Quello che protegge la mano dal freddo"
+    },
+    {
+      "parola": "SOLSTIZIO",
+      "definizione": "Il ___ d'inverno cade il 21 dicembre"
+    },
+    {
+      "parola": "ABETE",
+      "definizione": "Albero sempreverde delle feste"
+    },
+    {
+      "parola": "VISCHIO",
+      "definizione": "Pianta augurale appesa"
+    },
+    {
+      "parola": "AGRIFOGLIO",
+      "definizione": "Foglie pungenti e bacche rosse"
+    },
+    {
+      "parola": "CAMINO",
+      "definizione": "Focolare acceso in salotto"
+    },
+    {
+      "parola": "CAMPANA",
+      "definizione": "Rintocca a mezzanotte"
+    },
+    {
+      "parola": "GHIANDAIA",
+      "definizione": "Uccello invernale dei boschi"
+    },
+    {
+      "parola": "ZAMPOGNA",
+      "definizione": "Strumento pastorale"
+    },
+    {
+      "parola": "CORO",
+      "definizione": "Voci riunite nei canti"
+    },
+    {
+      "parola": "STROFA",
+      "definizione": "Parte di una canzone natalizia"
+    },
+    {
+      "parola": "PACCO",
+      "definizione": "Regalo incartato"
+    },
+    {
+      "parola": "FIOCCO",
+      "definizione": "Decorazione sul dono"
+    },
+    {
+      "parola": "BIGLIETTO",
+      "definizione": "Messaggio di auguri"
+    },
+    {
+      "parola": "SANTOSTEFANO",
+      "definizione": "Il giorno dopo Natale"
+    },
+    {
+      "parola": "SPUMANTE",
+      "definizione": "Bollicine per la tavola"
+    },
+    {
+      "parola": "LENTICCHIE",
+      "definizione": "Legumi portafortuna"
+    },
+    {
+      "parola": "TOMBOLA",
+      "definizione": "Gioco con cartelle e numeri"
+    },
+    {
+      "parola": "SMORFIA",
+      "definizione": "Interpretazione napoletana dei numeri"
+    },
+    {
+      "parola": "FAGIOLO",
+      "definizione": "Seme nelle tradizioni invernali"
+    },
+    {
+      "parola": "POLVERE",
+      "definizione": "Brina sui vetri"
+    },
+    {
+      "parola": "SCIARPA",
+      "definizione": "Ripara il collo dal freddo"
+    },
+    {
+      "parola": "GUANTI",
+      "definizione": "Proteggono le mani"
+    },
+    {
+      "parola": "BERRETTO",
+      "definizione": "Copricapo di lana"
+    },
+    {
+      "parola": "FOCOLARE",
+      "definizione": "Cuore caldo della casa"
+    },
+    {
+      "parola": "CANDELA",
+      "definizione": "Fiamma sulla tavola"
+    },
+    {
+      "parola": "GHIRLANDA",
+      "definizione": "Corona decorativa alla porta"
+    },
+    {
+      "parola": "MUSCHIO",
+      "definizione": "Base verde del presepe"
+    },
+    {
+      "parola": "SUGHERO",
+      "definizione": "Materiale per grotte e rocce"
+    }
+  ]
+}
