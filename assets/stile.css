@@ -357,8 +357,14 @@ main {
     gap: 0.8rem;
   }
 
-  .casella {
-    --cella: min(42px, calc((100vw - 40px) / var(--colonne, 11)));
+  /* --cella va definita sulla griglia stessa: il template delle colonne
+     (impostato inline in JS come repeat(N, var(--cella))) la legge da qui,
+     e le celle ereditano lo stesso valore. Definita su .casella invece, le
+     colonne ripiegano sul fallback da 42px e tra le celle si aprono ampi
+     spazi neri. Il calcolo sottrae margini, bordo, padding e i gap tra le
+     colonne, così la griglia sta intera nello schermo senza scroll. */
+  #griglia {
+    --cella: min(42px, calc((100vw - 36px) / var(--colonne, 11) - 2px));
   }
 }
 
