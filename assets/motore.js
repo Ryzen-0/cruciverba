@@ -18,6 +18,14 @@ const STATO = {
 
 const CHIAVE_STORAGE = "cruciverba-";
 
+/* True sui dispositivi con puntatore "grossolano" (smartphone, tablet): lì
+   il tap su una cella apre la tastiera di sistema (GBoard & co.) tramite un
+   input nascosto, invece di mettere a fuoco la cella stessa. */
+const DISPOSITIVO_TATILE =
+  typeof window !== "undefined" &&
+  typeof window.matchMedia === "function" &&
+  window.matchMedia("(pointer: coarse)").matches;
+
 /* --------------------------------------------------------------------------
    Caricamento
    -------------------------------------------------------------------------- */
@@ -275,7 +283,7 @@ function cliccaCella(idx) {
 
   aggiornaGriglia();
   aggiornaIndizi();
-  cella.elemento.focus();
+  fuocaCella(idx);
 }
 
 function selezionaParola(idxParola) {
@@ -286,7 +294,7 @@ function selezionaParola(idxParola) {
   STATO.selezione = { cella: idx, direzione: p.direzione };
   aggiornaGriglia();
   aggiornaIndizi();
-  STATO.celle[idx].elemento.focus();
+  fuocaCella(idx);
 }
 
 function parolaCompleta(p) {
@@ -536,6 +544,71 @@ function costruisciTastiera() {
 }
 
 /* --------------------------------------------------------------------------
+    Tastiera di sistema (mobile) tramite input nascosto
+    -------------------------------------------------------------------------- */
+
+function costruiscInputNascosto() {
+  const inp = document.createElement("input");
+  inp.type = "text";
+  inp.id = "input-nascosto";
+  inp.className = "input-nascosto";
+  inp.tabIndex = -1;
+  inp.setAttribute("aria-hidden", "true");
+  inp.setAttribute("autocomplete", "off");
+  inp.setAttribute("autocapitalize", "characters");
+  inp.setAttribute("autocorrect", "off");
+  inp.setAttribute("spellcheck", "false");
+  inp.setAttribute("enterkeyhint", "done");
+  inp.addEventListener("input", gestisciInputNascosto);
+  document.body.appendChild(inp);
+}
+
+/* La tastiera di sistema si usa sui dispositivi touch, a meno che non sia
+   stata attivata la tastiera su schermo del cruciverba. */
+function usaTastieraDiSistema() {
+  return DISPOSITIVO_TATILE && !document.getElementById("tastieraOn").checked;
+}
+
+/* Mette a fuoco la cella: su touch lo fa tramite l'input nascosto, così si
+   apre la tastiera di sistema; altrove mette a fuoco direttamente la cella. */
+function fuocaCella(idx) {
+  if (!usaTastieraDiSistema()) {
+    STATO.celle[idx].elemento.focus();
+    return;
+  }
+  const inp = document.getElementById("input-nascosto");
+  inp.value = "";
+  inp.focus({ preventScroll: true });
+  // con la tastiera aperta la cella potrebbe essere fuori dallo schermo
+  STATO.celle[idx].elemento.scrollIntoView({ block: "nearest" });
+}
+
+/* Smista quello che la tastiera di sistema scrive nell'input nascosto.
+   Il campo viene svuotato a ogni evento: una lettera alla volta finisce
+   nella griglia e la selezione avanza nella parola corrente. */
+function gestisciInputNascosto(e) {
+  const inp = e.target;
+  const testo = inp.value;
+  inp.value = "";
+
+  // Backspace/Canc della tastiera di sistema
+  if (e.inputType && e.inputType.startsWith("delete")) {
+    cancella();
+    return;
+  }
+  if (!testo) return;
+
+  // tiene solo le lettere e normalizza gli accenti (come la tastiera fisica)
+  const lettere = testo
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .match(/[a-zA-Z]/g);
+  if (lettere) {
+    for (const ch of lettere) scriviLettera(ch);
+  }
+}
+
+/* --------------------------------------------------------------------------
    Selettore puzzle (sempre visibile, in testa all'header)
    -------------------------------------------------------------------------- */
 
@@ -589,6 +662,7 @@ async function avvia() {
   disegnaIndizi();
   aggiornaProgresso();
   costruisciTastiera();
+  costruiscInputNascosto();
   costruisciSelettore();
 
   document.addEventListener("keydown", gestisciTastiera);
@@ -606,7 +680,13 @@ async function avvia() {
 
   const toggle = document.getElementById("tastieraOn");
   toggle.addEventListener("change", () => {
-    document.getElementById("tastiera").hidden = !toggle.checked;
+    const mostra = toggle.checked;
+    document.getElementById("tastiera").hidden = !mostra;
+    if (mostra) {
+      // attivando la tastiera del cruciverba, chiude la tastiera di sistema
+      const inp = document.getElementById("input-nascosto");
+      if (inp) inp.blur();
+    }
   });
 }
 
