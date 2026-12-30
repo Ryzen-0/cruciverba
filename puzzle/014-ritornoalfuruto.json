@@ -1,0 +1,739 @@
+{
+  "id": "014-ritornoalfuruto",
+  "titolo": "Ritorno al Futuro 014",
+  "sottotitolo": "Cruciverba a tema Ritorno al Futuro",
+  "difficolta": "Alto",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2026-12-30",
+  "griglia": {
+    "righe": 17,
+    "colonne": 17,
+    "caselleNere": [
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        2,
+        16
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        6,
+        15
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        7,
+        14
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        14
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        12,
+        7
+      ],
+      [
+        12,
+        9
+      ],
+      [
+        12,
+        10
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        14,
+        3
+      ],
+      [
+        14,
+        4
+      ],
+      [
+        14,
+        6
+      ],
+      [
+        14,
+        7
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        14,
+        12
+      ],
+      [
+        14,
+        13
+      ],
+      [
+        14,
+        14
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        15,
+        2
+      ],
+      [
+        15,
+        3
+      ],
+      [
+        15,
+        4
+      ],
+      [
+        15,
+        6
+      ],
+      [
+        15,
+        7
+      ],
+      [
+        15,
+        9
+      ],
+      [
+        15,
+        10
+      ],
+      [
+        15,
+        12
+      ],
+      [
+        15,
+        13
+      ],
+      [
+        15,
+        14
+      ],
+      [
+        15,
+        15
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        16,
+        11
+      ]
+    ]
+  },
+  "soluzione": [
+    "LETAME.BIFF.CLINT",
+    "..R.......U.H....",
+    ".VELOCITA.L.I.B..",
+    "..N....E..M.T.R.R",
+    "..O.AMPLIFICATORE",
+    ".......E..N.R.W.S",
+    ".....G.V..E.R.N.U",
+    "..LORRAINE.FAX..S",
+    "G.O..A.S......D.C",
+    "H.N..N.OROLOGIO.I",
+    "I.E..D.R......C.T",
+    "A.P.TELEGRAMMA..A",
+    "C.I..G..I..A....M",
+    "CANALIZZATORE...O",
+    "I.E..O..C..T....R",
+    "O....V..C..Y....T",
+    ".SKATEBOARD.PEPSI"
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 0,
+      "testo": "Il carico agricolo che sommerge il veicolo del bullo nel 1955, con un'eco anche nel 1885"
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 2,
+      "testo": "Il convoglio a vapore rubato nel 1885 per spingere l'auto fino a 88 miglia orarie"
+    },
+    {
+      "numero": 3,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 7,
+      "testo": "Il prepotente bullo ricorrente in tutte e tre le epoche della trilogia"
+    },
+    {
+      "numero": 4,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 10,
+      "testo": "La scarica naturale che colpisce la torre dell'orologio alle 22:04"
+    },
+    {
+      "numero": 5,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 12,
+      "testo": "Lo pseudonimo da duro che il protagonista sceglie nel Far West del 1885"
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 12,
+      "testo": "Lo strumento suonato al ballo Incanto sotto il mare nel 1955"
+    },
+    {
+      "numero": 6,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 1,
+      "testo": "Le 88 miglia orarie necessarie per attivare il salto temporale"
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 7,
+      "testo": "Lo schermo multiplo con cui la famiglia del futuro segue i notiziari"
+    },
+    {
+      "numero": 8,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 14,
+      "testo": "Il cognome dello scienziato eccentrico di Hill Valley"
+    },
+    {
+      "numero": 9,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 16,
+      "testo": "Il drink micidiale servito dal barista nel saloon del 1885, capace di stendere chiunque"
+    },
+    {
+      "numero": 10,
+      "direzione": "orizzontale",
+      "riga": 4,
+      "colonna": 4,
+      "testo": "Il gigantesco altoparlante che fa saltare in aria il protagonista all'inizio del primo film"
+    },
+    {
+      "numero": 11,
+      "direzione": "verticale",
+      "riga": 6,
+      "colonna": 5,
+      "testo": "L'esclamazione-tormentone dell'inventore nel doppiaggio italiano davanti a un evento imprevisto"
+    },
+    {
+      "numero": 12,
+      "direzione": "orizzontale",
+      "riga": 7,
+      "colonna": 2,
+      "testo": "La madre del protagonista, che nel 1955 si invaghisce del figlio"
+    },
+    {
+      "numero": 12,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 2,
+      "testo": "Il centro commerciale del 1985 alternativo dopo l'abbattimento di un albero"
+    },
+    {
+      "numero": 13,
+      "direzione": "orizzontale",
+      "riga": 7,
+      "colonna": 11,
+      "testo": "Il messaggio stampato in tutta la casa nel 2015 con cui il protagonista viene licenziato"
+    },
+    {
+      "numero": 14,
+      "direzione": "verticale",
+      "riga": 8,
+      "colonna": 0,
+      "testo": "Il blocco usato per raffreddare il serbatoio del carburante nel terzo film"
+    },
+    {
+      "numero": 15,
+      "direzione": "verticale",
+      "riga": 8,
+      "colonna": 14,
+      "testo": "Il celebre inventore dai capelli bianchi e arruffati che progetta la macchina del tempo"
+    },
+    {
+      "numero": 16,
+      "direzione": "orizzontale",
+      "riga": 9,
+      "colonna": 7,
+      "testo": "La torre civica ferma da decenni, fulcro del piano per tornare al 1985"
+    },
+    {
+      "numero": 17,
+      "direzione": "orizzontale",
+      "riga": 11,
+      "colonna": 4,
+      "testo": "Il dispaccio del 1885 recapitato settant'anni dopo da un corriere"
+    },
+    {
+      "numero": 18,
+      "direzione": "verticale",
+      "riga": 11,
+      "colonna": 8,
+      "testo": "Il capo d'abbigliamento futuristico che si asciuga e si regola da solo"
+    },
+    {
+      "numero": 19,
+      "direzione": "verticale",
+      "riga": 11,
+      "colonna": 11,
+      "testo": "Il teenager skater protagonista della trilogia, amico inseparabile dello scienziato"
+    },
+    {
+      "numero": 20,
+      "direzione": "orizzontale",
+      "riga": 13,
+      "colonna": 0,
+      "testo": "Il componente a forma di Y che indirizza l'energia per viaggiare nel tempo"
+    },
+    {
+      "numero": 21,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 1,
+      "testo": "La tavola su ruote con cui il protagonista sfreccia per Hill Valley, presente già nel primo film"
+    },
+    {
+      "numero": 22,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 12,
+      "testo": "La bevanda in bottiglia dal design futuristico vista nel 2015"
+    }
+  ]
+}
