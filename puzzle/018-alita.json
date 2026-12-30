@@ -1,0 +1,560 @@
+{
+  "id": "018-alita",
+  "titolo": "Alita 018",
+  "sottotitolo": "Battle Angel Alita, Last Order e Mars Chronicle",
+  "difficolta": "Molto difficile",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2026-12-31",
+  "griglia": {
+    "righe": 15,
+    "colonne": 15,
+    "caselleNere": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        0,
+        13
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        9
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        0
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        6
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        9
+      ],
+      [
+        13,
+        11
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        14,
+        7
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        14,
+        11
+      ],
+      [
+        14,
+        13
+      ]
+    ]
+  },
+  "soluzione": [
+    ".......N..Z....",
+    "ARTHURFARRELL..",
+    ".......N..K.O..",
+    "..V.Y..O..K.C.N",
+    "PSICOMETRIA.A.O",
+    "R.L.K..E....N.L",
+    "O.M.O.SCUDI.D.L",
+    "T.A....N...ZAJI",
+    "ELF.CYDONIA.G.N",
+    "S.A....L....R.S",
+    "INCUBATORE..A.O",
+    "..H....G..K.N.N",
+    ".CITTADISCARICA",
+    "..R....A..O.T.N",
+    "CHINCHI...S.O.N"
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 7,
+      "testo": "La tecnologia microscopica utilizzata per ricostruire corpi e creare armi straordinarie."
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 10,
+      "testo": "Il karateka spaziale che sfida Sechs e rivela un legame con il passato di Toji."
+    },
+    {
+      "numero": 3,
+      "direzione": "orizzontale",
+      "riga": 1,
+      "colonna": 0,
+      "testo": "Lo scienziato che crea il sistema di governo informatico usato nella città sospesa."
+    },
+    {
+      "numero": 4,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 12,
+      "testo": "Il luogo in cui si verificano gli eventi che aprono la vicenda di Last Order."
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 2,
+      "testo": "Uno dei nomi assunti nel corso dei secoli dalla donna immortale legata alla storia di Alita."
+    },
+    {
+      "numero": 6,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 4,
+      "testo": "L'identità che la protagonista ricorda di aver avuto prima della caduta sulla Terra."
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 14,
+      "testo": "La donna che lavora nelle miniere d'oro e ha un legame decisivo con la nascita di Yoko."
+    },
+    {
+      "numero": 8,
+      "direzione": "orizzontale",
+      "riga": 4,
+      "colonna": 0,
+      "testo": "La capacità di Kaos di percepire il passato degli oggetti attraverso il contatto."
+    },
+    {
+      "numero": 8,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 0,
+      "testo": "La parte artificiale che sostituisce un arto o un'altra porzione del corpo danneggiata."
+    },
+    {
+      "numero": 9,
+      "direzione": "orizzontale",
+      "riga": 6,
+      "colonna": 6,
+      "testo": "Le protezioni energetiche del campo di combattimento che vengono lacerate dall'attacco del guerriero gioviano."
+    },
+    {
+      "numero": 10,
+      "direzione": "orizzontale",
+      "riga": 7,
+      "colonna": 11,
+      "testo": "La guardia del corpo della sovrana marziana, addestrata nella scuola del colonnello Pain."
+    },
+    {
+      "numero": 11,
+      "direzione": "orizzontale",
+      "riga": 8,
+      "colonna": 0,
+      "testo": "Una delle due combattenti inseparabili che affiancano il gruppo durante il torneo cosmico."
+    },
+    {
+      "numero": 12,
+      "direzione": "orizzontale",
+      "riga": 8,
+      "colonna": 4,
+      "testo": "Il ducato marziano conteso nella vicenda delle origini di Yoko, governato da Kagura Dornburg."
+    },
+    {
+      "numero": 13,
+      "direzione": "orizzontale",
+      "riga": 10,
+      "colonna": 0,
+      "testo": "La struttura su una colonia orbitale in cui vengono custoditi i cervelli organici recuperati agli abitanti di Salem."
+    },
+    {
+      "numero": 14,
+      "direzione": "verticale",
+      "riga": 11,
+      "colonna": 10,
+      "testo": "Il figlio dello scienziato pazzo, dotato della capacità di leggere la storia degli oggetti."
+    },
+    {
+      "numero": 15,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 1,
+      "testo": "La metropoli costruita tra i rifiuti scaricati dalla città che galleggia nel cielo."
+    },
+    {
+      "numero": 16,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 0,
+      "testo": "Un'altra identità utilizzata dalla combattente quasi immortale conosciuta come C. Sanguis."
+    }
+  ]
+}

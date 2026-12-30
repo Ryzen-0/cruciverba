@@ -1,0 +1,442 @@
+{
+  "tema": "Alita",
+  "descrizione": "Personaggi, luoghi, organizzazioni, tecnologie, discipline e termini di Alita l'angelo della battaglia, Alita Last Order e Alita: Mars Chronicle. Riferimento: le tre voci italiane di Wikipedia; per i nomi si privilegia la forma adottata nell'edizione italiana, in particolare Alita al posto del nome originale Gally. Pool ampliato con ulteriori personaggi di Last Order, riferimenti a Mars Chronicle e termini contestuali del mondo cyborg.",
+  "parole": [
+    {
+      "parola": "ALITA",
+      "definizione": "Il nome attribuito alla cyborg dopo il suo ritrovamento tra i rottami della città inferiore."
+    },
+    {
+      "parola": "YOKO",
+      "definizione": "L'identità che la protagonista ricorda di aver avuto prima della caduta sulla Terra."
+    },
+    {
+      "parola": "DAISUKEIDO",
+      "definizione": "Il cybermedico che recupera la protagonista nella discarica e le costruisce un nuovo corpo."
+    },
+    {
+      "parola": "YUGO",
+      "definizione": "Il giovane ladruncolo di colonne vertebrali che sogna di raggiungere la città sospesa."
+    },
+    {
+      "parola": "KOYOMI",
+      "definizione": "La figlia ribelle del proprietario del locale Kansas Bar, spesso soccorsa dalla guerriera."
+    },
+    {
+      "parola": "JASHUGAN",
+      "definizione": "Il campione assoluto di Motorball, maestro della disciplina Maschine Klatsch."
+    },
+    {
+      "parola": "DESTYNOVA",
+      "definizione": "Lo scienziato di Salem ossessionato dagli esperimenti nanotecnologici e dalla dottrina del karma."
+    },
+    {
+      "parola": "LOUCOLLINS",
+      "definizione": "L'operatrice del G.I.B. che diventa una delle più importanti alleate della protagonista."
+    },
+    {
+      "parola": "KAOS",
+      "definizione": "Il figlio dello scienziato pazzo, dotato della capacità di leggere la storia degli oggetti."
+    },
+    {
+      "parola": "FIGURAQUATTRO",
+      "definizione": "Il marzialista anti-cyborg che diventa il compagno della protagonista."
+    },
+    {
+      "parola": "ZAPAN",
+      "definizione": "Il cacciatore di taglie cibernetico che sviluppa un'ossessione per la guerriera."
+    },
+    {
+      "parola": "MAKAKU",
+      "definizione": "Il criminale potenziato che rappresenta uno dei primi grandi avversari della protagonista."
+    },
+    {
+      "parola": "TIGAZAUER",
+      "definizione": "Fondatrice dell'arte di combattimento Panzer Kunst, devastante contro i cyborg."
+    },
+    {
+      "parola": "SECHS",
+      "definizione": "Il guerriero numerato che diventa alleato della protagonista durante le vicende spaziali."
+    },
+    {
+      "parola": "ELF",
+      "definizione": "Una delle due combattenti inseparabili che affiancano il gruppo durante il torneo cosmico."
+    },
+    {
+      "parola": "ZWOLF",
+      "definizione": "La compagna di Elf, parte del gruppo di alleati che accompagna la protagonista su Jeru."
+    },
+    {
+      "parola": "SATUMODE",
+      "definizione": "La creatura nanotecnologica gigantesca affrontata durante gli eventi di Salem."
+    },
+    {
+      "parola": "PINGWU",
+      "definizione": "L'hacker che aiuta la protagonista e si oppone al governatore della città orbitale."
+    },
+    {
+      "parola": "AGAMBADI",
+      "definizione": "Il governatore di Jeru, noto anche con un titolo legato alla Trinità."
+    },
+    {
+      "parola": "TRINIDAD",
+      "definizione": "Il soprannome con cui è conosciuto il potente governatore della città orbitale."
+    },
+    {
+      "parola": "CAELLASANGUIS",
+      "definizione": "La vampira quasi immortale, direttrice della Stella Nursery Society e antica responsabile della condanna di Alita."
+    },
+    {
+      "parola": "ARTHURFARRELL",
+      "definizione": "Lo scienziato che crea il sistema di governo informatico usato nella città sospesa."
+    },
+    {
+      "parola": "MELKIZEDEK",
+      "definizione": "Il sistema informatico che esercita il controllo sulla città sospesa e sulla sua struttura gemella."
+    },
+    {
+      "parola": "JEANVARES",
+      "definizione": "Il primo scienziato di Salem a fornire al governatore un biochip dei ricercatori pazzi."
+    },
+    {
+      "parola": "ZEKKA",
+      "definizione": "Il karateka spaziale che sfida Sechs e rivela un legame con il passato di Toji."
+    },
+    {
+      "parola": "TOJI",
+      "definizione": "Il karateka elettromagnetico che partecipa ai quarti di finale del torneo Z.O.T."
+    },
+    {
+      "parola": "TUNGUSKA",
+      "definizione": "Il modulo cyborg definitivo schierato dalla squadra del pianeta Giove."
+    },
+    {
+      "parola": "CITTADISCARICA",
+      "definizione": "La metropoli costruita tra i rifiuti scaricati dalla città che galleggia nel cielo."
+    },
+    {
+      "parola": "SALEM",
+      "definizione": "La città sospesa che domina la metropoli inferiore e nasconde un segreto sulla natura dei suoi abitanti."
+    },
+    {
+      "parola": "JERU",
+      "definizione": "La città spaziale posta all'estremità superiore dell'ascensore orbitale."
+    },
+    {
+      "parola": "LEVIATHAN",
+      "definizione": "La colonia spaziale raggiunta durante il lungo viaggio oltre la città sospesa."
+    },
+    {
+      "parola": "MARTE",
+      "definizione": "Il pianeta su cui si sviluppa l'antica disciplina marziale legata al passato della protagonista."
+    },
+    {
+      "parola": "TERRA",
+      "definizione": "Il pianeta devastato dall'impatto di un meteorite che ha quasi cancellato l'umanità."
+    },
+    {
+      "parola": "MOTORBALL",
+      "definizione": "Lo sport su pattini motorizzati in cui i cyborg si contendono una sfera lungo un tracciato."
+    },
+    {
+      "parola": "PANZERKUNST",
+      "definizione": "L'arte marziale sviluppata nelle colonie marziane e praticata dalla protagonista."
+    },
+    {
+      "parola": "MASCHINEKLATSCH",
+      "definizione": "La disciplina di combattimento di cui il campione di Motorball è il massimo esponente."
+    },
+    {
+      "parola": "ZOTT",
+      "definizione": "Il torneo interplanetario ospitato nella città orbitale, il cui nome esteso è Zenith of All Things."
+    },
+    {
+      "parola": "LADDER",
+      "definizione": "Il sistema politico che regola i rapporti tra le potenze e le colonie spaziali."
+    },
+    {
+      "parola": "SPACEANGELS",
+      "definizione": "La squadra di combattenti che partecipa al grande torneo di Jeru."
+    },
+    {
+      "parola": "FATAMORGANA",
+      "definizione": "Il misterioso nucleo nanotecnologico che accompagna le trasformazioni del corpo artificiale."
+    },
+    {
+      "parola": "IMAGINOS",
+      "definizione": "Il nome del corpo artificiale nanotecnologico realizzato per la protagonista dallo scienziato."
+    },
+    {
+      "parola": "BERSERKER",
+      "definizione": "Il modello di corpo da combattimento fornito alla protagonista dal cybermedico."
+    },
+    {
+      "parola": "KANSASBAR",
+      "definizione": "Il locale il cui proprietario è il padre della giovane Koyomi."
+    },
+    {
+      "parola": "LOCANDAGRANITO",
+      "definizione": "Il luogo in cui si verificano gli eventi che aprono la vicenda di Last Order."
+    },
+    {
+      "parola": "NANOTECNOLOGIA",
+      "definizione": "La tecnologia microscopica utilizzata per ricostruire corpi e creare armi straordinarie."
+    },
+    {
+      "parola": "PSICOMETRIA",
+      "definizione": "La capacità di Kaos di percepire il passato degli oggetti attraverso il contatto."
+    },
+    {
+      "parola": "KARMA",
+      "definizione": "La dottrina filosofica che guida gli esperimenti e le riflessioni dello scienziato di Salem."
+    },
+    {
+      "parola": "GIB",
+      "definizione": "L'ufficio di Salem per le indagini sulla superficie, per cui lavora la protagonista."
+    },
+    {
+      "parola": "MIB",
+      "definizione": "L'ente medico investigativo collegato al sistema che governa Salem."
+    },
+    {
+      "parola": "SPUTNIK",
+      "definizione": "Il calendario adottato nella cronologia del seguito, il cui conteggio parte dal lancio del primo satellite artificiale."
+    },
+    {
+      "parola": "KONIG",
+      "definizione": "L'orsacchiotto parlante che accompagna la giovane sovrana del Congresso Monarchico di Marte."
+    },
+    {
+      "parola": "LIMEIRA",
+      "definizione": "La giovane regina che guida il Congresso Monarchico di Marte e rifiuta l'immortalità artificiale."
+    },
+    {
+      "parola": "ZAJI",
+      "definizione": "La guardia del corpo della sovrana marziana, addestrata nella scuola del colonnello Pain."
+    },
+    {
+      "parola": "QUTUANG",
+      "definizione": "La capitana dei Guntroll, cyborg esperta di arti marziali cinesi e impegnata nella tutela dei bambini."
+    },
+    {
+      "parola": "JIMROSCOE",
+      "definizione": "L'assistente dello scienziato di Salem che finisce per affidare a un robot il compito di distruggere la città."
+    },
+    {
+      "parola": "PORTANOVA",
+      "definizione": "La copia di riserva dello scienziato pazzo che si manifesta come un volto su un piccolo schermo."
+    },
+    {
+      "parola": "SUPERNOVA",
+      "definizione": "La versione dello scienziato di Salem alleata del governatore di Jeru e dotata di potenziamenti."
+    },
+    {
+      "parola": "HOGAN",
+      "definizione": "Il combattente che appartiene alla squadra dei Karateka Spaziali e viene sconfitto dalla guardia marziana."
+    },
+    {
+      "parola": "GUNTROLL",
+      "definizione": "La fazione che si dedica a proteggere i bambini e cerca di sottrarli ai conflitti del sistema solare."
+    },
+    {
+      "parola": "VILMAFACHIRI",
+      "definizione": "Uno dei nomi assunti nel corso dei secoli dalla donna immortale legata alla storia di Alita."
+    },
+    {
+      "parola": "CHINCHI",
+      "definizione": "Un'altra identità utilizzata dalla combattente quasi immortale conosciuta come C. Sanguis."
+    },
+    {
+      "parola": "ERDELY",
+      "definizione": "La regione europea in cui nacque la donna che sarebbe diventata C. Sanguis."
+    },
+    {
+      "parola": "ERIKA",
+      "definizione": "La bambina che stringe un legame con Yoko durante gli eventi ambientati sul pianeta rosso."
+    },
+    {
+      "parola": "GRUNTHAL",
+      "definizione": "Il plotone di guerrieri marziani esperti nell'antica disciplina di combattimento."
+    },
+    {
+      "parola": "KAGURA",
+      "definizione": "La principessa marziana coinvolta nei misteri sulle origini di Yoko."
+    },
+    {
+      "parola": "MARUKI",
+      "definizione": "Il parente della principessa che trama per controllare la successione al trono."
+    },
+    {
+      "parola": "MUSTER",
+      "definizione": "Il barone criminale coinvolto nel complotto contro la famiglia reale marziana."
+    },
+    {
+      "parola": "ITALLSONAN",
+      "definizione": "Il nome originale del barone che trama contro la principessa e nasconde un passato doloroso."
+    },
+    {
+      "parola": "NOLLINSONANN",
+      "definizione": "La donna che lavora nelle miniere d'oro e ha un legame decisivo con la nascita di Yoko."
+    },
+    {
+      "parola": "EMBEYFOW",
+      "definizione": "Il gruppo oracolare marziano che predice un destino eccezionale per due bambine."
+    },
+    {
+      "parola": "MATUSALIZZAZIONE",
+      "definizione": "La procedura che consente agli esseri umani di prolungare la vita fino a diventare quasi immortali."
+    },
+    {
+      "parola": "BIOCHIP",
+      "definizione": "Il componente cerebrale artificiale utilizzato per integrare le menti degli scienziati di Salem."
+    },
+    {
+      "parola": "BACKUP",
+      "definizione": "La copia di sicurezza dei ricordi e della mente che consente allo scienziato di ricreare versioni di sé."
+    },
+    {
+      "parola": "CLONAZIONE",
+      "definizione": "La tecnica con cui vengono prodotti nuovi corpi per ospitare copie della stessa coscienza."
+    },
+    {
+      "parola": "CERVELLO",
+      "definizione": "La parte organica che può essere conservata e trasferita in un corpo artificiale."
+    },
+    {
+      "parola": "SUPERFICIE",
+      "definizione": "Il mondo inferiore su cui vivono gli abitanti della città discarica, sotto la metropoli sospesa."
+    },
+    {
+      "parola": "ORBITA",
+      "definizione": "La traiettoria lungo cui si muovono le strutture spaziali collegate alle città sospese."
+    },
+    {
+      "parola": "COLONNEVERTEBRALI",
+      "definizione": "Il tessuto biologico sottratto illegalmente dai criminali per alimentare un traffico nella città discarica."
+    },
+    {
+      "parola": "CAMPOMINATO",
+      "definizione": "Il terreno pericoloso che le due bambine devono attraversare durante la loro fuga su Marte."
+    },
+    {
+      "parola": "PILASTRO",
+      "definizione": "La struttura marziana che richiede riparazioni e diventa parte del destino delle bambine."
+    },
+    {
+      "parola": "CYBORG",
+      "definizione": "L'essere il cui corpo combina componenti biologiche e meccaniche."
+    },
+    {
+      "parola": "PROTESI",
+      "definizione": "La parte artificiale che sostituisce un arto o un'altra porzione del corpo danneggiata."
+    },
+    {
+      "parola": "PLASMA",
+      "definizione": "La materia energetica che il corpo da combattimento più avanzato può manipolare a scopo offensivo."
+    },
+    {
+      "parola": "GRAVITA",
+      "definizione": "La forza fisica che condiziona le tecniche marziali concepite per gli ambienti senza peso."
+    },
+    {
+      "parola": "PATTINI",
+      "definizione": "Gli elementi motorizzati fissati ai piedi dei concorrenti durante le gare su pista."
+    },
+    {
+      "parola": "SFERA",
+      "definizione": "L'oggetto che i partecipanti devono contendersi e portare fino al termine del tracciato."
+    },
+    {
+      "parola": "PISTA",
+      "definizione": "Il circuito ad alta velocità su cui si sfidano i combattenti del Motorball."
+    },
+    {
+      "parola": "ORFANOTROFIO",
+      "definizione": "La struttura diretta da C. Sanguis che si prende cura dei bambini in una società poco attenta a loro."
+    },
+    {
+      "parola": "ASCENSOREORBITALE",
+      "definizione": "La gigantesca struttura che collega Salem alla città spaziale di Jeru."
+    },
+    {
+      "parola": "REMREI",
+      "definizione": "L'ex compagna di Ping Wu, chirurga da campo che cura i superstiti delle battaglie nella camera di combattimento della nave-colonia."
+    },
+    {
+      "parola": "KETHERES",
+      "definizione": "La località spaziale in cui Ping Wu si nascose per un secolo e dove si trova la struttura che custodisce i cervelli."
+    },
+    {
+      "parola": "GIOCHIDIGUERRA",
+      "definizione": "Le competizioni militari organizzate nella camera di combattimento della nave-colonia, con reparti di giovani costretti a lottare."
+    },
+    {
+      "parola": "PAIN",
+      "definizione": "Il colonnello responsabile della scuola militare per minori da cui provengono Zaji e altri soldati."
+    },
+    {
+      "parola": "JIRO",
+      "definizione": "Il giovane comandante del plotone di bambini che Zaji e gli altri non riescono a salvare in tempo."
+    },
+    {
+      "parola": "MARTINTSANG",
+      "definizione": "L'ex socio di Ping Wu, conosciuto con un soprannome legato a una puzzola, che diventa mediatore di merci sulla nave-colonia."
+    },
+    {
+      "parola": "INCUBATORE",
+      "definizione": "La struttura su una colonia orbitale in cui vengono custoditi i cervelli organici recuperati agli abitanti di Salem."
+    },
+    {
+      "parola": "VENERE",
+      "definizione": "Il pianeta rappresentato da una squadra che partecipa alle fasi finali del torneo interplanetario."
+    },
+    {
+      "parola": "LUNA",
+      "definizione": "Il satellite contro cui viene scagliata la città spaziale Jeru durante lo scontro conclusivo."
+    },
+    {
+      "parola": "DINAMO",
+      "definizione": "L'enorme struttura energetica che avvolge il pianeta della squadra gioviana e riceve l'energia scaricata dal suo combattente."
+    },
+    {
+      "parola": "NANOMACCHINE",
+      "definizione": "Gli elementi microscopici capaci di ricostruire corpi artificiali, alterare la materia e sfuggire ai sistemi di contenimento."
+    },
+    {
+      "parola": "REATTORE",
+      "definizione": "Il dispositivo energetico associato al sistema di passaggio spazio-temporale e alle funzioni del corpo Imaginos."
+    },
+    {
+      "parola": "SCUDI",
+      "definizione": "Le protezioni energetiche del campo di combattimento che vengono lacerate dall'attacco del guerriero gioviano."
+    },
+    {
+      "parola": "NUCLEO",
+      "definizione": "La parte centrale della protagonista, insieme al Fata Morgana, viene lanciata sul campo di battaglia durante lo scontro con l'arma gioviana."
+    },
+    {
+      "parola": "GUERRASPAZIALE",
+      "definizione": "Il conflitto tra potenze planetarie che minaccia di esplodere durante le fasi finali dello Z.O.T."
+    },
+    {
+      "parola": "SISTEMASOLARE",
+      "definizione": "Lo scenario politico e militare in cui si contendono il potere le città orbitanti e le potenze planetarie."
+    },
+    {
+      "parola": "GENE",
+      "definizione": "Il progetto di ingegneria genetica nato a Salem per creare scienziati dotati di intelligenza eccezionale."
+    },
+    {
+      "parola": "PLUTONE",
+      "definizione": "Il pianeta dove Aga Mbadi riuscì a catturare Jean Vares e a impadronirsi del suo biochip cerebrale."
+    },
+    {
+      "parola": "SUPERUOMO",
+      "definizione": "La condizione raggiunta da Aga Mbadi dopo aver incorporato nel proprio cervello il biochip di Jean Vares."
+    },
+    {
+      "parola": "CYDONIA",
+      "definizione": "Il ducato marziano conteso nella vicenda delle origini di Yoko, governato da Kagura Dornburg."
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "id": "019-alita",
+  "titolo": "Alita 019",
+  "sottotitolo": "Battle Angel Alita, Last Order e Mars Chronicle",
+  "difficolta": "Molto difficile",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2026-12-31",
+  "griglia": {
+    "righe": 15,
+    "colonne": 15,
+    "caselleNere": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        0,
+        13
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        12
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        9
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        14
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        8
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        6
+      ],
+      [
+        13,
+        7
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        9
+      ],
+      [
+        13,
+        10
+      ],
+      [
+        13,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        14,
+        11
+      ]
+    ]
+  },
+  "soluzione": [
+    "E..P.......C...",
+    "LOCANDAGRANITO.",
+    "F..I.......T..P",
+    ".PANZERKUNST..R",
+    ".......A...A..O",
+    "..G.G..O.M.D..T",
+    ".GUERRASPAZIALE",
+    "I.N.U....K.S..S",
+    "M.TUNGUSKA.C..I",
+    "A.R.T....K.A.M.",
+    "GIOCHIDIGUERRA.",
+    "I.L.A......I.R.",
+    "N.L.LUNA.BACKUP",
+    "O..........A.K.",
+    "SUPERUOMO...GIB"
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 0,
+      "testo": "Una delle due combattenti inseparabili che affiancano il gruppo durante il torneo cosmico."
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 3,
+      "testo": "Il colonnello responsabile della scuola militare per minori da cui provengono Zaji e altri soldati."
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 11,
+      "testo": "La metropoli costruita tra i rifiuti scaricati dalla città che galleggia nel cielo."
+    },
+    {
+      "numero": 4,
+      "direzione": "orizzontale",
+      "riga": 1,
+      "colonna": 0,
+      "testo": "Il luogo in cui si verificano gli eventi che aprono la vicenda di Last Order."
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 14,
+      "testo": "La parte artificiale che sostituisce un arto o un'altra porzione del corpo danneggiata."
+    },
+    {
+      "numero": 6,
+      "direzione": "orizzontale",
+      "riga": 3,
+      "colonna": 1,
+      "testo": "L'arte marziale sviluppata nelle colonie marziane e praticata dalla protagonista."
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 7,
+      "testo": "Il figlio dello scienziato pazzo, dotato della capacità di leggere la storia degli oggetti."
+    },
+    {
+      "numero": 8,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 2,
+      "testo": "La fazione che si dedica a proteggere i bambini e cerca di sottrarli ai conflitti del sistema solare."
+    },
+    {
+      "numero": 9,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 4,
+      "testo": "Il plotone di guerrieri marziani esperti nell'antica disciplina di combattimento."
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 9,
+      "testo": "Il criminale potenziato che rappresenta uno dei primi grandi avversari della protagonista."
+    },
+    {
+      "numero": 11,
+      "direzione": "orizzontale",
+      "riga": 6,
+      "colonna": 1,
+      "testo": "Il conflitto tra potenze planetarie che minaccia di esplodere durante le fasi finali dello Z.O.T."
+    },
+    {
+      "numero": 12,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 0,
+      "testo": "Il nome del corpo artificiale nanotecnologico realizzato per la protagonista dallo scienziato."
+    },
+    {
+      "numero": 13,
+      "direzione": "orizzontale",
+      "riga": 8,
+      "colonna": 2,
+      "testo": "Il modulo cyborg definitivo schierato dalla squadra del pianeta Giove."
+    },
+    {
+      "numero": 14,
+      "direzione": "verticale",
+      "riga": 9,
+      "colonna": 13,
+      "testo": "Il parente della principessa che trama per controllare la successione al trono."
+    },
+    {
+      "numero": 15,
+      "direzione": "orizzontale",
+      "riga": 10,
+      "colonna": 0,
+      "testo": "Le competizioni militari organizzate nella camera di combattimento della nave-colonia, con reparti di giovani costretti a lottare."
+    },
+    {
+      "numero": 16,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 4,
+      "testo": "Il satellite contro cui viene scagliata la città spaziale Jeru durante lo scontro conclusivo."
+    },
+    {
+      "numero": 17,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 9,
+      "testo": "La copia di sicurezza dei ricordi e della mente che consente allo scienziato di ricreare versioni di sé."
+    },
+    {
+      "numero": 18,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 0,
+      "testo": "La condizione raggiunta da Aga Mbadi dopo aver incorporato nel proprio cervello il biochip di Jean Vares."
+    },
+    {
+      "numero": 19,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 12,
+      "testo": "L'ufficio di Salem per le indagini sulla superficie, per cui lavora la protagonista."
+    }
+  ]
+}

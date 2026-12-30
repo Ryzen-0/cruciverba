@@ -111,6 +111,27 @@
       "titolo": "I Goonies 016",
       "sottotitolo": "Cruciverba a tema Goonies",
       "difficolta": "Alto"
+    },
+    {
+      "id": "017-alita",
+      "file": "017-alita.json",
+      "titolo": "Alita 017",
+      "sottotitolo": "Battle Angel Alita, Last Order e Mars Chornicles",
+      "difficolta": "Molto difficile"
+    },
+    {
+      "id": "018-alita",
+      "file": "018-alita.json",
+      "titolo": "Alita 018",
+      "sottotitolo": "Battle Angel Alita, Last Order e Mars Chornicles",
+      "difficolta": "Molto difficile"
+    },
+    {
+      "id": "019-alita",
+      "file": "019-alita.json",
+      "titolo": "Alita 019",
+      "sottotitolo": "Battle Angel Alita, Last Order e Mars Chronicle",
+      "difficolta": "Molto difficile"
     }
   ]
 }
