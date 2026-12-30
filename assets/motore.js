@@ -547,6 +547,13 @@ function costruisciTastiera() {
     Tastiera di sistema (mobile) tramite input nascosto
     -------------------------------------------------------------------------- */
 
+/* Carattere sentinella (spazio a larghezza zero): tiene l'input nascosto
+   sempre non vuoto. Android, infatti, non genera l'evento "input" quando
+   si preme Backspace su un campo vuoto: senza sentinella la cancellazione
+   resterebbe senza effetto. Non essendo una lettera, viene ignorata
+   durante l'estrazione del testo. */
+const CARATTERE_NASCOSTO = "\u200b";
+
 function costruiscInputNascosto() {
   const inp = document.createElement("input");
   inp.type = "text";
@@ -559,6 +566,7 @@ function costruiscInputNascosto() {
   inp.setAttribute("autocorrect", "off");
   inp.setAttribute("spellcheck", "false");
   inp.setAttribute("enterkeyhint", "done");
+  inp.value = CARATTERE_NASCOSTO;
   inp.addEventListener("input", gestisciInputNascosto);
   document.body.appendChild(inp);
 }
@@ -577,19 +585,21 @@ function fuocaCella(idx) {
     return;
   }
   const inp = document.getElementById("input-nascosto");
-  inp.value = "";
+  inp.value = CARATTERE_NASCOSTO;
   inp.focus({ preventScroll: true });
   // con la tastiera aperta la cella potrebbe essere fuori dallo schermo
   STATO.celle[idx].elemento.scrollIntoView({ block: "nearest" });
 }
 
 /* Smista quello che la tastiera di sistema scrive nell'input nascosto.
-   Il campo viene svuotato a ogni evento: una lettera alla volta finisce
-   nella griglia e la selezione avanza nella parola corrente. */
+   A ogni evento il campo viene riportato al solo carattere sentinella:
+   le lettere finiscono una alla volta nella griglia e la selezione avanza,
+   e il Backspace ha sempre qualcosa da cancellare (quindi genera sempre
+   l'evento "input", anche a campo "vuoto"). */
 function gestisciInputNascosto(e) {
   const inp = e.target;
   const testo = inp.value;
-  inp.value = "";
+  inp.value = CARATTERE_NASCOSTO;
 
   // Backspace/Canc della tastiera di sistema
   if (e.inputType && e.inputType.startsWith("delete")) {
