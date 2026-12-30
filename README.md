@@ -34,7 +34,7 @@ toccare `index.html`, `stile.css` o `motore.js`.
 
 Servito da Apache (DocumentRoot `/srv/www`):
 
-    http://localhost/proveai/cruciverba/
+    http://localhost/cruciverba/
 
 In pagina c'è un selettore per scegliere il cruciverba: alla selezione
 l'URL viene aggiornato con `?puzzle=id` (condivisibile e persistente al
