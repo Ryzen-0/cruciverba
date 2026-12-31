@@ -11,10 +11,6 @@
     "caselleNere": [
       [
         0,
-        0
-      ],
-      [
-        0,
         1
       ],
       [
@@ -259,6 +255,18 @@
       ],
       [
         12,
+        1
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        12,
         5
       ],
       [
@@ -288,11 +296,11 @@
     ]
   },
   "soluzione": [
-    "..M..CAMPIONE",
-    "S.A.T..I.....",
-    "E.GRIFONDORO.",
-    "M.O.N..I....G",
-    "I..CAPOSCUOLA",
+    "M.M..CAMPIONE",
+    "E.A.T..I.....",
+    "Z.GRIFONDORO.",
+    "Z.O.N..I....G",
+    "O..CAPOSCUOLA",
     "G.C....T..R.U",
     "I.A.A..E..D.N",
     "G.POLTERGEIST",
@@ -300,36 +308,36 @@
     "NOTTURNALLEY.",
     "T.A.S..L....R",
     "E.N..ESERCITO",
-    ".VOTO.......N"
+    "..O.........N"
   ],
   "indizi": [
     {
       "numero": 1,
       "direzione": "verticale",
       "riga": 0,
+      "colonna": 0,
+      "testo": "Chi ha sangue di gigante e di umano; Hagrid lo è"
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
       "colonna": 2,
       "testo": "Uomo dotato di poteri magici"
     },
     {
-      "numero": 2,
+      "numero": 3,
       "direzione": "orizzontale",
       "riga": 0,
       "colonna": 5,
       "testo": "Lo studente scelto dal Calice di Fuoco per il Torneo"
     },
     {
-      "numero": 3,
+      "numero": 4,
       "direzione": "verticale",
       "riga": 0,
       "colonna": 7,
       "testo": "Relativo al governo del mondo magico"
-    },
-    {
-      "numero": 4,
-      "direzione": "verticale",
-      "riga": 1,
-      "colonna": 0,
-      "testo": "Chi ha sangue di gigante e di umano; Hagrid lo è"
     },
     {
       "numero": 5,
@@ -407,13 +415,6 @@
       "riga": 11,
       "colonna": 5,
       "testo": "Il gruppo segreto di difesa addestrato da Harry (E.S.)"
-    },
-    {
-      "numero": 16,
-      "direzione": "orizzontale",
-      "riga": 12,
-      "colonna": 1,
-      "testo": "L'impegno magico infrangibile suggellato tra Piton e Narcissa"
     }
   ]
 }
