@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cruciverba — Natale</title>
-  <link rel="stylesheet" href="assets/stile.css?v=9">
+  <link rel="stylesheet" href="assets/stile.css?v=11">
 </head>
 <body>
   <header>
@@ -34,7 +34,8 @@
         <button id="btn-suggerimento" type="button">Suggerimento</button>
         <button id="btn-soluzione" type="button">Soluzione</button>
         <button id="btn-pulisci" type="button">Pulisci</button>
-        <button id="btn-stampa" type="button" class="btn-stampa">Stampa</button>
+        <button id="btn-codice" type="button" class="btn-utility" title="Salva la partita su un altro dispositivo (link o codice) o caricane una">Salva/Carica</button>
+        <button id="btn-stampa" type="button" class="btn-utility">Stampa</button>
       </div>
 
       <div class="liste-indizi">
@@ -60,6 +61,40 @@
     </div>
   </div>
 
-  <script src="assets/motore.js?v=9"></script>
+  <div id="modale-codice" class="banner modale" hidden role="dialog" aria-modal="true" aria-labelledby="modale-codice-titolo">
+    <div class="modale-contenuto">
+      <h2 id="modale-codice-titolo">Riprendi su un altro dispositivo</h2>
+      <p class="modale-aiuto">
+        Copia il link o il codice e inviatelo (messaggio, email&hellip;):
+        sull'altro dispositivo aprite il link oppure incollate il codice qui sotto.
+      </p>
+
+      <label for="codice-link">Link di ripresa</label>
+      <div class="riga-copia">
+        <textarea id="codice-link" rows="2" readonly spellcheck="false"></textarea>
+        <button id="btn-copia-link" type="button">Copia link</button>
+        <button id="btn-condividi" type="button" hidden>Condividi</button>
+      </div>
+
+      <label for="codice-testo">Codice</label>
+      <div class="riga-copia">
+        <textarea id="codice-testo" rows="2" readonly spellcheck="false"></textarea>
+        <button id="btn-copia-codice" type="button">Copia codice</button>
+      </div>
+
+      <label for="codice-incollato">Carica una partita</label>
+      <textarea id="codice-incollato" rows="2" spellcheck="false" placeholder="Incolla qui un codice o un link&hellip;"></textarea>
+      <div class="modale-azioni">
+        <button id="btn-carica-codice" type="button">Carica</button>
+        <button id="btn-chiudi-modale" type="button">Chiudi</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="assets/lz-string.min.js?v=11"></script>
+  <script src="assets/codice.js?v=11"></script>
+  <script src="assets/motore.js?v=12"></script>
 </body>
 </html>

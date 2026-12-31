@@ -221,6 +221,24 @@ main {
   background: var(--grigio);
 }
 
+/* Pulsanti di utilità (non toccano la partita in corso): stile
+   secondario "contornato", per distinguerli dalle azioni di gioco
+   piene (verde, rossa per la soluzione, grigia per pulisci).
+   Il selettore .azioni .btn-utility serve per vincere sulla
+   specificità di ".azioni button" (classe+elemento > classe). */
+.azioni .btn-utility {
+  background: var(--carta);
+  color: var(--nero);
+  border: 1px solid var(--grigio);
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.azioni .btn-utility:hover {
+  background: var(--sfondo);
+  border-color: var(--nero);
+  filter: none;
+}
+
 .liste-indizi {
   display: flex;
   gap: 1.2rem;
@@ -369,6 +387,119 @@ main {
   cursor: pointer;
 }
 
+/* ---------- modale "codice di ripresa" ---------- */
+
+/* L'overlay è la classe .banner (fixed, fondale scuro, centratura); qui
+   solo il contenuto, allineato a sinistra perché ha moduli e testo. */
+
+.modale-contenuto {
+  background: var(--carta);
+  border-radius: 12px;
+  padding: 1.4rem 1.6rem;
+  width: min(560px, 92vw);
+  max-height: 88vh;
+  overflow-y: auto;
+  text-align: left;
+}
+
+.modale-contenuto h2 {
+  margin: 0 0 0.3rem;
+  font-size: 1.25rem;
+  color: var(--rosso-scuro);
+}
+
+.modale-aiuto {
+  margin: 0 0 0.4rem;
+  font-size: 0.9rem;
+  color: var(--grigio);
+}
+
+.modale-contenuto label {
+  display: block;
+  margin: 0.8rem 0 0.25rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--rosso-scuro);
+}
+
+.modale-contenuto textarea {
+  width: 100%;
+  padding: 0.45rem 0.55rem;
+  border: 1px solid var(--grigio);
+  border-radius: 6px;
+  background: var(--sfondo);
+  color: var(--nero);
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: 0.78rem;
+  resize: vertical;
+  word-break: break-all;
+}
+
+.riga-copia {
+  display: flex;
+  gap: 0.5rem;
+  align-items: stretch;
+}
+
+.riga-copia textarea {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.modale-contenuto button {
+  border: none;
+  border-radius: 6px;
+  padding: 0.45rem 0.9rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  background: var(--verde);
+  color: #fff;
+  white-space: nowrap;
+  transition: filter 0.15s;
+}
+
+.modale-contenuto button:hover {
+  filter: brightness(1.12);
+}
+
+#btn-condividi {
+  background: var(--oro);
+}
+
+#btn-chiudi-modale {
+  background: var(--grigio);
+}
+
+.modale-azioni {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+/* ---------- toast (messaggi brevi) ---------- */
+
+.toast {
+  position: fixed;
+  bottom: 1.2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 60;
+  max-width: min(90vw, 480px);
+  padding: 0.6rem 1.1rem;
+  border-radius: 8px;
+  background: var(--nero);
+  color: #fff;
+  font-size: 0.9rem;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+}
+
+.toast.errore {
+  background: var(--rosso);
+}
+
 /* ---------- responsive ---------- */
 
 @media (max-width: 720px) {
@@ -405,6 +536,7 @@ main {
   .tastiera-toggle,
   #tastiera,
   .banner,
+  .toast,
   .azioni,
   .indizio-corrente,
   .selettore-puzzle {
