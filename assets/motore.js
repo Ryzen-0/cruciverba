@@ -2,6 +2,8 @@
    Cruciverba — motore di gioco
    Non conosce il contenuto dei puzzle: legge solo i file JSON in ../puzzle/
    (manifest: indice.json, poi il file del puzzle scelto via ?puzzle=id).
+   Salva i progressi in localStorage e sa codificarli in un codice portatile
+   (assets/codice.js) per riprendere la partita su un altro dispositivo.
    ========================================================================== */
 
 "use strict";
@@ -148,6 +150,63 @@ function azzeraStato() {
   try {
     localStorage.removeItem(CHIAVE_STORAGE + STATO.idCorrente);
   } catch (e) { /* ignora */ }
+}
+
+/* --------------------------------------------------------------------------
+   Codice di ripresa portatile
+   --------------------------------------------------------------------------
+   La serializzazione vera è in assets/codice.js (funzioni pure). Qui si
+   passa lo stato corrente e si applica quello decodificato. */
+
+function generaCodice() {
+  const bianche = STATO.celle.filter((c) => !c.nera);
+  return codificaStato({
+    id: STATO.idCorrente,
+    fingerprint: improntaGriglia(),
+    tempo: STATO.inizio ? Date.now() - STATO.inizio : 0,
+    completato: STATO.completato,
+    input: bianche.map((c) => c.input),
+    rivelate: bianche.map((c) => !!c.rivelata),
+  });
+}
+
+function generaLinkDiRipresa() {
+  const url = new URL(window.location);
+  url.searchParams.set("puzzle", STATO.idCorrente);
+  url.hash = "s=" + generaCodice();
+  return url.toString();
+}
+
+/* Legge il codice dall'hash dell'indirizzo (#s=...). tollera anche il
+   percent-encoding, perché alcune app di messaggistica ritoccano i link. */
+function leggiCodiceDallHash() {
+  const hash = window.location.hash;
+  if (!hash.startsWith("#s=")) return null;
+  let codice = hash.slice(3);
+  if (codice.indexOf("%") >= 0) {
+    try {
+      codice = decodeURIComponent(codice);
+    } catch (e) { /* si usa com'è */ }
+  }
+  return codice || null;
+}
+
+/* Applica i dati decodificati alle celle già preparate. false se la griglia
+   non corrisponde (codice di un'altra versione del puzzle). */
+function applicaDatiCodice(dati) {
+  const bianche = STATO.celle.filter((c) => !c.nera);
+  if (dati.input.length !== bianche.length) return false;
+  const rivelate = decodificaMaschera(dati.maschera, bianche.length);
+  bianche.forEach((c, i) => {
+    const ch = dati.input.charAt(i);
+    c.input = ch && ch !== "." ? ch : "";
+    c.rivelata = rivelate[i];
+    c.errata = false;
+  });
+  STATO.selezione = null;
+  STATO.inizio = Date.now() - (dati.tempo || 0);
+  STATO.completato = dati.completato;
+  return true;
 }
 
 /* --------------------------------------------------------------------------
@@ -449,15 +508,20 @@ function formattaTempo(ms) {
   return `${m}:${String(s).padStart(2, "0")}`;
 }
 
+function mostraBannerCompletamento() {
+  const banner = document.getElementById("banner-completato");
+  document.getElementById("tempo-finale").textContent =
+    formattaTempo(Date.now() - STATO.inizio);
+  banner.hidden = false;
+}
+
 function controllaCompletamento() {
   if (STATO.completato) return;
   const tutte = STATO.celle.every((c) => c.nera || (c.input && c.input === c.letteraSoluzione));
   if (!tutte) return;
   STATO.completato = true;
   salvaStato();
-  const banner = document.getElementById("banner-completato");
-  document.getElementById("tempo-finale").textContent = formattaTempo(Date.now() - STATO.inizio);
-  banner.hidden = false;
+  mostraBannerCompletamento();
 }
 
 /* --------------------------------------------------------------------------
@@ -466,6 +530,14 @@ function controllaCompletamento() {
 
 function gestisciTastiera(e) {
   if (e.ctrlKey || e.metaKey || e.altKey) return;
+
+  // Con il modale "Codice" aperto non si scrive nella griglia; Esc lo chiude
+  const modale = document.getElementById("modale-codice");
+  if (modale && !modale.hidden) {
+    if (e.key === "Escape") chiudiModaleCodice();
+    return;
+  }
+
   const target = e.target;
   if (target && (target.tagName === "INPUT" || target.tagName === "TEXTAREA")) return;
 
@@ -646,13 +718,174 @@ function costruisciSelettore() {
 }
 
 /* --------------------------------------------------------------------------
+   Modale "Codice": copia link/codice di ripresa o carica un codice incollato
+   -------------------------------------------------------------------------- */
+
+function apriModaleCodice() {
+  document.getElementById("codice-link").value = generaLinkDiRipresa();
+  document.getElementById("codice-testo").value = generaCodice();
+  document.getElementById("codice-incollato").value = "";
+  // su touch chiude la tastiera di sistema, se era aperta
+  const inp = document.getElementById("input-nascosto");
+  if (inp) inp.blur();
+  document.getElementById("modale-codice").hidden = false;
+  if (!DISPOSITIVO_TATILE) {
+    const ta = document.getElementById("codice-link");
+    ta.focus();
+    ta.select();
+  }
+}
+
+function chiudiModaleCodice() {
+  document.getElementById("modale-codice").hidden = true;
+}
+
+/* Copia negli appunti con l'API moderna; se manca (browser vecchi, contesto
+   non sicuro) ripiega su una textarea temporanea e execCommand. */
+async function copiaNegliAppunti(testo) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    try {
+      await navigator.clipboard.writeText(testo);
+      return true;
+    } catch (e) { /* si ripiega sotto */ }
+  }
+  const ta = document.createElement("textarea");
+  ta.value = testo;
+  ta.setAttribute("readonly", "");
+  ta.style.position = "fixed";
+  ta.style.opacity = "0";
+  document.body.appendChild(ta);
+  ta.select();
+  let ok = false;
+  try {
+    ok = document.execCommand("copy");
+  } catch (e) {
+    ok = false;
+  }
+  ta.remove();
+  return ok;
+}
+
+/* Collega un bottone "Copia" all'area di testo indicata, con feedback. */
+function collegaCopia(btnId, areaId) {
+  document.getElementById(btnId).addEventListener("click", async (e) => {
+    const btn = e.currentTarget;
+    const ok = await copiaNegliAppunti(document.getElementById(areaId).value);
+    const etichetta = btn.textContent;
+    btn.textContent = ok ? "Copiato ✓" : "Seleziona e copia";
+    setTimeout(() => { btn.textContent = etichetta; }, 1800);
+    if (!ok) {
+      // copia fallita: almeno seleziona il testo per una copia manuale
+      const ta = document.getElementById(areaId);
+      ta.focus();
+      ta.select();
+    }
+  });
+}
+
+/* "Condividi" (mobile): usa la share sheet nativa, se disponibile. */
+function preparaCondivisione() {
+  const btn = document.getElementById("btn-condividi");
+  if (!navigator.share) return; // il bottone resta nascosto
+  btn.hidden = false;
+  btn.addEventListener("click", async () => {
+    try {
+      await navigator.share({
+        title: "I miei progressi al cruciverba",
+        text: "Riprendi il mio cruciverba qui:",
+        url: generaLinkDiRipresa(),
+      });
+    } catch (e) { /* l'utente ha annullato */ }
+  });
+}
+
+/* Carica la partita da un codice (o link) incollato nel modale. */
+function caricaDalCodiceIncollato() {
+  const testo = document.getElementById("codice-incollato").value;
+  const codice = estraiCodiceDaTesto(testo);
+  const dati = decodificaCodice(codice);
+  if (!dati) {
+    mostraMessaggio("Codice non riconosciuto: controlla di averlo copiato tutto.", true);
+    return;
+  }
+  const voce = STATO.indice.puzzle.find((p) => p.id === dati.id);
+  if (!voce) {
+    mostraMessaggio("Il cruciverba indicato dal codice non è più nell'elenco.", true);
+    return;
+  }
+  if (voce.id !== STATO.idCorrente) {
+    // puzzle diverso: si ricarica la pagina su quello, con il codice nell'hash
+    const url = new URL(window.location);
+    url.searchParams.set("puzzle", voce.id);
+    url.hash = "s=" + codice;
+    window.location.href = url.toString();
+    return;
+  }
+  const progressiLocali = STATO.celle.some((c) => !c.nera && c.input);
+  if (progressiLocali && !confirm("Caricando il codice la partita presente su questo dispositivo verrà sostituita. Continuare?")) {
+    return;
+  }
+  if (dati.fingerprint !== improntaGriglia() || !applicaDatiCodice(dati)) {
+    mostraMessaggio("Codice non compatibile con questa versione del cruciverba (forse è stato rigenerato).", true);
+    return;
+  }
+  salvaStato();
+  chiudiModaleCodice();
+  disegnaGriglia();
+  disegnaIndizi();
+  aggiornaProgresso();
+  mostraMessaggio("Partita caricata: si può continuare a giocare!");
+  if (STATO.completato) mostraBannerCompletamento();
+}
+
+/* --------------------------------------------------------------------------
+   Toast: messaggi brevi in basso (errori, conferme)
+   -------------------------------------------------------------------------- */
+
+let toastTimer = null;
+
+function mostraMessaggio(testo, isError) {
+  const el = document.getElementById("toast");
+  el.textContent = testo;
+  el.classList.toggle("errore", !!isError);
+  el.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { el.hidden = true; }, 4200);
+}
+
+/* --------------------------------------------------------------------------
    Avvio
    -------------------------------------------------------------------------- */
 
 async function avvia() {
+  let erroreCodice = null;
+  let datiDaHash = null;
+
   try {
     STATO.indice = await caricaIndice();
     const params = new URLSearchParams(window.location.search);
+
+    // Codice di ripresa nell'hash (#s=...): se riguarda un puzzle diverso
+    // si redirecta lì mantenendo il codice, altrimenti si applica dopo
+    // il caricamento, con priorità sul salvataggio locale.
+    const codiceHash = leggiCodiceDallHash();
+    if (codiceHash) {
+      const dati = decodificaCodice(codiceHash);
+      const voce = dati && STATO.indice.puzzle.find((p) => p.id === dati.id);
+      if (!dati || !voce) {
+        erroreCodice = "Codice di ripresa non riconosciuto.";
+      } else {
+        const idEffettivo = params.get("puzzle") || STATO.indice.puzzle[0].id;
+        if (idEffettivo !== dati.id) {
+          const url = new URL(window.location);
+          url.searchParams.set("puzzle", dati.id);
+          window.location.replace(url.toString()); // mantiene #s=...
+          return;
+        }
+        datiDaHash = dati;
+      }
+    }
+
     STATO.puzzle = await caricaPuzzle(params.get("puzzle"));
   } catch (errore) {
     document.getElementById("griglia").textContent =
@@ -661,7 +894,21 @@ async function avvia() {
   }
 
   preparaPuzzle(STATO.puzzle);
-  ripristinaStato();
+
+  if (datiDaHash) {
+    if (datiDaHash.fingerprint !== improntaGriglia() || !applicaDatiCodice(datiDaHash)) {
+      erroreCodice = "Codice non compatibile con questa versione del cruciverba (forse è stato rigenerato).";
+      ripristinaStato();
+    } else {
+      salvaStato(); // da qui i progressi sono anche in localStorage
+      // toglie il codice dalla barra degli indirizzi: al refresh si
+      // riprende dal localStorage, come al solito
+      window.history.replaceState(null, "", window.location.pathname + window.location.search);
+    }
+  } else {
+    ripristinaStato();
+  }
+  if (erroreCodice) mostraMessaggio(erroreCodice, true);
 
   document.title = `Cruciverba — ${STATO.puzzle.titolo}`;
   document.getElementById("titolo").textContent = STATO.puzzle.titolo;
@@ -671,6 +918,8 @@ async function avvia() {
   disegnaGriglia();
   disegnaIndizi();
   aggiornaProgresso();
+  // banner solo se la partita è stata caricata da un codice importato
+  if (datiDaHash && STATO.completato) mostraBannerCompletamento();
   costruisciTastiera();
   costruiscInputNascosto();
   costruisciSelettore();
@@ -687,6 +936,16 @@ async function avvia() {
   document.getElementById("btn-chiudi-banner").addEventListener("click", () => {
     document.getElementById("banner-completato").hidden = true;
   });
+
+  document.getElementById("btn-codice").addEventListener("click", apriModaleCodice);
+  document.getElementById("btn-chiudi-modale").addEventListener("click", chiudiModaleCodice);
+  document.getElementById("modale-codice").addEventListener("click", (e) => {
+    if (e.target === e.currentTarget) chiudiModaleCodice(); // click sul fondale
+  });
+  collegaCopia("btn-copia-link", "codice-link");
+  collegaCopia("btn-copia-codice", "codice-testo");
+  document.getElementById("btn-carica-codice").addEventListener("click", caricaDalCodiceIncollato);
+  preparaCondivisione();
 
   const toggle = document.getElementById("tastieraOn");
   toggle.addEventListener("change", () => {

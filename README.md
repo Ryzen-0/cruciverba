@@ -9,7 +9,9 @@ cruciverba/
 ├── index.html              # pagina principale (entry point)
 ├── assets/
 │   ├── stile.css           # stile
-│   └── motore.js           # motore di gioco (non conosce il contenuto)
+│   ├── motore.js           # motore di gioco (non conosce il contenuto)
+│   ├── codice.js           # codec del codice di ripresa portatile (funzioni pure)
+│   └── lz-string.min.js    # LZ-String 1.5.0 (MIT), vendorizzato per i codici
 ├── puzzle/
 │   ├── indice.json         # manifest: elenco dei puzzle disponibili
 │   ├── 001-natale.json     # dati del puzzle "Natale" (indipendente)
@@ -18,6 +20,7 @@ cruciverba/
 │   └── 004-manga.json      # dati del puzzle "Manga" (indipendente)
 └── strumenti/
     ├── genera_puzzle.py    # generatore/validatore per nuovi puzzle
+    ├── test_codice.js      # test del codec (Deno): deno run --allow-read ...
     └── pool/
         ├── natale.json       # pool di parole del tema natalizio (default)
         ├── estate.json       # pool di parole a tema estivo
@@ -137,7 +140,31 @@ Il generatore valida automaticamente: ogni corsa bianca ≥ 2 deve
 corrispondere a una parola piazzata e ogni cella bianca deve essere
 coperta da almeno una parola.
 
+## Salvare e riprendere la partita su un altro dispositivo
+
+Il pulsante **Salva/Carica** apre una finestra con due uscite:
+
+- **Link di ripresa**: `…?puzzle=id#s=v1.XXXX…` — aprendolo su un altro
+  dispositivo si ricarica la partita (se il link riguarda un puzzle
+  diverso, si viene reindirizzati a quello giusto).
+- **Codice**: solo la parte `v1.XXXX…`, da incollare in un messaggio.
+
+Il codice contiene le lettere inserite, le celle rivelate, il tempo e
+l'impronta del puzzle: è compresso (LZ-String) e codificato in base64url,
+quindi occupa ~200 caratteri ed è sicuro negli URL. Non c'è nessun
+backend: il codice *è* il salvataggio. Sul dispositivo ricevente la
+partita viene applicata e salvata anche in `localStorage`, e il codice
+viene rimosso dalla barra degli indirizzi.
+
+Il formato è versionato (`v1.`) e l'impronta del puzzle viene
+verificata: un codice vecchio o relativo a una versione rigenerata del
+puzzle viene rifiutato con un messaggio. Per caricare: incolla codice o
+link nel campo "Carica una partita" del modale.
+
 ## Requisiti
 
-- Nessun dipendenza: HTML/CSS/JS vanilla + Python 3 stdlib (solo per il
-  generatore).
+- Nessun servizio esterno: HTML/CSS/JS vanilla, tutto statico (perfetto
+  per GitHub Pages). LZ-String 1.5.0 (MIT) è inclusa in `assets/`.
+- Python 3 stdlib (solo per il generatore di puzzle).
+- Deno (opzionale, solo per i test del codec):
+  `deno run --allow-read strumenti/test_codice.js`.
