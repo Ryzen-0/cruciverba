@@ -358,8 +358,8 @@ main {
   margin: 0 auto;
   padding: 0 1.5rem 1.2rem;
   text-align: center;
-  font-size: 0.8rem;
-  color: var(--grigio);
+  color: var(--nero);
+  font-weight: bold;
 }
 
 /* ---------- banner ---------- */
