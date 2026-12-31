@@ -351,6 +351,17 @@ main {
   font-size: 0.85rem;
 }
 
+/* ---------- nota finale (avviso sugli eventuali errori) ---------- */
+
+.nota-errori {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem 1.2rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--grigio);
+}
+
 /* ---------- banner ---------- */
 
 .banner {
@@ -539,7 +550,8 @@ main {
   .toast,
   .azioni,
   .indizio-corrente,
-  .selettore-puzzle {
+  .selettore-puzzle,
+  .nota-errori {
     display: none !important;
   }
 
