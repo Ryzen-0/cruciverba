@@ -46,8 +46,8 @@
       "id": "007-streetfighter",
       "file": "007-streetfighter.json",
       "titolo": "Street Fighter 007",
-      "sottotitolo": "Cruciverba a tema Street Fighter",
-      "difficolta": "Alto"
+      "sottotitolo": "",
+      "difficolta": "Qui si soffre"
     },
     {
       "id": "008-warcraft",
@@ -146,6 +146,13 @@
       "titolo": "Signore degli Anelli 021",
       "sottotitolo": "Personaggi, luoghi, lingue e oggetti della Terra di Mezzo",
       "difficolta": "Molto difficile"
+    },
+    {
+      "id": "022-streetfighter",
+      "file": "022-streetfighter.json",
+      "titolo": "Street Fighter 022",
+      "sottotitolo": "",
+      "difficolta": "Qui si soffre"
     }
   ]
 }

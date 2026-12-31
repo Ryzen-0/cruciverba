@@ -1,0 +1,787 @@
+{
+  "id": "022-streetfighter",
+  "titolo": "Street Fighter 022",
+  "sottotitolo": "",
+  "difficolta": "Qui si soffre",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2026-12-31",
+  "griglia": {
+    "righe": 17,
+    "colonne": 17,
+    "caselleNere": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        0,
+        13
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        2,
+        12
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        4,
+        15
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        15
+      ],
+      [
+        6,
+        16
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        7
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        11,
+        9
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        7
+      ],
+      [
+        12,
+        8
+      ],
+      [
+        12,
+        10
+      ],
+      [
+        12,
+        11
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        12,
+        16
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        6
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        16
+      ],
+      [
+        14,
+        6
+      ],
+      [
+        14,
+        7
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        14,
+        12
+      ],
+      [
+        14,
+        14
+      ],
+      [
+        14,
+        16
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        15,
+        2
+      ],
+      [
+        15,
+        4
+      ],
+      [
+        15,
+        5
+      ],
+      [
+        15,
+        6
+      ],
+      [
+        15,
+        7
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        15,
+        10
+      ],
+      [
+        15,
+        12
+      ],
+      [
+        15,
+        13
+      ],
+      [
+        15,
+        14
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        16,
+        9
+      ]
+    ]
+  },
+  "soluzione": [
+    ".SHADOWLAW......G",
+    ".K.D....B..TORNEO",
+    ".U.O...SETH.....U",
+    "BLANKA..L.O.THAWK",
+    ".L........N...K.E",
+    "SONICBOOM.D...U.N",
+    ".M..H....CAPCOM..",
+    "TATSUMAKI..A..A.B",
+    ".N..N...BALROG..I",
+    ".I..L...U..A....S",
+    "ZANGIEF.K..T.S..O",
+    "...E....I.HADOKEN",
+    "C.STAGE..A...D...",
+    "A..T...ROLENTO.J.",
+    "MAKOTO...E.A.M.U.",
+    "M..N.....X.S...L.",
+    "Y.PERFECT.DHALSIM"
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 1,
+      "testo": "L'organizzazione criminale guidata da M. Bison nella celebre denominazione occidentale."
+    },
+    {
+      "numero": 1,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 1,
+      "testo": "L'eroe mascherato con tuta da scheletro apparso negli episodi EX."
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 3,
+      "testo": "L'allievo thailandese di Sagat deciso a superarlo nella Muay Thai."
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 8,
+      "testo": "Il combattente francese senza memoria alla ricerca del proprio passato."
+    },
+    {
+      "numero": 4,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 16,
+      "testo": "Il maestro che ha addestrato Ryu e Ken."
+    },
+    {
+      "numero": 5,
+      "direzione": "orizzontale",
+      "riga": 1,
+      "colonna": 11,
+      "testo": "La competizione mondiale al centro della trama."
+    },
+    {
+      "numero": 6,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 7,
+      "testo": "Il corpo artificiale a capo di un'organizzazione tecnologica."
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 10,
+      "testo": "Il lottatore di sumo giapponese orgoglioso della propria disciplina."
+    },
+    {
+      "numero": 8,
+      "direzione": "orizzontale",
+      "riga": 3,
+      "colonna": 0,
+      "testo": "Il lottatore dalla pelle verde cresciuto nella giungla brasiliana, capace di scariche elettriche."
+    },
+    {
+      "numero": 9,
+      "direzione": "orizzontale",
+      "riga": 3,
+      "colonna": 12,
+      "testo": "Il guerriero della tribù Thunderfoot determinato a riprendersi le proprie terre."
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 14,
+      "testo": "Il demone guerriero, fratello oscuro di Gouken, temuto per la sua furia."
+    },
+    {
+      "numero": 11,
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 0,
+      "testo": "Il proiettile d'aria lanciato dal militare statunitense con un rapido movimento delle braccia."
+    },
+    {
+      "numero": 12,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 4,
+      "testo": "L'agente esperta di arti marziali, celebre per i calci rapidissimi."
+    },
+    {
+      "numero": 13,
+      "direzione": "orizzontale",
+      "riga": 6,
+      "colonna": 9,
+      "testo": "La storica casa sviluppatrice giapponese che ha creato la saga."
+    },
+    {
+      "numero": 14,
+      "direzione": "verticale",
+      "riga": 6,
+      "colonna": 11,
+      "testo": "La guardia difensiva per assorbire i colpi."
+    },
+    {
+      "numero": 15,
+      "direzione": "orizzontale",
+      "riga": 7,
+      "colonna": 0,
+      "testo": "Il celebre calcio rotante in volo di Ryu e Ken, terza tecnica simbolo del duo."
+    },
+    {
+      "numero": 16,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 8,
+      "testo": "La giovane ninja che frequenta la scuola."
+    },
+    {
+      "numero": 17,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 16,
+      "testo": "Il dittatore che guida l'organizzazione criminale e domina il potere psichico."
+    },
+    {
+      "numero": 18,
+      "direzione": "orizzontale",
+      "riga": 8,
+      "colonna": 8,
+      "testo": "Il pugile statunitense brutale al servizio del dittatore psichico."
+    },
+    {
+      "numero": 19,
+      "direzione": "orizzontale",
+      "riga": 10,
+      "colonna": 0,
+      "testo": "Il gigantesco wrestler russo soprannominato Ciclone Rosso."
+    },
+    {
+      "numero": 20,
+      "direzione": "verticale",
+      "riga": 10,
+      "colonna": 3,
+      "testo": "Il dischetto metallico che si inseriva nel cabinato per avviare la partita."
+    },
+    {
+      "numero": 21,
+      "direzione": "verticale",
+      "riga": 10,
+      "colonna": 13,
+      "testo": "Il criminale americano appassionato di cultura giapponese."
+    },
+    {
+      "numero": 22,
+      "direzione": "orizzontale",
+      "riga": 11,
+      "colonna": 10,
+      "testo": "L'onda di energia lanciata con le mani, tecnica simbolo di Ryu e Ken."
+    },
+    {
+      "numero": 23,
+      "direzione": "verticale",
+      "riga": 12,
+      "colonna": 0,
+      "testo": "La combattente britannica legata all'unità speciale Delta Red."
+    },
+    {
+      "numero": 24,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 2,
+      "testo": "Lo scenario tipico di ogni Paese in cui si disputa il combattimento."
+    },
+    {
+      "numero": 25,
+      "direzione": "verticale",
+      "riga": 12,
+      "colonna": 9,
+      "testo": "Il lottatore americano di New York."
+    },
+    {
+      "numero": 26,
+      "direzione": "orizzontale",
+      "riga": 13,
+      "colonna": 7,
+      "testo": "L'ex militare che vuole trasformare Metro City in uno stato militarizzato."
+    },
+    {
+      "numero": 27,
+      "direzione": "verticale",
+      "riga": 13,
+      "colonna": 11,
+      "testo": "Il soldato amico di Guile, noto in alcune edizioni anche come Charlie."
+    },
+    {
+      "numero": 28,
+      "direzione": "verticale",
+      "riga": 13,
+      "colonna": 15,
+      "testo": "La combattente legata alla storia di T. Hawk."
+    },
+    {
+      "numero": 29,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 0,
+      "testo": "La karateka giapponese che vuole riportare in auge il dojo di famiglia."
+    },
+    {
+      "numero": 30,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 2,
+      "testo": "La scritta celebrativa quando si chiude un round senza subire danni."
+    },
+    {
+      "numero": 31,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 10,
+      "testo": "Il maestro indiano di yoga che allunga gli arti e sputa fiamme."
+    }
+  ]
+}

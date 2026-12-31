@@ -1,525 +1,513 @@
 {
   "id": "007-streetfighter",
   "titolo": "Street Fighter 007",
-  "sottotitolo": "Cruciverba a tema Street Fighter",
-  "difficolta": "Alto",
+  "sottotitolo": "",
+  "difficolta": "Qui si soffre",
   "autore": "generato con strumenti/genera_puzzle.py",
-  "data": "2026-12-29",
+  "data": "2026-12-31",
   "griglia": {
     "righe": 17,
     "colonne": 17,
     "caselleNere": [
       [
         0,
-        0
-      ],
-      [
-        0,
-        1
-      ],
-      [
-        0,
-        2
-      ],
-      [
-        0,
-        3
-      ],
-      [
-        0,
-        16
-      ],
-      [
-        1,
-        0
-      ],
-      [
-        1,
-        1
-      ],
-      [
-        1,
-        2
-      ],
-      [
-        1,
-        4
-      ],
-      [
-        1,
         5
       ],
       [
-        1,
-        6
-      ],
-      [
-        1,
-        8
-      ],
-      [
-        1,
-        9
-      ],
-      [
-        1,
-        10
-      ],
-      [
-        1,
-        11
-      ],
-      [
-        1,
+        0,
         13
       ],
       [
-        1,
+        0,
         14
       ],
       [
+        0,
+        15
+      ],
+      [
+        0,
+        16
+      ],
+      [
         1,
-        15
-      ],
-      [
-        2,
         0
       ],
       [
-        2,
+        1,
         1
       ],
       [
-        2,
-        15
-      ],
-      [
-        3,
-        0
-      ],
-      [
-        3,
-        1
-      ],
-      [
-        3,
+        1,
         2
       ],
       [
-        3,
-        4
+        1,
+        3
       ],
       [
-        3,
+        1,
         5
       ],
       [
-        3,
+        1,
         6
       ],
       [
-        3,
-        8
-      ],
-      [
-        3,
-        9
-      ],
-      [
-        3,
-        10
-      ],
-      [
-        3,
-        11
-      ],
-      [
-        3,
-        13
-      ],
-      [
-        3,
-        14
-      ],
-      [
-        3,
-        15
-      ],
-      [
-        4,
-        0
-      ],
-      [
-        4,
-        1
-      ],
-      [
-        5,
-        0
-      ],
-      [
-        5,
-        2
-      ],
-      [
-        5,
-        4
-      ],
-      [
-        5,
-        5
-      ],
-      [
-        5,
-        6
-      ],
-      [
-        5,
-        8
-      ],
-      [
-        5,
-        9
-      ],
-      [
-        5,
-        10
-      ],
-      [
-        5,
-        11
-      ],
-      [
-        5,
-        13
-      ],
-      [
-        5,
-        15
-      ],
-      [
-        6,
-        3
-      ],
-      [
-        6,
-        4
-      ],
-      [
-        6,
-        5
-      ],
-      [
-        6,
-        6
-      ],
-      [
-        6,
-        8
-      ],
-      [
-        6,
-        9
-      ],
-      [
-        6,
-        11
-      ],
-      [
-        6,
-        13
-      ],
-      [
-        6,
-        15
-      ],
-      [
-        6,
-        16
-      ],
-      [
-        7,
-        0
-      ],
-      [
-        7,
-        2
-      ],
-      [
-        7,
-        3
-      ],
-      [
-        7,
-        13
-      ],
-      [
-        7,
-        15
-      ],
-      [
-        8,
-        4
-      ],
-      [
-        8,
-        5
-      ],
-      [
-        8,
-        6
-      ],
-      [
-        8,
-        8
-      ],
-      [
-        8,
-        9
-      ],
-      [
-        8,
-        11
-      ],
-      [
-        8,
-        13
-      ],
-      [
-        8,
-        15
-      ],
-      [
-        9,
-        0
-      ],
-      [
-        9,
-        2
-      ],
-      [
-        9,
-        3
-      ],
-      [
-        9,
-        4
-      ],
-      [
-        9,
-        5
-      ],
-      [
-        9,
-        9
-      ],
-      [
-        9,
-        11
-      ],
-      [
-        9,
-        13
-      ],
-      [
-        9,
-        15
-      ],
-      [
-        10,
-        0
-      ],
-      [
-        10,
-        2
-      ],
-      [
-        10,
-        3
-      ],
-      [
-        10,
-        4
-      ],
-      [
-        10,
-        6
-      ],
-      [
-        10,
-        8
-      ],
-      [
-        10,
-        9
-      ],
-      [
-        10,
-        11
-      ],
-      [
-        11,
-        0
-      ],
-      [
-        11,
-        2
-      ],
-      [
-        11,
-        11
-      ],
-      [
-        11,
-        13
-      ],
-      [
-        11,
-        15
-      ],
-      [
-        12,
-        0
-      ],
-      [
-        12,
-        2
-      ],
-      [
-        12,
-        3
-      ],
-      [
-        12,
-        4
-      ],
-      [
-        12,
-        6
-      ],
-      [
-        12,
-        8
-      ],
-      [
-        12,
-        9
-      ],
-      [
-        12,
-        10
-      ],
-      [
-        12,
-        16
-      ],
-      [
-        13,
-        11
-      ],
-      [
-        13,
-        13
-      ],
-      [
-        13,
-        14
-      ],
-      [
-        13,
-        15
-      ],
-      [
-        13,
-        16
-      ],
-      [
-        14,
-        0
-      ],
-      [
-        14,
-        2
-      ],
-      [
-        14,
-        3
-      ],
-      [
-        14,
-        4
-      ],
-      [
-        14,
-        6
-      ],
-      [
-        14,
+        1,
         7
       ],
       [
-        14,
+        1,
         8
       ],
       [
-        14,
+        1,
         9
       ],
       [
-        14,
+        1,
         10
       ],
       [
-        14,
-        16
-      ],
-      [
-        15,
-        0
-      ],
-      [
-        15,
-        2
-      ],
-      [
-        15,
-        3
-      ],
-      [
-        15,
-        4
-      ],
-      [
-        15,
-        6
-      ],
-      [
-        15,
-        7
-      ],
-      [
-        15,
-        8
-      ],
-      [
-        15,
-        9
-      ],
-      [
-        15,
-        10
-      ],
-      [
-        15,
+        1,
         12
       ],
       [
+        1,
+        14
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        14
+      ],
+      [
+        4,
+        15
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        6,
+        15
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        7,
+        16
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        12,
+        8
+      ],
+      [
+        12,
+        10
+      ],
+      [
+        12,
+        11
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        6
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        10
+      ],
+      [
+        13,
+        11
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        13,
+        16
+      ],
+      [
+        14,
+        5
+      ],
+      [
+        14,
+        6
+      ],
+      [
+        14,
+        7
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        15,
+        2
+      ],
+      [
+        15,
+        3
+      ],
+      [
+        15,
+        4
+      ],
+      [
+        15,
+        5
+      ],
+      [
+        15,
+        6
+      ],
+      [
+        15,
+        7
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        15,
+        9
+      ],
+      [
+        15,
+        10
+      ],
+      [
+        15,
+        11
+      ],
+      [
         15,
         13
       ],
       [
         15,
-        14
+        15
       ],
       [
         15,
@@ -527,204 +515,277 @@
       ],
       [
         16,
-        13
+        0
+      ],
+      [
+        16,
+        2
+      ],
+      [
+        16,
+        3
+      ],
+      [
+        16,
+        4
+      ],
+      [
+        16,
+        14
+      ],
+      [
+        16,
+        15
+      ],
+      [
+        16,
+        16
       ]
     ]
   },
   "soluzione": [
-    "....SATSUINOHADO.",
-    "...E...A....Y...L",
-    "..KANZUKIESTATE.A",
-    "...G...U....K...U",
-    "..ELECTRICTHUNDER",
-    ".S.E...A....R.A.A",
-    "GUY....K..M.E.N..",
-    ".Z..YOGABLAST.H.K",
-    "YANG...S..K.S.I.O",
-    ".K....YUN.O.U.B.L",
-    ".U...H.G..T.KAIRI",
-    ".C.SHADALOO.Y.K.N",
-    ".A...D.N...JAMIE.",
-    "PSYCHOPOWER.K....",
-    ".T...K.....LUCIA.",
-    ".L...E.....E...K.",
-    "DENJINHADOKEN.SIN"
+    "ROUND.PERFECT....",
+    "....E......A.P..B",
+    "TORNEO.KEN.PARATA",
+    "..O.J..A...C.E..R",
+    "VULCANOROSSO.S..I",
+    "E.E.Y..I.K.M.ABEL",
+    "GEN....N.U..G...I",
+    "A.TIMER.ELENA.S..",
+    "..O....D.L..R.H.B",
+    "....M.HUGO..U.A.I",
+    "...DAN.D.M..D.D.S",
+    ".G..R..L.A.MAKOTO",
+    "CONTINUE.N....W.N",
+    ".U..S..Y.I..L.L..",
+    "AKUMA...TATSUMAKI",
+    ".E..........K.W..",
+    ".N...SHORYUKEN..."
   ],
   "indizi": [
     {
       "numero": 1,
       "direzione": "orizzontale",
       "riga": 0,
-      "colonna": 4,
-      "testo": "L'energia malvagia che spinge alcuni guerrieri verso una forza distruttiva incontrollata."
+      "colonna": 0,
+      "testo": "Ciascuna delle riprese che compongono un incontro."
     },
     {
       "numero": 2,
       "direzione": "verticale",
       "riga": 0,
-      "colonna": 7,
-      "testo": "La studentessa giapponese che ammira Ryu e ne imita le tecniche."
+      "colonna": 4,
+      "testo": "Il kickboxer giamaicano che unisce combattimento e musica."
     },
     {
       "numero": 3,
-      "direzione": "verticale",
+      "direzione": "orizzontale",
       "riga": 0,
-      "colonna": 12,
-      "testo": "La raffica di calci rapidissimi eseguita dalla combattente cinese."
+      "colonna": 6,
+      "testo": "La scritta celebrativa quando si chiude un round senza subire danni."
     },
     {
       "numero": 4,
       "direzione": "verticale",
-      "riga": 1,
-      "colonna": 3,
-      "testo": "Il combattente britannico che utilizza due bastoni da combattimento."
+      "riga": 0,
+      "colonna": 11,
+      "testo": "La storica casa sviluppatrice giapponese che ha creato la saga."
     },
     {
       "numero": 5,
       "direzione": "verticale",
       "riga": 1,
-      "colonna": 16,
-      "testo": "La lottatrice brasiliana che pratica jiu-jitsu e appartiene alla famiglia Matsuda."
+      "colonna": 13,
+      "testo": "La manovra ravvicinata per afferrare e lanciare l'avversario."
     },
     {
       "numero": 6,
-      "direzione": "orizzontale",
-      "riga": 2,
-      "colonna": 2,
-      "testo": "La residenza della famiglia più ricca e influente legata a Karin."
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 16,
+      "testo": "I cilindri di legno da frantumare in una classica prova extra della serie."
     },
     {
       "numero": 7,
       "direzione": "orizzontale",
-      "riga": 4,
-      "colonna": 2,
-      "testo": "La scarica elettrica che il combattente verde sprigiona dal proprio corpo."
+      "riga": 2,
+      "colonna": 0,
+      "testo": "La competizione mondiale al centro della trama."
     },
     {
       "numero": 8,
       "direzione": "verticale",
-      "riga": 4,
-      "colonna": 14,
-      "testo": "Il combattente eccentrico che si proclama maestro di uno stile personale e cerca di superare i rivali."
+      "riga": 2,
+      "colonna": 2,
+      "testo": "L'ex militare che vuole trasformare Metro City in uno stato militarizzato."
+    },
+    {
+      "numero": 9,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 7,
+      "testo": "Amico d'infanzia e compagno di allenamento del protagonista giapponese."
     },
     {
       "numero": 9,
       "direzione": "verticale",
-      "riga": 5,
-      "colonna": 1,
-      "testo": "Il castello giapponese tradizionalmente associato allo scenario del guerriero errante."
+      "riga": 2,
+      "colonna": 7,
+      "testo": "La ricca rivale scolastica di Sakura."
     },
     {
       "numero": 10,
       "direzione": "orizzontale",
-      "riga": 6,
+      "riga": 2,
+      "colonna": 11,
+      "testo": "La guardia difensiva per assorbire i colpi."
+    },
+    {
+      "numero": 11,
+      "direzione": "orizzontale",
+      "riga": 4,
       "colonna": 0,
-      "testo": "Il ninja esperto del Bushinryu, proveniente dalla saga di Final Fight."
+      "testo": "Lottatore italiano della serie EX, le cui mosse prendono il nome da luoghi celebri della penisola."
     },
     {
       "numero": 11,
       "direzione": "verticale",
-      "riga": 6,
-      "colonna": 10,
-      "testo": "La karateka giapponese che vuole riportare in auge il dojo della propria famiglia."
+      "riga": 4,
+      "colonna": 0,
+      "testo": "Il combattente spagnolo mascherato, armato di artigli e ossessionato dall'estetica."
     },
     {
       "numero": 12,
-      "direzione": "orizzontale",
-      "riga": 7,
-      "colonna": 4,
-      "testo": "La scarica di energia a distanza usata dal maestro indiano, distinta dal suo soffio infuocato."
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 9,
+      "testo": "L'eroe mascherato con tuta da scheletro apparso negli episodi EX."
     },
     {
       "numero": 13,
-      "direzione": "verticale",
-      "riga": 7,
-      "colonna": 16,
-      "testo": "La collaboratrice di Urien che agisce nell'ombra per la Società Segreta."
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 13,
+      "testo": "Il combattente francese senza memoria alla ricerca del proprio passato."
     },
     {
       "numero": 14,
       "direzione": "orizzontale",
-      "riga": 8,
+      "riga": 6,
       "colonna": 0,
-      "testo": "Il fratello gemello del precedente, esperto di tecniche agili e precise."
+      "testo": "L'anziano assassino cinese che alterna due stili letali."
     },
     {
       "numero": 15,
-      "direzione": "orizzontale",
-      "riga": 9,
-      "colonna": 6,
-      "testo": "Uno dei gemelli cinesi che combattono con uno stile rapido e acrobatico."
+      "direzione": "verticale",
+      "riga": 6,
+      "colonna": 12,
+      "testo": "Il demone guerriero apparso nella serie EX."
     },
     {
       "numero": 16,
-      "direzione": "verticale",
-      "riga": 10,
-      "colonna": 5,
-      "testo": "L'onda di energia lanciata con le mani, tecnica simbolo della scuola di Ryu e Ken."
+      "direzione": "orizzontale",
+      "riga": 7,
+      "colonna": 2,
+      "testo": "Il contatore numerico in alto che scandisce i secondi rimanenti."
     },
     {
       "numero": 17,
       "direzione": "orizzontale",
-      "riga": 10,
-      "colonna": 12,
-      "testo": "Il guerriero tormentato della serie EX, legato a una stirpe di combattenti."
+      "riga": 7,
+      "colonna": 8,
+      "testo": "La principessa africana esperta di capoeira."
     },
     {
       "numero": 18,
-      "direzione": "orizzontale",
-      "riga": 11,
-      "colonna": 3,
-      "testo": "L'organizzazione criminale internazionale guidata dal dittatore dai poteri psichici."
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 14,
+      "testo": "L'organizzazione criminale guidata da M. Bison nella celebre denominazione occidentale."
     },
     {
       "numero": 19,
-      "direzione": "orizzontale",
-      "riga": 12,
-      "colonna": 11,
-      "testo": "Il ballerino di Chinatown che si ispira ai gemelli Yun e Yang."
+      "direzione": "verticale",
+      "riga": 8,
+      "colonna": 7,
+      "testo": "Il pugile inglese dai modi da gentiluomo, celebre per la rosa rossa."
     },
     {
       "numero": 20,
-      "direzione": "orizzontale",
-      "riga": 13,
-      "colonna": 0,
-      "testo": "La forza psichica che alimenta i poteri del capo di Shadaloo."
-    },
-    {
-      "numero": 21,
-      "direzione": "orizzontale",
-      "riga": 14,
-      "colonna": 11,
-      "testo": "La detective di Metro City che combatte usando tecniche di polizia e calci acrobatici."
+      "direzione": "verticale",
+      "riga": 8,
+      "colonna": 16,
+      "testo": "Il dittatore che guida l'organizzazione criminale e domina il potere psichico."
     },
     {
       "numero": 21,
       "direzione": "verticale",
-      "riga": 14,
-      "colonna": 11,
-      "testo": "Il maestro cinese di arti marziali che affronta i protagonisti nelle prime sfide."
+      "riga": 9,
+      "colonna": 4,
+      "testo": "La possente gladiatrice romana e designer di gioielli apparsa nel sesto capitolo."
     },
     {
       "numero": 22,
-      "direzione": "verticale",
-      "riga": 14,
-      "colonna": 15,
-      "testo": "La combattente dagli artigli velenosi, discepola di F.A.N.G."
+      "direzione": "orizzontale",
+      "riga": 9,
+      "colonna": 6,
+      "testo": "Il gigantesco wrestler tedesco originario di Final Fight."
     },
     {
       "numero": 23,
       "direzione": "orizzontale",
-      "riga": 16,
-      "colonna": 0,
-      "testo": "La variante caricata elettricamente dell'attacco energetico del guerriero giapponese."
+      "riga": 10,
+      "colonna": 3,
+      "testo": "Il combattente eccentrico che si proclama maestro di uno stile tutto suo."
     },
     {
       "numero": 24,
+      "direzione": "verticale",
+      "riga": 11,
+      "colonna": 1,
+      "testo": "Il maestro che ha addestrato Ryu e Ken."
+    },
+    {
+      "numero": 25,
+      "direzione": "orizzontale",
+      "riga": 11,
+      "colonna": 11,
+      "testo": "La karateka giapponese che vuole riportare in auge il dojo di famiglia."
+    },
+    {
+      "numero": 26,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 0,
+      "testo": "Il conto alla rovescia per rientrare in partita dopo una sconfitta."
+    },
+    {
+      "numero": 27,
+      "direzione": "verticale",
+      "riga": 13,
+      "colonna": 12,
+      "testo": "Il giovane lottatore americano diventato il volto del sesto capitolo."
+    },
+    {
+      "numero": 28,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 0,
+      "testo": "Il demone guerriero, fratello oscuro di Gouken, temuto per la sua furia."
+    },
+    {
+      "numero": 29,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 8,
+      "testo": "Il celebre calcio rotante in volo di Ryu e Ken, terza tecnica simbolo del duo."
+    },
+    {
+      "numero": 30,
       "direzione": "orizzontale",
       "riga": 16,
-      "colonna": 14,
-      "testo": "La rete criminale e scientifica legata agli esperimenti di Shadaloo."
+      "colonna": 5,
+      "testo": "Il montante in salto reso celebre dai due allievi di Gouken."
     }
   ]
 }
