@@ -1,0 +1,592 @@
+{
+  "id": "021-signoreanelli",
+  "titolo": "Signore degli Anelli 021",
+  "sottotitolo": "Personaggi, luoghi, lingue e oggetti della Terra di Mezzo",
+  "difficolta": "Molto difficile",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2026-12-31",
+  "griglia": {
+    "righe": 15,
+    "colonne": 15,
+    "caselleNere": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        13
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        4,
+        14
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        11,
+        9
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        12,
+        7
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        7
+      ],
+      [
+        13,
+        9
+      ],
+      [
+        13,
+        11
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        14,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        14,
+        2
+      ],
+      [
+        14,
+        11
+      ],
+      [
+        14,
+        13
+      ],
+      [
+        14,
+        14
+      ]
+    ]
+  },
+  "soluzione": [
+    "...A......R.I..",
+    "ANNUMINAS.I.T..",
+    ".U.L....C.V.H..",
+    "BREE..LAURELIN.",
+    ".N..T...D.N.L..",
+    "H...E.A.O.DAIN.",
+    "O.VALAR.D.E.E..",
+    "B...P.K.I.L.N.O",
+    "B.S.E.E.Q.L...R",
+    "I.A.R.N.U...ENT",
+    "THURINGWETHIL.H",
+    "O.R.O.E.R.A.R.A",
+    "N.O.N.M.CORNO.N",
+    "..N...M.I.A.N.C",
+    "...ANGABAND.D.."
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 3,
+      "testo": "Il Vala fabbro creatore dei nani"
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 10,
+      "testo": "La valle rifugio retta da Elrond dove si riunisce la compagnia"
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 12,
+      "testo": "Regione boscosa tra il Grande Fiume e le montagne d'ombra"
+    },
+    {
+      "numero": 4,
+      "direzione": "orizzontale",
+      "riga": 1,
+      "colonna": 0,
+      "testo": "Antica capitale di Arnor sulle rive del lago Nenuial"
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 1,
+      "testo": "Regione meridionale fertile che rifornisce le armate di Mordor"
+    },
+    {
+      "numero": 6,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 8,
+      "testo": "Il soprannome di Thorin, guadagnato nella battaglia di Azanulbizar usando un ramo d'albero come riparo"
+    },
+    {
+      "numero": 7,
+      "direzione": "orizzontale",
+      "riga": 3,
+      "colonna": 0,
+      "testo": "Il borgo crocevia con la locanda del Puledro Impennato"
+    },
+    {
+      "numero": 8,
+      "direzione": "orizzontale",
+      "riga": 3,
+      "colonna": 6,
+      "testo": "L'Albero d'Oro di Valinor"
+    },
+    {
+      "numero": 9,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 4,
+      "testo": "L'Albero d'Argento di Valinor"
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 0,
+      "testo": "Il borgo della Contea dove sorge Casa Baggins"
+    },
+    {
+      "numero": 11,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 6,
+      "testo": "Il Cuore della Montagna, pietra preziosa ricercata da Thorin"
+    },
+    {
+      "numero": 12,
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 10,
+      "testo": "Signore dei Colli Ferrosi poi re sotto la Montagna"
+    },
+    {
+      "numero": 13,
+      "direzione": "orizzontale",
+      "riga": 6,
+      "colonna": 2,
+      "testo": "Le potenze angeliche che danno forma ad Arda"
+    },
+    {
+      "numero": 14,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 14,
+      "testo": "La torre nera indistruttibile di Isengard"
+    },
+    {
+      "numero": 15,
+      "direzione": "verticale",
+      "riga": 8,
+      "colonna": 2,
+      "testo": "Il Signore Oscuro che forgia l'anello dominante per asservire i Popoli Liberi"
+    },
+    {
+      "numero": 16,
+      "direzione": "orizzontale",
+      "riga": 9,
+      "colonna": 12,
+      "testo": "Creature arboree senzienti che marciano contro Isengard"
+    },
+    {
+      "numero": 16,
+      "direzione": "verticale",
+      "riga": 9,
+      "colonna": 12,
+      "testo": "Il signore mezzelfo che presiede il consiglio nella valle nascosta"
+    },
+    {
+      "numero": 17,
+      "direzione": "orizzontale",
+      "riga": 10,
+      "colonna": 0,
+      "testo": "Messaggera alata al servizio di Sauron nella Prima Era"
+    },
+    {
+      "numero": 18,
+      "direzione": "verticale",
+      "riga": 10,
+      "colonna": 10,
+      "testo": "Terre meridionali aride a sud di Gondor"
+    },
+    {
+      "numero": 19,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 8,
+      "testo": "Strumento a fiato di Boromir per invocare aiuto a Gondor"
+    },
+    {
+      "numero": 20,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 3,
+      "testo": "La fortezza sotterranea ai piedi del Thangorodrim"
+    }
+  ]
+}

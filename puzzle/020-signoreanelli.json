@@ -1,0 +1,572 @@
+{
+  "id": "020-signoreanelli",
+  "titolo": "Signore degli Anelli 020",
+  "sottotitolo": "Personaggi, luoghi, lingue e oggetti della Terra di Mezzo",
+  "difficolta": "Molto difficile",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2026-12-31",
+  "griglia": {
+    "righe": 15,
+    "colonne": 15,
+    "caselleNere": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        10,
+        7
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        11,
+        9
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        9
+      ],
+      [
+        12,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        7
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        14,
+        0
+      ],
+      [
+        14,
+        7
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        14,
+        11
+      ],
+      [
+        14,
+        12
+      ],
+      [
+        14,
+        13
+      ],
+      [
+        14,
+        14
+      ]
+    ]
+  },
+  "soluzione": [
+    "ENT.C..B.NARSIL",
+    "..H.EOMER...C..",
+    "..U.L..R...AULE",
+    ".ARKENGEMMA.D..",
+    "B.I.B..N..T.O.L",
+    "E.NURN..I.H.D.U",
+    "L.G.I.TELPERION",
+    "E.W.M...U.L.Q.G",
+    "R.E.B...V.A.U.O",
+    "I.T.O.C.A.S.E.L",
+    "A.H.R.I.T..ARDA",
+    "N.I...R.A.T.C.G",
+    "DOLGULDUR.O.I.O",
+    "......A..ROHAN.",
+    ".LINDON...K...."
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 0,
+      "testo": "Creature arboree senzienti che marciano contro Isengard"
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 2,
+      "testo": "Messaggera alata al servizio di Sauron nella Prima Era"
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 4,
+      "testo": "Il celebre orafo elfico ingannato durante la creazione dei manufatti"
+    },
+    {
+      "numero": 4,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 7,
+      "testo": "L'eroe mortale che conquista un Silmaril insieme a Lúthien"
+    },
+    {
+      "numero": 5,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 9,
+      "testo": "La spada di Elendil infranta nella battaglia finale della Seconda Era"
+    },
+    {
+      "numero": 6,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 12,
+      "testo": "Il soprannome di Thorin, guadagnato nella battaglia di Azanulbizar usando un ramo d'albero come riparo"
+    },
+    {
+      "numero": 7,
+      "direzione": "orizzontale",
+      "riga": 1,
+      "colonna": 4,
+      "testo": "Il nipote di Théoden, maresciallo della Marca"
+    },
+    {
+      "numero": 8,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 11,
+      "testo": "Il Vala fabbro creatore dei nani"
+    },
+    {
+      "numero": 9,
+      "direzione": "orizzontale",
+      "riga": 3,
+      "colonna": 1,
+      "testo": "Il Cuore della Montagna, pietra preziosa ricercata da Thorin"
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 10,
+      "testo": "Erba curativa nota anche come re-foglia"
+    },
+    {
+      "numero": 11,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 0,
+      "testo": "L'antica regione occidentale inabissata alla fine della Prima Era"
+    },
+    {
+      "numero": 12,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 14,
+      "testo": "Esgaroth, il borgo su palafitte"
+    },
+    {
+      "numero": 13,
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 2,
+      "testo": "Regione meridionale fertile che rifornisce le armate di Mordor"
+    },
+    {
+      "numero": 14,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 8,
+      "testo": "Eru, il creatore supremo di Arda"
+    },
+    {
+      "numero": 15,
+      "direzione": "orizzontale",
+      "riga": 6,
+      "colonna": 6,
+      "testo": "L'Albero d'Argento di Valinor"
+    },
+    {
+      "numero": 16,
+      "direzione": "verticale",
+      "riga": 9,
+      "colonna": 6,
+      "testo": "Signore dei Porti Grigi, custode di Narya"
+    },
+    {
+      "numero": 17,
+      "direzione": "orizzontale",
+      "riga": 10,
+      "colonna": 11,
+      "testo": "Il mondo plasmato dai Valar nell'opera di Tolkien"
+    },
+    {
+      "numero": 18,
+      "direzione": "verticale",
+      "riga": 11,
+      "colonna": 10,
+      "testo": "Il casato di appartenenza del più giovane tra i compagni"
+    },
+    {
+      "numero": 19,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 0,
+      "testo": "Fortezza meridionale del Bosco Atro dove si nasconde il Negromante"
+    },
+    {
+      "numero": 20,
+      "direzione": "orizzontale",
+      "riga": 13,
+      "colonna": 9,
+      "testo": "Il regno dei cavalieri guidato da Edoras"
+    },
+    {
+      "numero": 21,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 1,
+      "testo": "Regno costiero elfico a ovest delle Montagne Azzurre"
+    }
+  ]
+}
