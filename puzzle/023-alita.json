@@ -1,0 +1,560 @@
+{
+  "id": "023-alita",
+  "titolo": "Alita 023",
+  "sottotitolo": "Battle Angel Alita, Last Order e Mars Chronicle",
+  "difficolta": "Molto difficile",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2027-01-01",
+  "griglia": {
+    "righe": 15,
+    "colonne": 15,
+    "caselleNere": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        13
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        0
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        13,
+        6
+      ],
+      [
+        13,
+        7
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        10
+      ],
+      [
+        13,
+        11
+      ],
+      [
+        13,
+        12
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        14,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        14,
+        13
+      ]
+    ]
+  },
+  "soluzione": [
+    ".D..DESTYNOVA..",
+    "PAIN.......I..S",
+    ".M......BIOCHIP",
+    "KAOS...T...T..A",
+    ".S.A.P.R...O..D",
+    ".CITTADISCARICA",
+    ".O.U.N.N...B..D",
+    "S..M.Z.I.KOYOMI",
+    "A..O.E.D.E.R..D",
+    "LADDER.A.T.O..A",
+    "E..E.K.D.H.N..M",
+    "M....U...E....O",
+    ".COLINFARRELL.C",
+    ".....S...E....L",
+    "..MARTINTSANG.E"
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 1,
+      "testo": "Il tipo di acciaio delle lame che diventano l’arma caratteristica della protagonista."
+    },
+    {
+      "numero": 2,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 4,
+      "testo": "Lo scienziato di Salem ossessionato dagli esperimenti nanotecnologici e dalla dottrina del karma."
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 11,
+      "testo": "Il vampiro immortale che si oppone al progetto di convivenza tra umani e vampiri."
+    },
+    {
+      "numero": 4,
+      "direzione": "orizzontale",
+      "riga": 1,
+      "colonna": 0,
+      "testo": "Il colonnello responsabile della scuola militare per minori da cui provengono Zaji e altri soldati."
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 14,
+      "testo": "L’arma satellitare richiesta da Mbadi per annientare i combattenti del torneo."
+    },
+    {
+      "numero": 6,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 8,
+      "testo": "Il componente cerebrale artificiale utilizzato per integrare le menti degli scienziati di Salem."
+    },
+    {
+      "numero": 7,
+      "direzione": "orizzontale",
+      "riga": 3,
+      "colonna": 0,
+      "testo": "Il figlio dello scienziato pazzo, dotato della capacità di leggere la storia degli oggetti."
+    },
+    {
+      "numero": 8,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 3,
+      "testo": "La creatura nanotecnologica gigantesca affrontata durante gli eventi di Salem."
+    },
+    {
+      "numero": 9,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 7,
+      "testo": "Il soprannome con cui è conosciuto il potente governatore della città orbitale."
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 5,
+      "testo": "L'arte marziale sviluppata nelle colonie marziane e praticata dalla protagonista."
+    },
+    {
+      "numero": 11,
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 1,
+      "testo": "La metropoli costruita tra i rifiuti scaricati dalla città che galleggia nel cielo."
+    },
+    {
+      "numero": 12,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 0,
+      "testo": "La città sospesa che domina la metropoli inferiore e nasconde un segreto sulla natura dei suoi abitanti."
+    },
+    {
+      "numero": 13,
+      "direzione": "orizzontale",
+      "riga": 7,
+      "colonna": 9,
+      "testo": "La figlia ribelle del gestore di un noto locale della discarica, spesso soccorsa dalla guerriera."
+    },
+    {
+      "numero": 13,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 9,
+      "testo": "La località spaziale in cui Ping Wu si nascose per un secolo e dove si trova la struttura che custodisce i cervelli."
+    },
+    {
+      "numero": 14,
+      "direzione": "orizzontale",
+      "riga": 9,
+      "colonna": 0,
+      "testo": "Il sistema politico che regola i rapporti tra le potenze e le colonie spaziali."
+    },
+    {
+      "numero": 15,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 1,
+      "testo": "L’uomo che guida una comunità di superstiti e salva Vilma quando il mondo è immerso nel gelo."
+    },
+    {
+      "numero": 16,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 2,
+      "testo": "L'ex socio di Ping Wu, conosciuto con un soprannome legato a una puzzola, che diventa mediatore di merci sulla nave-colonia."
+    }
+  ]
+}

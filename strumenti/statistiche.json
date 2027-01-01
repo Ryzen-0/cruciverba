@@ -2,13 +2,14 @@
   "pool": [
     {
       "nome": "alita",
-      "usate": 44,
+      "usate": 61,
       "totale": 134,
-      "percentuale": 33,
+      "percentuale": 46,
       "puzzle": [
         "017-alita",
         "018-alita",
-        "019-alita"
+        "019-alita",
+        "023-alita"
       ]
     },
     {
@@ -104,7 +105,7 @@
     {
       "nome": "warcraft",
       "usate": 19,
-      "totale": 194,
+      "totale": 199,
       "percentuale": 10,
       "puzzle": [
         "008-warcraft"

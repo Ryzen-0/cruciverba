@@ -153,6 +153,13 @@
       "titolo": "Street Fighter 022",
       "sottotitolo": "",
       "difficolta": "Qui si soffre"
+    },
+    {
+      "id": "023-alita",
+      "file": "023-alita.json",
+      "titolo": "Alita 023",
+      "sottotitolo": "Battle Angel Alita, Last Order e Mars Chronicle",
+      "difficolta": "Molto difficile"
     }
   ]
 }
