@@ -86,14 +86,14 @@
     },
     {
       "id": "013-ritornoalfuruto",
-      "file": "013-ritornoalfuruto.json",
+      "file": "013-ritornoalfuturo.json",
       "titolo": "Ritorno al Futuro 013",
       "sottotitolo": "Cruciverba a tema Ritorno al Futuro",
       "difficolta": "Alto"
     },
     {
       "id": "014-ritornoalfuruto",
-      "file": "014-ritornoalfuruto.json",
+      "file": "014-ritornoalfuturo.json",
       "titolo": "Ritorno al Futuro 014",
       "sottotitolo": "Cruciverba a tema Ritorno al Futuro",
       "difficolta": "Alto"
@@ -116,14 +116,14 @@
       "id": "017-alita",
       "file": "017-alita.json",
       "titolo": "Alita 017",
-      "sottotitolo": "Battle Angel Alita, Last Order e Mars Chornicles",
+      "sottotitolo": "Battle Angel Alita, Last Order e Mars Chronicle",
       "difficolta": "Molto difficile"
     },
     {
       "id": "018-alita",
       "file": "018-alita.json",
       "titolo": "Alita 018",
-      "sottotitolo": "Battle Angel Alita, Last Order e Mars Chornicles",
+      "sottotitolo": "Battle Angel Alita, Last Order e Mars Chronicle",
       "difficolta": "Molto difficile"
     },
     {
