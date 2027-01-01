@@ -7,7 +7,7 @@ Uso:
     python3 genera_puzzle.py --output ../puzzle/001-natale.json --seed 42 --titolo "Natale"
     python3 genera_puzzle.py --pool pool/estate.json --titolo "Estate" --output ../puzzle/003-estate.json
     python3 genera_puzzle.py --pool pool/estate.json pool/informatica.json --titolo "Misto"
-    python3 genera_puzzle.py --tutti-i-pool --titolo "Misto" --output ../puzzle/012-misto.json
+    python3 genera_puzzle.py --pool pool/alita.json --solo-mai-usate --titolo "Alita"
 
 Le parole di ogni tema stanno in file JSON a parte (cartella pool/, default
 pool/natale.json). Il motore (index.html + assets/) carica solo i JSON in
@@ -45,6 +45,7 @@ from pathlib import Path
 
 LUNGHEZZA_MIN = 3
 CARTELLA_POOL = Path(__file__).resolve().parent / "pool"
+CARTELLA_PUZZLE = CARTELLA_POOL.parent.parent / "puzzle"
 POOL_PREDEFINITO = CARTELLA_POOL / "natale.json"
 
 
@@ -130,6 +131,33 @@ def carica_pool_multiple(percorsi):
     if not pool:
         errore("nessuna parola utilizzabile nei pool indicati")
     return pool
+
+
+def parole_usate_nei_puzzle(nome_pool):
+    """Parole già usate nei puzzle con lo stesso tema, estratte dalla soluzione.
+
+    Segue la convenzione sui nomi dei file (vedi parole_usate.py):
+    puzzle/NNN-NOME.json usa il pool strumenti/pool/NOME.json, quindi per il
+    tema 'alita' si considerano tutti i file puzzle/NNN-alita.json. Le parole
+    si ricavano dalle corse della griglia (orizzontali e verticali, 2+
+    lettere), come nelle statistiche della pagina statistiche.html.
+    """
+    usate = set()
+    for percorso in sorted(CARTELLA_PUZZLE.glob("*.json")):
+        if percorso.stem.split("-", 1)[-1] != nome_pool:
+            continue
+        try:
+            dati = json.loads(percorso.read_text(encoding="utf-8"))
+            soluzione = dati["soluzione"]
+        except (OSError, json.JSONDecodeError, KeyError, TypeError) as e:
+            print(f"Avviso: {percorso.name} ignorato ({e})")
+            continue
+        griglia = [[None if ch == "." else ch for ch in riga] for riga in soluzione]
+        righe, colonne = len(griglia), len(griglia[0])
+        for _d, _r, _c, parola in corse(griglia, righe, colonne):
+            if len(parola) >= 2:
+                usate.add(parola)
+    return usate
 
 
 def nuova_griglia(righe, colonne):
@@ -477,22 +505,29 @@ def main():
     ap.add_argument("--pool", nargs="+", default=None,
                     help="uno o più file JSON con le parole dei temi "
                          f"(default: {POOL_PREDEFINITO})")
-    ap.add_argument("--tutti-i-pool", action="store_true",
-                    help="unisce in un solo elenco tutti i file .json della cartella "
-                         "pool/: il beam search piazza solo le parole che stanno in "
-                         "griglia (con molti pool conviene ridurre --tentativi)")
+    ap.add_argument("--solo-mai-usate", action="store_true",
+                    help="con un singolo pool: piazza solo le parole non comparse "
+                         "in nessun puzzle con lo stesso tema (puzzle/NNN-tema.json); "
+                         "utile per un nuovo puzzle dello stesso tema")
     args = ap.parse_args()
 
-    if args.tutti_i_pool and args.pool:
-        errore("specifica oppure --pool oppure --tutti-i-pool, non entrambi")
-    if args.tutti_i_pool:
-        percorsi_pool = sorted(CARTELLA_POOL.glob("*.json"))
-        if not percorsi_pool:
-            errore(f"nessun file pool .json trovato in {CARTELLA_POOL}")
-    else:
-        percorsi_pool = [Path(p) for p in args.pool] if args.pool else [POOL_PREDEFINITO]
+    percorsi_pool = [Path(p) for p in args.pool] if args.pool else [POOL_PREDEFINITO]
     pool = carica_pool_multiple(percorsi_pool)
     print(f"Pool: {', '.join(str(p) for p in percorsi_pool)} — {len(pool)} parole")
+    if args.solo_mai_usate:
+        if len(percorsi_pool) != 1:
+            errore("--solo-mai-usate richiede un singolo pool "
+                   "(es. --pool pool/alita.json)")
+        nome_pool = percorsi_pool[0].stem
+        usate = parole_usate_nei_puzzle(nome_pool)
+        mai_usate = [voce for voce in pool if voce[0] not in usate]
+        if not mai_usate:
+            errore(f"il pool '{nome_pool}' è interamente usato: nessuna parola "
+                   f"mai comparsa nei puzzle con tema '{nome_pool}'")
+        escluse = len(pool) - len(mai_usate)
+        print(f"Parole mai usate per il tema '{nome_pool}': {len(mai_usate)}/{len(pool)}"
+              + (f" — escluse {escluse} parole già usate" if escluse else ""))
+        pool = mai_usate
     limite = max(args.righe, args.colonne)
     troppo_lunghe = [p for p, _ in pool if len(p) > limite]
     if troppo_lunghe:

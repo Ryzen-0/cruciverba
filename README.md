@@ -141,10 +141,12 @@ Note:
    Senza `--pool` viene usato il default `pool/natale.json`. Con più file
    i pool vengono uniti in un unico elenco (i duplicati tra pool sono
    scartati con un avviso): `--pool pool/estate.json pool/informatica.json`.
-   Con `--tutti-i-pool` invece vengono uniti automaticamente **tutti** i file
-   `.json` della cartella `pool/`, senza doverli elencare: il generatore
-   piazza solo le parole che stanno in griglia. Con molti pool la ricerca è
-   più lenta: conviene ridurre `--tentativi` (es. 50).
+   Con `--solo-mai-usate` (che richiede un singolo pool) vengono piazate
+   solo le parole **non comparse in nessun puzzle con lo stesso tema**,
+   secondo la convenzione sui nomi dei file (`puzzle/NNN-tema.json` ↔
+   `pool/tema.json`): utile per creare un nuovo puzzle dello stesso tema
+   senza ripetere le parole già usate (le statistiche aggiornate sono in
+   `statistiche.html`).
    Il seed è riproducibile: stesso seed + stesso pool = stesso puzzle.
    Il plot in console mostra la griglia e la numerazione.
 3. Aggiungi la voce in `puzzle/indice.json`:
