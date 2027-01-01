@@ -1,0 +1,511 @@
+{
+  "id": "004-signoredeglianelli",
+  "titolo": "Signore degli Anelli 004",
+  "sottotitolo": "",
+  "difficolta": "Molto difficile",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2027-01-01",
+  "griglia": {
+    "righe": 14,
+    "colonne": 14,
+    "caselleNere": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        7
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        12,
+        0
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        12,
+        7
+      ],
+      [
+        12,
+        9
+      ],
+      [
+        12,
+        11
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        9
+      ]
+    ]
+  },
+  "soluzione": [
+    "PONTELAGOLUNGO",
+    "....A.....M.R.",
+    "BELERIAND.B.A.",
+    "....E.Z...A.M.",
+    "PELENNOR..R.P.",
+    "....D.G.....A.",
+    "E.A.I.....DISA",
+    "DUNCLIVO..U.S.",
+    "O.E..S..MANDOS",
+    "R.L.VILYA.E..A",
+    "AULE.L..I.D..U",
+    "S.O..DRUADAN.R",
+    ".....U..R.I..O",
+    ".CAVERNE..NURN"
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 0,
+      "testo": "Esgaroth, il borgo su palafitte"
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 4,
+      "testo": "Il navigatore mezzelfo che solca i cieli su Vingilot"
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 10,
+      "testo": "Porto corsaro a sud di Gondor"
+    },
+    {
+      "numero": 4,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 12,
+      "testo": "Il soprannome con cui si presenta Aragorn a Brea"
+    },
+    {
+      "numero": 5,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 0,
+      "testo": "L'antica regione occidentale inabissata alla fine della Prima Era"
+    },
+    {
+      "numero": 6,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 6,
+      "testo": "Signore degli orchi che uccide Thrór"
+    },
+    {
+      "numero": 7,
+      "direzione": "orizzontale",
+      "riga": 4,
+      "colonna": 0,
+      "testo": "La piana davanti alla capitale teatro della grande carica"
+    },
+    {
+      "numero": 8,
+      "direzione": "verticale",
+      "riga": 6,
+      "colonna": 0,
+      "testo": "La capitale di Rohan arroccata su un colle"
+    },
+    {
+      "numero": 9,
+      "direzione": "verticale",
+      "riga": 6,
+      "colonna": 2,
+      "testo": "Il monile forgiato nel vulcano di Mordor che deve essere gettato nelle fiamme"
+    },
+    {
+      "numero": 10,
+      "direzione": "orizzontale",
+      "riga": 6,
+      "colonna": 10,
+      "testo": "Principessa dei nani nella serie televisiva Gli Anelli del Potere"
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 6,
+      "colonna": 10,
+      "testo": "I discendenti di Númenor rimasti al Nord e al Sud"
+    },
+    {
+      "numero": 11,
+      "direzione": "orizzontale",
+      "riga": 7,
+      "colonna": 0,
+      "testo": "La valle ai piedi di Isengard"
+    },
+    {
+      "numero": 12,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 5,
+      "testo": "Il re che strappa il monile dalla mano del nemico con la spada spezzata"
+    },
+    {
+      "numero": 13,
+      "direzione": "orizzontale",
+      "riga": 8,
+      "colonna": 8,
+      "testo": "Il Vala custode delle aule del destino e dei defunti"
+    },
+    {
+      "numero": 13,
+      "direzione": "verticale",
+      "riga": 8,
+      "colonna": 8,
+      "testo": "Gli spiriti minori dell'ordine di Gandalf, Saruman e Sauron"
+    },
+    {
+      "numero": 14,
+      "direzione": "verticale",
+      "riga": 8,
+      "colonna": 13,
+      "testo": "Il Signore Oscuro che forgia l'anello dominante per asservire i Popoli Liberi"
+    },
+    {
+      "numero": 15,
+      "direzione": "orizzontale",
+      "riga": 9,
+      "colonna": 4,
+      "testo": "L'anello elfico dell'Aria, custodito da Elrond"
+    },
+    {
+      "numero": 16,
+      "direzione": "orizzontale",
+      "riga": 10,
+      "colonna": 0,
+      "testo": "Il Vala fabbro creatore dei nani"
+    },
+    {
+      "numero": 17,
+      "direzione": "orizzontale",
+      "riga": 11,
+      "colonna": 5,
+      "testo": "Gente silvestre che indica ai cavalieri il sentiero segreto"
+    },
+    {
+      "numero": 18,
+      "direzione": "orizzontale",
+      "riga": 13,
+      "colonna": 1,
+      "testo": "Le grotte scintillanti di Aglarond"
+    },
+    {
+      "numero": 19,
+      "direzione": "orizzontale",
+      "riga": 13,
+      "colonna": 10,
+      "testo": "Regione meridionale fertile che rifornisce le armate di Mordor"
+    }
+  ]
+}

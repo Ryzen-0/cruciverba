@@ -22,10 +22,10 @@
       "difficolta": "Alto"
     },
     {
-      "id": "004-signoreanelli-v2",
-      "file": "004-signoreanelli-v2.json",
+      "id": "004-signoredeglianelli",
+      "file": "004-signoredeglianelli.json",
       "titolo": "Signore degli Anelli 004",
-      "sottotitolo": "Personaggi, luoghi, lingue e oggetti della Terra di Mezzo",
+      "sottotitolo": "",
       "difficolta": "Molto difficile"
     },
     {
@@ -134,17 +134,17 @@
       "difficolta": "Molto difficile"
     },
     {
-      "id": "020-signoreanelli",
-      "file": "020-signoreanelli.json",
+      "id": "020-signoredeglianelli",
+      "file": "020-signoredeglianelli.json",
       "titolo": "Signore degli Anelli 020",
-      "sottotitolo": "Personaggi, luoghi, lingue e oggetti della Terra di Mezzo",
+      "sottotitolo": "",
       "difficolta": "Molto difficile"
     },
     {
-      "id": "021-signoreanelli",
-      "file": "021-signoreanelli.json",
+      "id": "021-signoredeglianelli",
+      "file": "021-signoredeglianelli.json",
       "titolo": "Signore degli Anelli 021",
-      "sottotitolo": "Personaggi, luoghi, lingue e oggetti della Terra di Mezzo",
+      "sottotitolo": "",
       "difficolta": "Molto difficile"
     },
     {

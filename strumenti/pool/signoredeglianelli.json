@@ -24,19 +24,19 @@
     },
     {
       "parola": "SAMVISE",
-      "definizione": "Il fedele giardiniere di cognome Gamgee che accompagna il portatore fino alla fine"
+      "definizione": "Il fedele giardiniere Gamgee, compagno inseparabile di Frodo e per breve tempo Portatore"
     },
     {
       "parola": "MERIADOC",
-      "definizione": "Cugino di Frodo, noto anche come Merry, appartenente ai Brandibuck"
+      "definizione": "Cugino di Frodo, noto anche come Merry, appartenente ai Brandybuck"
     },
     {
       "parola": "PIPINO",
-      "definizione": "Il più giovane del gruppo, membro del clan dei Took"
+      "definizione": "Il più giovane della Compagnia, curioso e imprudente, erede del Thain nella Contea"
     },
     {
-      "parola": "TOOK",
-      "definizione": "Il casato di appartenenza del più giovane tra i compagni"
+      "parola": "TUC",
+      "definizione": "Il casato di appartenenza del più giovane nella Compagnia"
     },
     {
       "parola": "GOLLUM",
@@ -96,7 +96,7 @@
     },
     {
       "parola": "ELROND",
-      "definizione": "Il signore mezzelfo che presiede il consiglio nella valle nascosta"
+      "definizione": "Il signore mezzelfo che presiede il consiglio a Gran Burrone"
     },
     {
       "parola": "GALADRIEL",
@@ -111,8 +111,8 @@
       "definizione": "La figlia di Elrond che rinuncia all'immortalità per amore"
     },
     {
-      "parola": "RIVENDELL",
-      "definizione": "La valle rifugio retta da Elrond dove si riunisce la compagnia"
+      "parola": "GRANBURRONE",
+      "definizione": "Rivendell, la valle rifugio retta da Elrond dove si riunisce la compagnia"
     },
     {
       "parola": "THORIN",
@@ -239,7 +239,7 @@
       "definizione": "Il borgo della Contea dove sorge Casa Baggins"
     },
     {
-      "parola": "BREE",
+      "parola": "BREA",
       "definizione": "Il borgo crocevia con la locanda del Puledro Impennato"
     },
     {
@@ -276,7 +276,7 @@
     },
     {
       "parola": "CIRITH",
-      "definizione": "Il valico roccioso che conduce al nido di Shelob"
+      "definizione": "Prima parte del nome del valico roccioso che conduce al nido di Shelob"
     },
     {
       "parola": "VALINOR",
@@ -527,8 +527,12 @@
       "definizione": "Le colline sepolcrali infestate da spiriti a est della Contea"
     },
     {
-      "parola": "LUNGOLAGO",
+      "parola": "PONTELAGOLUNGO",
       "definizione": "Esgaroth, il borgo su palafitte"
+    },
+    {
+      "parola": "LAGOLUNGO",
+      "definizione": "Grande specchio d'acqua a sud di Erebor su cui sorge Esgaroth, divenuto la tomba di Smaug"
     },
     {
       "parola": "NARSIL",
@@ -548,7 +552,7 @@
     },
     {
       "parola": "ATHELAS",
-      "definizione": "Erba curativa nota anche come re-foglia"
+      "definizione": "Erba curativa nota anche come foglia di re"
     },
     {
       "parola": "MORGUL",
@@ -556,7 +560,7 @@
     },
     {
       "parola": "ORODRUIN",
-      "definizione": "Nome elfico del vulcano di Mordor"
+      "definizione": "Nome elfico del Monte Fato"
     },
     {
       "parola": "NURN",
@@ -648,7 +652,7 @@
     },
     {
       "parola": "VILYA",
-      "definizione": "L'anello elfico dell'Aria, portato da Elrond"
+      "definizione": "L'anello elfico dell'Aria, custodito da Elrond"
     },
     {
       "parola": "ANNATAR",
@@ -664,7 +668,7 @@
     },
     {
       "parola": "DISA",
-      "definizione": "Principessa dei nani nella serie televisiva"
+      "definizione": "Principessa dei nani nella serie televisiva Gli Anelli del Potere"
     },
     {
       "parola": "ADAR",
