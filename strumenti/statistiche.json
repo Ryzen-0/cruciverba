@@ -13,6 +13,17 @@
       ]
     },
     {
+      "nome": "film-80-90",
+      "usate": 52,
+      "totale": 112,
+      "percentuale": 46,
+      "puzzle": [
+        "024-film-80-90",
+        "025-film-80-90",
+        "026-film-80-90"
+      ]
+    },
+    {
       "nome": "finalfantasy",
       "usate": 29,
       "totale": 82,

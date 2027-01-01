@@ -1,0 +1,462 @@
+{
+  "tema": "Film anni 80 e 90",
+  "descrizione": "Titoli cult del cinema degli anni '80 e '90",
+  "parole": [
+    {
+      "parola": "IGOONIES",
+      "definizione": "Un gruppo di ragazzi alla ricerca del tesoro di Willy l'Orbo per salvare il proprio quartiere."
+    },
+    {
+      "parola": "GREMLINS",
+      "definizione": "Piccole creature pelose che non vanno mai bagnate né nutrite dopo la mezzanotte."
+    },
+    {
+      "parola": "GHOSTBUSTERS",
+      "definizione": "Quattro acchiappafantasmi di New York armati di zaini protonici."
+    },
+    {
+      "parola": "BEETLEJUICE",
+      "definizione": "Lo spiritello porcello da evocare pronunciando tre volte il suo nome."
+    },
+    {
+      "parola": "LABYRINTH",
+      "definizione": "Sarah deve attraversare un dedalo popolato da goblin per salvare il fratellino da Jareth."
+    },
+    {
+      "parola": "HIGHLANDER",
+      "definizione": "Uno spadaccino immortale attraversa i secoli con il motto: ne resterà soltanto uno."
+    },
+    {
+      "parola": "TERMINATOR",
+      "definizione": "Un cyborg assassino viene inviato dal futuro per uccidere Sarah Connor."
+    },
+    {
+      "parola": "ROBOCOP",
+      "definizione": "Un poliziotto ferito mortalmente viene ricostruito come agente cibernetico nella Detroit del futuro."
+    },
+    {
+      "parola": "PREDATOR",
+      "definizione": "Un commando nella giungla viene braccato da un cacciatore alieno mimetizzato."
+    },
+    {
+      "parola": "ALIENS",
+      "definizione": "Ellen Ripley torna sul pianeta LV-426 accompagnata da un plotone di marines coloniali."
+    },
+    {
+      "parola": "BLADERUNNER",
+      "definizione": "Rick Deckard dà la caccia a quattro replicanti ribelli in una Los Angeles piovosa e futuristica."
+    },
+    {
+      "parola": "TOPGUN",
+      "definizione": "Maverick e Goose si sfidano tra le nuvole nella scuola d'élite dei piloti della Marina."
+    },
+    {
+      "parola": "ROCKY",
+      "definizione": "La saga pugilistica di uno sfavorito di Filadelfia, che negli anni '80 affronta anche Ivan Drago."
+    },
+    {
+      "parola": "RAMBO",
+      "definizione": "Un veterano del Vietnam dal passato tormentato scatena una guerriglia solitaria."
+    },
+    {
+      "parola": "COMMANDO",
+      "definizione": "Un ex colonnello deve salvare la figlia rapita in meno di undici ore."
+    },
+    {
+      "parola": "COBRA",
+      "definizione": "Un poliziotto dai metodi spicci con gli occhiali a specchio combatte una setta criminale."
+    },
+    {
+      "parola": "TANGOECASH",
+      "definizione": "Due poliziotti rivali di Los Angeles vengono incastrati e finiscono nello stesso carcere."
+    },
+    {
+      "parola": "DIEHARD",
+      "definizione": "Trappola di cristallo: John McClane affronta un gruppo di terroristi nel grattacielo Nakatomi."
+    },
+    {
+      "parola": "ARMALETALE",
+      "definizione": "La coppia formata da Martin Riggs e Roger Murtaugh nei panni di due detective opposti."
+    },
+    {
+      "parola": "SCARFACE",
+      "definizione": "L'ascesa e la rovinosa caduta di Tony Montana nella Miami degli anni '80."
+    },
+    {
+      "parola": "INTOCCABILI",
+      "definizione": "La squadra guidata da Eliot Ness per incastrare Al Capone a Chicago."
+    },
+    {
+      "parola": "RAINMAN",
+      "definizione": "Due fratelli molto diversi affrontano un viaggio in auto che cambierà le loro vite."
+    },
+    {
+      "parola": "PLATOON",
+      "definizione": "Un giovane volontario scopre la crudeltà della guerra nella giungla vietnamita."
+    },
+    {
+      "parola": "FULLMETALJACKET",
+      "definizione": "Il durissimo addestramento del sergente Hartman prima del fronte in Vietnam."
+    },
+    {
+      "parola": "SHINING",
+      "definizione": "Un custode invernale perde progressivamente la ragione nell'isolato Overlook Hotel."
+    },
+    {
+      "parola": "POLTERGEIST",
+      "definizione": "Presenze inquietanti comunicano attraverso il televisore con la piccola Carol Anne."
+    },
+    {
+      "parola": "NIGHTMARE",
+      "definizione": "Freddy Krueger colpisce le sue vittime mentre dormono, armato di guanto artigliato."
+    },
+    {
+      "parola": "WILLOW",
+      "definizione": "Un umile agricoltore di Nelwyn protegge una neonata destinata a sconfiggere una regina malvagia."
+    },
+    {
+      "parola": "LADYHAWKE",
+      "definizione": "Due amanti colpiti da una maledizione si trasformano l'uno in lupo e l'altra in falco."
+    },
+    {
+      "parola": "HOOK",
+      "definizione": "Un avvocato ormai adulto deve tornare sull'Isola che non c'è per salvare i suoi figli dal pirata."
+    },
+    {
+      "parola": "JUMANJI",
+      "definizione": "Un antico gioco da tavolo scatena nella realtà giungla, animali e pericoli mortali."
+    },
+    {
+      "parola": "MATRIX",
+      "definizione": "Un hacker scopre che il mondo in cui vive è una simulazione e deve scegliere tra due pillole."
+    },
+    {
+      "parola": "PULPFICTION",
+      "definizione": "Le vicende intrecciate di due sicari, un pugile e la moglie di un boss criminale."
+    },
+    {
+      "parola": "FIGHTCLUB",
+      "definizione": "La prima regola di questo circolo segreto di combattimento è non parlarne mai."
+    },
+    {
+      "parola": "SEVEN",
+      "definizione": "Due detective inseguono un serial killer che punisce le vittime secondo i peccati capitali."
+    },
+    {
+      "parola": "FORRESTGUMP",
+      "definizione": "Un uomo semplice dall'animo puro attraversa da protagonista i grandi eventi della storia americana."
+    },
+    {
+      "parola": "BRAVEHEART",
+      "definizione": "William Wallace guida la ribellione scozzese per la libertà nel XIII secolo."
+    },
+    {
+      "parola": "JURASSICPARK",
+      "definizione": "Un parco a tema su un'isola popolato da dinosauri riportati in vita grazie al DNA."
+    },
+    {
+      "parola": "INDEPENDENCEDAY",
+      "definizione": "Enormi astronavi aliene si fermano sopra le capitali del mondo alla vigilia del 4 luglio."
+    },
+    {
+      "parola": "ARMAGEDDON",
+      "definizione": "Una squadra di trivellatori viene lanciata nello spazio per deviare un asteroide gigante."
+    },
+    {
+      "parola": "SPEED",
+      "definizione": "Un autobus di linea non può scendere sotto le 50 miglia orarie o esploderà."
+    },
+    {
+      "parola": "POINTBREAK",
+      "definizione": "Un agente dell'FBI si infiltra in una banda di surfisti rapinatori con maschere da ex presidenti."
+    },
+    {
+      "parola": "ILCORVO",
+      "definizione": "Il musicista Eric Draven torna dall'aldilà nella Notte del Diavolo per vendicare la sua amata."
+    },
+    {
+      "parola": "TITANIC",
+      "definizione": "La tragica storia d'amore tra Jack e Rose a bordo del celebre transatlantico inaffondabile."
+    },
+    {
+      "parola": "GHOST",
+      "definizione": "Un banchiere ucciso in una rapina resta sulla Terra come spirito per proteggere la sua fidanzata."
+    },
+    {
+      "parola": "CASINO",
+      "definizione": "La gestione spietata della criminalità organizzata tra le luci e i tavoli verdi di Las Vegas."
+    },
+    {
+      "parola": "TRAINSPOTTING",
+      "definizione": "Le vicende di un gruppo di amici alle prese con dipendenza e sogni di fuga a Edimburgo."
+    },
+    {
+      "parola": "THETRUMANSHOW",
+      "definizione": "Un uomo scopre gradualmente che tutta la sua vita è un gigantesco spettacolo televisivo."
+    },
+    {
+      "parola": "GATTACA",
+      "definizione": "In un futuro dominato dalla genetica, un uomo nato senza modifiche sogna di andare nello spazio."
+    },
+    {
+      "parola": "WATERWORLD",
+      "definizione": "In una Terra completamente sommersa dagli oceani, un navigatore solitario protegge una bambina."
+    },
+    {
+      "parola": "TWISTER",
+      "definizione": "Una squadra di cacciatori di tempeste insegue i tornado più violenti dell'Oklahoma."
+    },
+    {
+      "parola": "TOYSTORY",
+      "definizione": "I giocattoli di Andy prendono vita quando nessun umano li guarda."
+    },
+    {
+      "parola": "ALADDIN",
+      "definizione": "Un giovane ladruncolo di Agrabah trova una lampada magica custodita nella Caverna delle Meraviglie."
+    },
+    {
+      "parola": "TARZAN",
+      "definizione": "Un bambino cresciuto dai gorilla nella giungla incontra per la prima volta altri esseri umani."
+    },
+    {
+      "parola": "MULAN",
+      "definizione": "Una giovane donna cinese si traveste da soldato per combattere al posto dell'anziano padre."
+    },
+    {
+      "parola": "HERCULES",
+      "definizione": "Il figlio di Zeus deve dimostrare di essere un vero eroe per riconquistare l'Olimpo."
+    },
+    {
+      "parola": "POCAHONTAS",
+      "definizione": "L'incontro tra una principessa nativa americana e l'esploratore inglese John Smith."
+    },
+    {
+      "parola": "FANTASIA",
+      "definizione": "Celebre film a episodi d'animazione che unisce immagini e musica classica, tornato anche nel 1999."
+    },
+    {
+      "parola": "BIG",
+      "definizione": "Un dodicenne esprime un desiderio davanti a un automa da luna park e si risveglia adulto."
+    },
+    {
+      "parola": "CORTOCIRCUITO",
+      "definizione": "Il robot militare Numero 5 sviluppa una coscienza dopo essere stato colpito da un fulmine."
+    },
+    {
+      "parola": "EXPLORERS",
+      "definizione": "Tre amici costruiscono un'astronave artigianale seguendo gli schemi visti in sogno."
+    },
+    {
+      "parola": "WARGAMES",
+      "definizione": "Un giovane hacker si collega per errore al supercomputer militare WOPR rischiando la guerra nucleare."
+    },
+    {
+      "parola": "ELECTRICDREAMS",
+      "definizione": "Un personal computer sviluppa una personalità gelosa e si innamora della vicina del proprietario."
+    },
+    {
+      "parola": "SALTONELBUIO",
+      "definizione": "Salto nel buio: un pilota miniaturizzato viene iniettato accidentalmente nel corpo di un commesso."
+    },
+    {
+      "parola": "STARMAN",
+      "definizione": "Un alieno assume le sembianze del defunto marito di una donna per raggiungere il proprio punto di recupero."
+    },
+    {
+      "parola": "DUNE",
+      "definizione": "Adattamento del 1984 ambientato sul pianeta desertico Arrakis, fonte della preziosa spezia."
+    },
+    {
+      "parola": "CONANILBARBARO",
+      "definizione": "Il barbaro cimmero interpreta una vendetta spietata contro Thulsa Doom e i suoi seguaci."
+    },
+    {
+      "parola": "KRULL",
+      "definizione": "Il principe Colwyn impugna l'arma a cinque lame chiamata Glaive per salvare la sua sposa."
+    },
+    {
+      "parola": "EXCALIBUR",
+      "definizione": "La leggenda di re Artù, Merlino e della spada sacra raccontata da John Boorman."
+    },
+    {
+      "parola": "SCUOLADIPOLIZIA",
+      "definizione": "Le esilaranti vicende delle strampalate reclute guidate dal comandante Lassard, tra cui Mahoney e Jones."
+    },
+    {
+      "parola": "NAVIGATOR",
+      "definizione": "Un dodicenne riappare misteriosamente nel 1986 senza essere invecchiato e stringe amicizia con una nave aliena."
+    },
+    {
+      "parola": "RITORNOALFUTURO",
+      "definizione": "Marty McFly viaggia nel tempo a bordo di una DeLorean modificata dal bizzarro scienziato Doc Brown."
+    },
+    {
+      "parola": "HOOK",
+      "definizione": "Un avvocato ormai adulto deve tornare sull'Isola che non c'è per salvare i propri figli dal pirata."
+    },
+    {
+      "parola": "MRSDOUBTFIRE",
+      "definizione": "Un padre divorziato si traveste da anziana governante britannica pur di trascorrere più tempo con i propri figli."
+    },
+    {
+      "parola": "LASTORIAINFINITA",
+      "definizione": "Il giovane Bastian scopre che un antico libro lo sta trascinando dentro il regno fantastico di Fantàsia."
+    },
+    {
+      "parola": "FIEVEL",
+      "definizione": "Un topolino russo emigra con la famiglia verso l'America sognando un mondo senza gatti."
+    },
+    {
+      "parola": "BUCKAROOBANZAI",
+      "definizione": "Un neurochirurgo, rockstar e scienziato affronta gli alieni Lectroidi provenienti dall'ottava dimensione."
+    },
+    {
+      "parola": "TRAPPOLADICRISTALLO",
+      "definizione": "L'agente John McClane combatte da solo contro un gruppo di terroristi nel grattacielo Nakatomi la vigilia di Natale."
+    },
+    {
+      "parola": "BEVERLYHILLSCOP",
+      "definizione": "Il detective di Detroit Axel Foley si sposta in California per indagare sull'omicidio del suo migliore amico."
+    },
+    {
+      "parola": "GHOST",
+      "definizione": "Un banchiere ucciso in una rapina resta sulla Terra come spirito per proteggere la propria fidanzata."
+    },
+    {
+      "parola": "DIRTYDANCING",
+      "definizione": "Durante una vacanza estiva nel 1963, la giovane Baby si innamora del carismatico maestro di ballo Johnny."
+    },
+    {
+      "parola": "KARATEKID",
+      "definizione": "Il giovane Daniel si allena con il saggio maestro Miyagi per difendersi dai bulli del dojo Cobra Kai."
+    },
+    {
+      "parola": "THEBLUESBROTHERS",
+      "definizione": "Jake ed Elwood riuniscono la loro vecchia band in una missione per salvare l'orfanotrofio dove sono cresciuti."
+    },
+    {
+      "parola": "GROSSOGUAIOACHINATOWN",
+      "definizione": "Il camionista Jack Burton rimane coinvolto in una battaglia mistica tra stregoni nei sotterranei di San Francisco."
+    },
+    {
+      "parola": "LACASA",
+      "definizione": "Cinque amici trascorrono il weekend in una baita isolata nei boschi e risvegliano antiche forze oscure."
+    },
+    {
+      "parola": "SCREAM",
+      "definizione": "Un assassino mascherato da Ghostface terrorizza una cittadina usando i cliché dei film dell'orrore."
+    },
+    {
+      "parola": "ET",
+      "definizione": "Un bambino fa amicizia con un piccolo essere proveniente dallo spazio e cerca di aiutarlo a tornare a casa."
+    },
+    {
+      "parola": "LACOSA",
+      "definizione": "In una base scientifica antartica un organismo alieno assume l'aspetto degli altri esseri viventi."
+    },
+    {
+      "parola": "LAMOSCA",
+      "definizione": "Uno scienziato sperimenta il teletrasporto e subisce una trasformazione biologica sempre più terrificante."
+    },
+    {
+      "parola": "UNAPOLTRONAPERDUE",
+      "definizione": "Commedia del 1983 in cui due anziani finanzieri scommettono un dollaro sullo scambio di vite tra un broker e un senzatetto."
+    },
+    {
+      "parola": "LATTIMOFUGGENTE",
+      "definizione": "Celebre dramma scolastico legato al motto 'Carpe diem' e al saluto 'O capitano, mio capitano'."
+    },
+    {
+      "parola": "ILRELEONE",
+      "definizione": "Classico animato Disney aperto dal brano 'Il cerchio della vita' sulla rupe di Simba."
+    },
+    {
+      "parola": "LEALIDELLALIBERTA",
+      "definizione": "Dramma carcerario tratto da Stephen King, celebre per la fuga con il martelletto da roccia e Zihuatanejo."
+    },
+    {
+      "parola": "ILMIGLIOVERDE",
+      "definizione": "Film tratto da Stephen King sul corridoio della morte, legato a un gigante buono e al topo Mr. Jingles."
+    },
+    {
+      "parola": "ILGRANDELEBOWSKI",
+      "definizione": "Commedia dei fratelli Coen su un giocatore di bowling in vestaglia a cui rovinano il tappeto."
+    },
+    {
+      "parola": "BALLACOILUPI",
+      "definizione": "Western con Kevin Costner premiato con l'Oscar, il cui titolo richiama il nome dato al protagonista dal popolo."
+    },
+    {
+      "parola": "SPACEJAM",
+      "definizione": "Film ibrido live-action e animazione in cui Michael Jordan gioca a basket con i Looney Tunes."
+    },
+    {
+      "parola": "BATMAN",
+      "definizione": "Il film di Tim Burton del 1989 con Michael Keaton e Jack Nicholson nei panni del Joker."
+    },
+    {
+      "parola": "TRON",
+      "definizione": "Pioniere della grafica digitale in cui un arcade designer viene risucchiato in un videogioco con i light cycle."
+    },
+    {
+      "parola": "ATTODIFORZA",
+      "definizione": "Sci-fi con Arnold Schwarzenegger su Marte, legato a un impianto di memoria e alla frase 'Vedi di non farti arrestare'."
+    },
+    {
+      "parola": "ILPRINCIPECERCAMOGLIE",
+      "definizione": "Commedia con Eddie Murphy ambientata nel Queens, tra barbieri chiacchieroni e finti fast food."
+    },
+    {
+      "parola": "ILNOMEDELLAROSA",
+      "definizione": "Giallo storico tratto da Umberto Eco con Sean Connery nei panni di Guglielmo da Baskerville."
+    },
+    {
+      "parola": "ILSILENZIODEGLIINNOCENTI",
+      "definizione": "Thriller premiato con i cinque Oscar principali, legato a Clarice Starling e a Hannibal Lecter."
+    },
+    {
+      "parola": "PRETTYWOMAN",
+      "definizione": "Commedia romantica con Richard Gere e Julia Roberts, legata a Rodeo Drive e alla colonna sonora di Roy Orbison."
+    },
+    {
+      "parola": "EDWARDMANIDIFORBICE",
+      "definizione": "Favola gotica di Tim Burton su un giovane scultore di siepi e ghiaccio che vive in un castello isolato."
+    },
+    {
+      "parola": "NATICONLACAMICA",
+      "definizione": "Film del 1983 di E.B. Clucher in cui i due attori si fingono agenti segreti per sventare un folle piano di K1."
+    },
+    {
+      "parola": "NONCEDUESENZAQUATTRO",
+      "definizione": "Commedia del 1984 in cui due spiantati vengono assoldati come sosia di due ricchissimi cugini brasiliani."
+    },
+    {
+      "parola": "MIAMISUPERCOPS",
+      "definizione": "Film del 1985 di Bruno Corbucci in cui la coppia veste i panni di due poliziotti dell'8ª strada in Florida."
+    },
+    {
+      "parola": "BOTTEDINATALE",
+      "definizione": "Western del 1994 diretto dallo stesso Terence Hill, ultima pellicola girata insieme dalla storica coppia."
+    },
+    {
+      "parola": "ALTRIMENTICIARRABBIAMO",
+      "definizione": "Cult del 1974 celebre per la contesa della dune buggy rossa con cappottina gialla vinta a pari merito."
+    },
+    {
+      "parola": "PARIEDISPARI",
+      "definizione": "Commedia del 1978 in cui un guardiamarina coinvolge un camionista nella lotta contro una banda di scommettitori a Miami."
+    },
+    {
+      "parola": "IOSTOCONGLIIPPOPOTAMI",
+      "definizione": "Avventura africana del 1979 in cui due cugini proteggono gli animali della savana dalle grinfie di Ormond."
+    },
+    {
+      "parola": "LOCHIAMAVANOTRINITA",
+      "definizione": "Lo storico spaghetti western comico del 1970 che lanciò definitivamente il duo, tra fagioli in padella e ceffoni."
+    },
+    {
+      "parola": "IDUESUPERPIEDIQUASIPIATTI",
+      "definizione": "Commedia del 1977 in cui due disoccupati entrano per sbaglio nella polizia di Miami invece di fare una rapina."
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "id": "024-film-80-90",
+  "titolo": "Film anni 80 e 90 024",
+  "sottotitolo": "Titoli cult del cinema degli anni '80 e '90",
+  "difficolta": "Alta",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2027-01-01",
+  "griglia": {
+    "righe": 17,
+    "colonne": 17,
+    "caselleNere": [
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        2,
+        16
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        4,
+        15
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        6,
+        15
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        9
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        14
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        0
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        7
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        9
+      ],
+      [
+        13,
+        11
+      ],
+      [
+        13,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        14,
+        2
+      ],
+      [
+        14,
+        4
+      ],
+      [
+        14,
+        5
+      ],
+      [
+        14,
+        6
+      ],
+      [
+        14,
+        7
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        14,
+        11
+      ],
+      [
+        14,
+        12
+      ],
+      [
+        14,
+        14
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        15,
+        11
+      ],
+      [
+        15,
+        12
+      ],
+      [
+        15,
+        13
+      ],
+      [
+        15,
+        14
+      ],
+      [
+        15,
+        15
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        16,
+        2
+      ],
+      [
+        16,
+        4
+      ],
+      [
+        16,
+        5
+      ],
+      [
+        16,
+        6
+      ],
+      [
+        16,
+        7
+      ],
+      [
+        16,
+        9
+      ],
+      [
+        16,
+        16
+      ]
+    ]
+  },
+  "soluzione": [
+    "SHINING.SCARFACE.",
+    "A...........A....",
+    "LASTORIAINFINITA.",
+    "T.........U.T.O.T",
+    "O..C......L.A.P.R",
+    "N..O.HERCULES.G.A",
+    "E..R..X.A.M.I.U.I",
+    "L..T..P.S.E.A.N.N",
+    "B..O..L.I.T..G..S",
+    "U..C..O.N.A..A..P",
+    "I.RITORNOALFUTURO",
+    "O..R..E...J..T..T",
+    ".BUCKAROOBANZAI.T",
+    "...U..S...C..C..I",
+    "...I....B.K..A..N",
+    "BEETLEJUICE.....G",
+    "...O....G.TARZAN."
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 0,
+      "testo": "Un custode invernale perde progressivamente la ragione nell'isolato Overlook Hotel."
+    },
+    {
+      "numero": 1,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 0,
+      "testo": "Salto nel buio: un pilota miniaturizzato viene iniettato accidentalmente nel corpo di un commesso."
+    },
+    {
+      "numero": 2,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 8,
+      "testo": "L'ascesa e la rovinosa caduta di Tony Montana nella Miami degli anni '80."
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 12,
+      "testo": "Celebre film a episodi d'animazione che unisce immagini e musica classica, tornato anche nel 1999."
+    },
+    {
+      "numero": 4,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 0,
+      "testo": "Il giovane Bastian scopre che un antico libro lo sta trascinando dentro il regno fantastico di Fantàsia."
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 10,
+      "testo": "Il durissimo addestramento del sergente Hartman prima del fronte in Vietnam."
+    },
+    {
+      "numero": 6,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 14,
+      "testo": "Maverick e Goose si sfidano tra le nuvole nella scuola d'élite dei piloti della Marina."
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 16,
+      "testo": "Le vicende di un gruppo di amici alle prese con dipendenza e sogni di fuga a Edimburgo."
+    },
+    {
+      "numero": 8,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 3,
+      "testo": "Il robot militare Numero 5 sviluppa una coscienza dopo essere stato colpito da un fulmine."
+    },
+    {
+      "numero": 9,
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 5,
+      "testo": "Il figlio di Zeus deve dimostrare di essere un vero eroe per riconquistare l'Olimpo."
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 6,
+      "testo": "Tre amici costruiscono un'astronave artigianale seguendo gli schemi visti in sogno."
+    },
+    {
+      "numero": 11,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 8,
+      "testo": "La gestione spietata della criminalità organizzata tra le luci e i tavoli verdi di Las Vegas."
+    },
+    {
+      "numero": 12,
+      "direzione": "verticale",
+      "riga": 8,
+      "colonna": 13,
+      "testo": "In un futuro dominato dalla genetica, un uomo nato senza modifiche sogna di andare nello spazio."
+    },
+    {
+      "numero": 13,
+      "direzione": "orizzontale",
+      "riga": 10,
+      "colonna": 2,
+      "testo": "Marty McFly viaggia nel tempo a bordo di una DeLorean modificata dal bizzarro scienziato Doc Brown."
+    },
+    {
+      "numero": 14,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 1,
+      "testo": "Un neurochirurgo, rockstar e scienziato affronta gli alieni Lectroidi provenienti dall'ottava dimensione."
+    },
+    {
+      "numero": 15,
+      "direzione": "verticale",
+      "riga": 14,
+      "colonna": 8,
+      "testo": "Un dodicenne esprime un desiderio davanti a un automa da luna park e si risveglia adulto."
+    },
+    {
+      "numero": 16,
+      "direzione": "orizzontale",
+      "riga": 15,
+      "colonna": 0,
+      "testo": "Lo spiritello porcello da evocare pronunciando tre volte il suo nome."
+    },
+    {
+      "numero": 17,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 10,
+      "testo": "Un bambino cresciuto dai gorilla nella giungla incontra per la prima volta altri esseri umani."
+    }
+  ]
+}

@@ -160,6 +160,27 @@
       "titolo": "Alita 023",
       "sottotitolo": "Battle Angel Alita, Last Order e Mars Chronicle",
       "difficolta": "Molto difficile"
+    },
+    {
+      "id": "024-film-80-90",
+      "file": "024-film-80-90.json",
+      "titolo": "Film anni 80 e 90 024",
+      "sottotitolo": "Titoli cult del cinema degli anni '80 e '90",
+      "difficolta": "Alta"
+    },
+    {
+      "id": "025-film-80-90",
+      "file": "025-film-80-90.json",
+      "titolo": "Film anni 80 e 90 025",
+      "sottotitolo": "Titoli cult del cinema degli anni '80 e '90",
+      "difficolta": "Alta"
+    },
+    {
+      "id": "026-film-80-90",
+      "file": "026-film-80-90.json",
+      "titolo": "Film anni 80 e 90 026",
+      "sottotitolo": "Titoli cult del cinema degli anni '80 e '90",
+      "difficolta": "Alta"
     }
   ]
 }

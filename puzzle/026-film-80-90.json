@@ -1,0 +1,694 @@
+{
+  "id": "026-film-80-90",
+  "titolo": "Film anni 80 e 90 026",
+  "sottotitolo": "Titoli cult del cinema degli anni '80 e '90",
+  "difficolta": "Alta",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2027-01-01",
+  "griglia": {
+    "righe": 17,
+    "colonne": 17,
+    "caselleNere": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        6,
+        16
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        7,
+        14
+      ],
+      [
+        7,
+        16
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        8,
+        16
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        9,
+        16
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        10,
+        16
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        11,
+        14
+      ],
+      [
+        11,
+        16
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        6
+      ],
+      [
+        13,
+        7
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        10
+      ],
+      [
+        13,
+        11
+      ],
+      [
+        13,
+        12
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        16
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        14,
+        2
+      ],
+      [
+        14,
+        14
+      ],
+      [
+        14,
+        16
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        15,
+        2
+      ],
+      [
+        15,
+        3
+      ],
+      [
+        15,
+        4
+      ],
+      [
+        15,
+        5
+      ],
+      [
+        15,
+        6
+      ],
+      [
+        15,
+        7
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        15,
+        9
+      ],
+      [
+        15,
+        10
+      ],
+      [
+        15,
+        11
+      ],
+      [
+        15,
+        12
+      ],
+      [
+        15,
+        13
+      ],
+      [
+        15,
+        14
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        16,
+        15
+      ],
+      [
+        16,
+        16
+      ]
+    ]
+  },
+  "soluzione": [
+    "RAINMAN.FIGHTCLUB",
+    "....U...........A",
+    "..PULPFICTION.H.T",
+    "E...A....H....O.M",
+    "L.ILNOMEDELLAROSA",
+    "E........T....K.N",
+    "CONANILBARBARO.W.",
+    "T........U.....A.",
+    "ROCKY..JUMANJI.T.",
+    "I........A.....E.",
+    "C..POCAHONTAS..R.",
+    "D........S.....W.",
+    "R.BEVERLYHILLSCOP",
+    "E........O.....R.",
+    "A..PRETTYWOMAN.L.",
+    "M..............D.",
+    "SCUOLADIPOLIZIA.."
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 0,
+      "testo": "Due fratelli molto diversi affrontano un viaggio in auto che cambierà le loro vite."
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 4,
+      "testo": "Una giovane donna cinese si traveste da soldato per combattere al posto dell'anziano padre."
+    },
+    {
+      "numero": 3,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 8,
+      "testo": "La prima regola di questo circolo segreto di combattimento è non parlarne mai."
+    },
+    {
+      "numero": 4,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 16,
+      "testo": "Il film di Tim Burton del 1989 con Michael Keaton e Jack Nicholson nei panni del Joker."
+    },
+    {
+      "numero": 5,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 2,
+      "testo": "Le vicende intrecciate di due sicari, un pugile e la moglie di un boss criminale."
+    },
+    {
+      "numero": 6,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 9,
+      "testo": "Un uomo scopre gradualmente che tutta la sua vita è un gigantesco spettacolo televisivo."
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 14,
+      "testo": "Un avvocato ormai adulto deve tornare sull'Isola che non c'è per salvare i suoi figli dal pirata."
+    },
+    {
+      "numero": 8,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 0,
+      "testo": "Un personal computer sviluppa una personalità gelosa e si innamora della vicina del proprietario."
+    },
+    {
+      "numero": 9,
+      "direzione": "orizzontale",
+      "riga": 4,
+      "colonna": 2,
+      "testo": "Giallo storico tratto da Umberto Eco con Sean Connery nei panni di Guglielmo da Baskerville."
+    },
+    {
+      "numero": 10,
+      "direzione": "orizzontale",
+      "riga": 6,
+      "colonna": 0,
+      "testo": "Il barbaro cimmero interpreta una vendetta spietata contro Thulsa Doom e i suoi seguaci."
+    },
+    {
+      "numero": 11,
+      "direzione": "verticale",
+      "riga": 6,
+      "colonna": 15,
+      "testo": "In una Terra completamente sommersa dagli oceani, un navigatore solitario protegge una bambina."
+    },
+    {
+      "numero": 12,
+      "direzione": "orizzontale",
+      "riga": 8,
+      "colonna": 0,
+      "testo": "La saga pugilistica di uno sfavorito di Filadelfia, che negli anni '80 affronta anche Ivan Drago."
+    },
+    {
+      "numero": 13,
+      "direzione": "orizzontale",
+      "riga": 8,
+      "colonna": 7,
+      "testo": "Un antico gioco da tavolo scatena nella realtà giungla, animali e pericoli mortali."
+    },
+    {
+      "numero": 14,
+      "direzione": "orizzontale",
+      "riga": 10,
+      "colonna": 3,
+      "testo": "L'incontro tra una principessa nativa americana e l'esploratore inglese John Smith."
+    },
+    {
+      "numero": 15,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 2,
+      "testo": "Il detective di Detroit Axel Foley si sposta in California per indagare sull'omicidio del suo migliore amico."
+    },
+    {
+      "numero": 16,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 3,
+      "testo": "Commedia romantica con Richard Gere e Julia Roberts, legata a Rodeo Drive e alla colonna sonora di Roy Orbison."
+    },
+    {
+      "numero": 17,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 0,
+      "testo": "Le esilaranti vicende delle strampalate reclute guidate dal comandante Lassard, tra cui Mahoney e Jones."
+    }
+  ]
+}

@@ -1,0 +1,694 @@
+{
+  "id": "025-film-80-90",
+  "titolo": "Film anni 80 e 90 025",
+  "sottotitolo": "Titoli cult del cinema degli anni '80 e '90",
+  "difficolta": "Alta",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2027-01-01",
+  "griglia": {
+    "righe": 17,
+    "colonne": 17,
+    "caselleNere": [
+      [
+        0,
+        12
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        3,
+        16
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        5,
+        16
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        6,
+        16
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        8,
+        16
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        10,
+        16
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        9
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        14
+      ],
+      [
+        11,
+        16
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        12,
+        8
+      ],
+      [
+        12,
+        10
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        12,
+        16
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        6
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        10
+      ],
+      [
+        13,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        16
+      ],
+      [
+        14,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        14,
+        3
+      ],
+      [
+        14,
+        5
+      ],
+      [
+        14,
+        6
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        14,
+        12
+      ],
+      [
+        14,
+        14
+      ],
+      [
+        14,
+        16
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        15,
+        14
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        16,
+        2
+      ],
+      [
+        16,
+        3
+      ],
+      [
+        16,
+        5
+      ],
+      [
+        16,
+        6
+      ],
+      [
+        16,
+        7
+      ],
+      [
+        16,
+        8
+      ],
+      [
+        16,
+        10
+      ],
+      [
+        16,
+        11
+      ],
+      [
+        16,
+        12
+      ],
+      [
+        16,
+        14
+      ],
+      [
+        16,
+        15
+      ],
+      [
+        16,
+        16
+      ]
+    ]
+  },
+  "soluzione": [
+    "MRSDOUBTFIRE.F...",
+    ".......H.....I.L.",
+    "..INDEPENDENCEDAY",
+    "B......B.....V.T.",
+    "LEALIDELLALIBERTA",
+    "A......U.....L.I.",
+    "D.A.ILRELEONE..M.",
+    "E.R.N..S.....TRON",
+    "R.M.T..B...S.E.F.",
+    "UNAPOLTRONAPERDUE",
+    "N.L.C..O...A.M.G.",
+    "N.E.C..T...C.I.G.",
+    "E.T.A..H.C.E.N.E.",
+    "R.A.B..E.O.J.A.N.",
+    "..L.I..R.B.A.T.T.",
+    "GREMLINS.RAMBO.E.",
+    "....I....A...R..."
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 0,
+      "testo": "Un padre divorziato si traveste da anziana governante britannica pur di trascorrere più tempo con i propri figli."
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 7,
+      "testo": "Jake ed Elwood riuniscono la loro vecchia band in una missione per salvare l'orfanotrofio dove sono cresciuti."
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 13,
+      "testo": "Un topolino russo emigra con la famiglia verso l'America sognando un mondo senza gatti."
+    },
+    {
+      "numero": 4,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 15,
+      "testo": "Celebre dramma scolastico legato al motto 'Carpe diem' e al saluto 'O capitano, mio capitano'."
+    },
+    {
+      "numero": 5,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 2,
+      "testo": "Enormi astronavi aliene si fermano sopra le capitali del mondo alla vigilia del 4 luglio."
+    },
+    {
+      "numero": 6,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 0,
+      "testo": "Rick Deckard dà la caccia a quattro replicanti ribelli in una Los Angeles piovosa e futuristica."
+    },
+    {
+      "numero": 7,
+      "direzione": "orizzontale",
+      "riga": 4,
+      "colonna": 0,
+      "testo": "Dramma carcerario tratto da Stephen King, celebre per la fuga con il martelletto da roccia e Zihuatanejo."
+    },
+    {
+      "numero": 8,
+      "direzione": "verticale",
+      "riga": 6,
+      "colonna": 2,
+      "testo": "La coppia formata da Martin Riggs e Roger Murtaugh nei panni di due detective opposti."
+    },
+    {
+      "numero": 9,
+      "direzione": "orizzontale",
+      "riga": 6,
+      "colonna": 4,
+      "testo": "Classico animato Disney aperto dal brano 'Il cerchio della vita' sulla rupe di Simba."
+    },
+    {
+      "numero": 9,
+      "direzione": "verticale",
+      "riga": 6,
+      "colonna": 4,
+      "testo": "La squadra guidata da Eliot Ness per incastrare Al Capone a Chicago."
+    },
+    {
+      "numero": 10,
+      "direzione": "orizzontale",
+      "riga": 7,
+      "colonna": 13,
+      "testo": "Pioniere della grafica digitale in cui un arcade designer viene risucchiato in un videogioco con i light cycle."
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 13,
+      "testo": "Un cyborg assassino viene inviato dal futuro per uccidere Sarah Connor."
+    },
+    {
+      "numero": 11,
+      "direzione": "verticale",
+      "riga": 8,
+      "colonna": 11,
+      "testo": "Film ibrido live-action e animazione in cui Michael Jordan gioca a basket con i Looney Tunes."
+    },
+    {
+      "numero": 12,
+      "direzione": "orizzontale",
+      "riga": 9,
+      "colonna": 0,
+      "testo": "Commedia del 1983 in cui due anziani finanzieri scommettono un dollaro sullo scambio di vite tra un broker e un senzatetto."
+    },
+    {
+      "numero": 13,
+      "direzione": "verticale",
+      "riga": 12,
+      "colonna": 9,
+      "testo": "Un poliziotto dai metodi spicci con gli occhiali a specchio combatte una setta criminale."
+    },
+    {
+      "numero": 14,
+      "direzione": "orizzontale",
+      "riga": 15,
+      "colonna": 0,
+      "testo": "Piccole creature pelose che non vanno mai bagnate né nutrite dopo la mezzanotte."
+    },
+    {
+      "numero": 15,
+      "direzione": "orizzontale",
+      "riga": 15,
+      "colonna": 9,
+      "testo": "Un veterano del Vietnam dal passato tormentato scatena una guerriglia solitaria."
+    }
+  ]
+}
