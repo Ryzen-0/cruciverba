@@ -1,6 +1,6 @@
 {
   "tema": "Alita",
-  "descrizione": "Personaggi, luoghi, organizzazioni, tecnologie, discipline e termini di Alita l'angelo della battaglia, Alita Last Order e Alita: Mars Chronicle. Riferimento: le tre voci italiane di Wikipedia; per i nomi si privilegia la forma adottata nell'edizione italiana, in particolare Alita al posto del nome originale Gally. Pool ampliato con ulteriori personaggi di Last Order, riferimenti a Mars Chronicle e termini contestuali del mondo cyborg.",
+  "descrizione": "Personaggi, luoghi, organizzazioni, tecnologie, discipline ed eventi di Alita l’angelo della battaglia, Alita Last Order e Alita: Mars Chronicle.",
   "parole": [
     {
       "parola": "ALITA",
@@ -20,7 +20,7 @@
     },
     {
       "parola": "KOYOMI",
-      "definizione": "La figlia ribelle del proprietario del locale Kansas Bar, spesso soccorsa dalla guerriera."
+      "definizione": "La figlia ribelle del gestore di un noto locale della discarica, spesso soccorsa dalla guerriera."
     },
     {
       "parola": "JASHUGAN",
@@ -64,7 +64,7 @@
     },
     {
       "parola": "ZWOLF",
-      "definizione": "La compagna di Elf, parte del gruppo di alleati che accompagna la protagonista su Jeru."
+      "definizione": "La compagna di battaglia inseparabile che fa parte del gruppo di alleati diretto su Jeru."
     },
     {
       "parola": "SATUMODE",
@@ -84,7 +84,7 @@
     },
     {
       "parola": "CAELLASANGUIS",
-      "definizione": "La vampira quasi immortale, direttrice della Stella Nursery Society e antica responsabile della condanna di Alita."
+      "definizione": "La vampira quasi immortale, direttrice della Stella Nursery Society legata al passato di Yoko."
     },
     {
       "parola": "ARTHURFARRELL",
@@ -104,7 +104,7 @@
     },
     {
       "parola": "TOJI",
-      "definizione": "Il karateka elettromagnetico che partecipa ai quarti di finale del torneo Z.O.T."
+      "definizione": "Il karateka elettromagnetico che partecipa ai quarti di finale del torneo Z.O.T.T."
     },
     {
       "parola": "TUNGUSKA",
@@ -148,7 +148,7 @@
     },
     {
       "parola": "ZOTT",
-      "definizione": "Il torneo interplanetario ospitato nella città orbitale, il cui nome esteso è Zenith of All Things."
+      "definizione": "Il torneo interplanetario che riunisce i combattenti più forti del Sistema Solare."
     },
     {
       "parola": "LADDER",
@@ -171,11 +171,11 @@
       "definizione": "Il modello di corpo da combattimento fornito alla protagonista dal cybermedico."
     },
     {
-      "parola": "KANSASBAR",
-      "definizione": "Il locale il cui proprietario è il padre della giovane Koyomi."
+      "parola": "BARKANSAS",
+      "definizione": "Il locale della discarica gestito dal padre di una giovane alleata della protagonista."
     },
     {
-      "parola": "LOCANDAGRANITO",
+      "parola": "LOCANDADIGRANITO",
       "definizione": "Il luogo in cui si verificano gli eventi che aprono la vicenda di Last Order."
     },
     {
@@ -243,10 +243,6 @@
       "definizione": "Uno dei nomi assunti nel corso dei secoli dalla donna immortale legata alla storia di Alita."
     },
     {
-      "parola": "CHINCHI",
-      "definizione": "Un'altra identità utilizzata dalla combattente quasi immortale conosciuta come C. Sanguis."
-    },
-    {
       "parola": "ERDELY",
       "definizione": "La regione europea in cui nacque la donna che sarebbe diventata C. Sanguis."
     },
@@ -275,7 +271,7 @@
       "definizione": "Il nome originale del barone che trama contro la principessa e nasconde un passato doloroso."
     },
     {
-      "parola": "NOLLINSONANN",
+      "parola": "NOLLINSONAN",
       "definizione": "La donna che lavora nelle miniere d'oro e ha un legame decisivo con la nascita di Yoko."
     },
     {
@@ -416,7 +412,7 @@
     },
     {
       "parola": "GUERRASPAZIALE",
-      "definizione": "Il conflitto tra potenze planetarie che minaccia di esplodere durante le fasi finali dello Z.O.T."
+      "definizione": "Il conflitto tra potenze planetarie che minaccia di esplodere durante le fasi finali dello Z.O.T.T."
     },
     {
       "parola": "SISTEMASOLARE",
@@ -424,19 +420,123 @@
     },
     {
       "parola": "GENE",
-      "definizione": "Il progetto di ingegneria genetica nato a Salem per creare scienziati dotati di intelligenza eccezionale."
+      "definizione": "Il progetto di ingegneria biologica nato a Salem per creare scienziati dotati di intelligenza eccezionale."
     },
     {
       "parola": "PLUTONE",
-      "definizione": "Il pianeta dove Aga Mbadi riuscì a catturare Jean Vares e a impadronirsi del suo biochip cerebrale."
+      "definizione": "Il corpo celeste dove il governatore di Jeru catturò un celebre scienziato per impadronirsi del suo biochip cerebrale."
     },
     {
       "parola": "SUPERUOMO",
-      "definizione": "La condizione raggiunta da Aga Mbadi dopo aver incorporato nel proprio cervello il biochip di Jean Vares."
+      "definizione": "La condizione raggiunta dal governatore di Jeru dopo aver incorporato nel proprio cervello il biochip di uno scienziato."
     },
     {
       "parola": "CYDONIA",
-      "definizione": "Il ducato marziano conteso nella vicenda delle origini di Yoko, governato da Kagura Dornburg."
+      "definizione": "Il ducato marziano conteso nella vicenda delle origini di Yoko, legato alla casata Dornburg."
+    },
+    {
+      "parola": "BARJACK",
+      "definizione": "La banda di predoni del deserto che si ribella al potere della città sospesa."
+    },
+    {
+      "parola": "DEN",
+      "definizione": "Il gigantesco capo dei predoni, con un corpo meccanico simile a un centauro e un busto da samurai."
+    },
+    {
+      "parola": "VECTOR",
+      "definizione": "Il capo del mercato nero che promette a Yugo di aiutarlo a raggiungere la città sospesa."
+    },
+    {
+      "parola": "FACTORY",
+      "definizione": "L’organizzazione che amministra la città inferiore e punisce chi viola le sue leggi."
+    },
+    {
+      "parola": "MAULWURF",
+      "definizione": "Il nome in codice dell’operazione militare marziana a cui partecipa Yoko durante le guerre di terraformazione."
+    },
+    {
+      "parola": "GINEVRA",
+      "definizione": "Il nome del programma-virus inserito da Yoko nel supercomputer di Salem."
+    },
+    {
+      "parola": "CAMRANH",
+      "definizione": "La tragedia causata dal collasso del sistema di navigazione delle navi-colonia."
+    },
+    {
+      "parola": "DANKO",
+      "definizione": "L’arma berserker senziente che compare sulla spalla di Alita in Mars Chronicle."
+    },
+    {
+      "parola": "DASEIN",
+      "definizione": "La misteriosa entità o organizzazione collegata alla creazione dei necrosoldati."
+    },
+    {
+      "parola": "SPADADIDAMOCLE",
+      "definizione": "L’arma satellitare richiesta da Mbadi per annientare i combattenti del torneo."
+    },
+    {
+      "parola": "KARMATRON",
+      "definizione": "La dottrina seguita da Desty Nova per studiare gli effetti delle azioni sul destino degli individui."
+    },
+    {
+      "parola": "DAMASCO",
+      "definizione": "Il tipo di acciaio delle lame che diventano l’arma caratteristica della protagonista."
+    },
+    {
+      "parola": "KUNSTLER",
+      "definizione": "Il termine tedesco usato per indicare chi pratica l’arte marziale Panzer Kunst."
+    },
+    {
+      "parola": "MERLINO",
+      "definizione": "Il prototipo di simulatore quantistico creato da Arthur Farrell e legato al sistema Melkizedek."
+    },
+    {
+      "parola": "ZWEIKLAUE",
+      "definizione": "L’ex superiore di Yoko nel corpo d’élite dei Panzer Kunstler, che la intercetta su Jeru."
+    },
+    {
+      "parola": "NOVAX",
+      "definizione": "La nuova incarnazione dello scienziato di Salem, ottenuta attraverso una procedura di ricostruzione del corpo e trasferimento della coscienza."
+    },
+    {
+      "parola": "GERDA",
+      "definizione": "La guerriera Panzer Kunst che svolge il ruolo di figura materna per Yoko ed Erika."
+    },
+    {
+      "parola": "VICTORBYRON",
+      "definizione": "Il vampiro immortale che si oppone al progetto di convivenza tra umani e vampiri."
+    },
+    {
+      "parola": "COLINFARRELL",
+      "definizione": "L’uomo che guida una comunità di superstiti e salva Vilma quando il mondo è immerso nel gelo."
+    },
+    {
+      "parola": "SINTONIZZATO",
+      "definizione": "La qualifica dell’agente potenziato che Alita diventa al servizio del G.I.B."
+    },
+    {
+      "parola": "STELLANURSERY",
+      "definizione": "La squadra di combattenti che gestisce un asilo per orfani e partecipa al torneo ZOTT."
+    },
+    {
+      "parola": "ROBOASILO",
+      "definizione": "La struttura abitata da robot che offre rifugio e assistenza ai personaggi di Salem."
+    },
+    {
+      "parola": "STEREOTOMIA",
+      "definizione": "Il procedimento che permette di ricreare una nuova incarnazione dello scienziato."
+    },
+    {
+      "parola": "MASKETUMOR",
+      "definizione": "La particolare anomalia biologica che può manifestarsi come un volto cosciente sul corpo di un ospite."
+    },
+    {
+      "parola": "GIOVE",
+      "definizione": "Il pianeta il cui sistema politico e militare partecipa al torneo interplanetario."
+    },
+    {
+      "parola": "ALBERODELLAVITA",
+      "definizione": "La forma tecnorganica assunta da Alita per impedire il crollo della città sospesa."
     }
   ]
 }
