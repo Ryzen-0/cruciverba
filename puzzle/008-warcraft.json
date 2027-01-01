@@ -4,7 +4,7 @@
   "sottotitolo": "Cruciverba a tema Warcraft",
   "difficolta": "Alto",
   "autore": "generato con strumenti/genera_puzzle.py",
-  "data": "2026-12-29",
+  "data": "2027-01-01",
   "griglia": {
     "righe": 17,
     "colonne": 17,
@@ -35,95 +35,107 @@
       ],
       [
         0,
+        14
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
         6
       ],
       [
-        0,
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
         12
       ],
       [
-        0,
+        1,
         13
       ],
       [
-        0,
-        15
+        1,
+        14
       ],
       [
         1,
+        15
+      ],
+      [
+        2,
         7
       ],
       [
-        1,
-        9
-      ],
-      [
-        1,
-        10
-      ],
-      [
-        1,
-        11
-      ],
-      [
-        1,
-        13
-      ],
-      [
-        1,
+        2,
         15
       ],
       [
-        2,
+        3,
+        0
+      ],
+      [
+        3,
         1
       ],
       [
-        2,
+        3,
         2
       ],
       [
-        2,
-        3
-      ],
-      [
-        2,
+        3,
         4
       ],
       [
-        2,
-        5
+        3,
+        6
       ],
       [
-        2,
-        7
+        3,
+        8
       ],
       [
-        2,
+        3,
         9
       ],
       [
-        2,
+        3,
         10
       ],
       [
-        2,
-        11
-      ],
-      [
-        2,
-        13
-      ],
-      [
-        2,
-        15
-      ],
-      [
         3,
-        1
-      ],
-      [
-        3,
-        11
+        12
       ],
       [
         3,
@@ -131,67 +143,67 @@
       ],
       [
         3,
+        14
+      ],
+      [
+        3,
         15
       ],
       [
         4,
-        1
-      ],
-      [
-        4,
-        2
-      ],
-      [
-        4,
-        3
-      ],
-      [
-        4,
-        4
-      ],
-      [
-        4,
-        5
-      ],
-      [
-        4,
-        7
-      ],
-      [
-        4,
-        9
-      ],
-      [
-        4,
-        10
-      ],
-      [
-        4,
-        11
-      ],
-      [
-        4,
-        13
-      ],
-      [
-        4,
-        15
+        0
       ],
       [
         5,
         0
       ],
       [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        5,
+        15
+      ],
+      [
         6,
         0
       ],
       [
         6,
         1
-      ],
-      [
-        6,
-        2
       ],
       [
         6,
@@ -203,15 +215,11 @@
       ],
       [
         6,
-        5
+        6
       ],
       [
         6,
-        7
-      ],
-      [
-        6,
-        9
+        8
       ],
       [
         6,
@@ -219,7 +227,7 @@
       ],
       [
         6,
-        11
+        12
       ],
       [
         6,
@@ -239,15 +247,7 @@
       ],
       [
         8,
-        0
-      ],
-      [
-        8,
         1
-      ],
-      [
-        8,
-        2
       ],
       [
         8,
@@ -259,7 +259,7 @@
       ],
       [
         8,
-        5
+        6
       ],
       [
         8,
@@ -267,7 +267,7 @@
       ],
       [
         8,
-        9
+        8
       ],
       [
         8,
@@ -276,6 +276,10 @@
       [
         8,
         11
+      ],
+      [
+        8,
+        12
       ],
       [
         8,
@@ -290,52 +294,68 @@
         15
       ],
       [
-        9,
-        0
+        8,
+        16
       ],
       [
-        9,
-        2
+        10,
+        1
       ],
       [
-        9,
+        10,
         3
       ],
       [
-        9,
-        5
+        10,
+        4
       ],
       [
-        9,
+        10,
+        6
+      ],
+      [
+        10,
         7
       ],
       [
-        9,
+        10,
+        8
+      ],
+      [
+        10,
         9
       ],
       [
-        9,
+        10,
         10
       ],
       [
-        9,
+        10,
         11
       ],
       [
-        9,
+        10,
+        12
+      ],
+      [
+        10,
         13
       ],
       [
-        9,
+        10,
+        14
+      ],
+      [
+        10,
         15
       ],
       [
         10,
-        0
+        16
       ],
       [
         11,
-        0
+        1
       ],
       [
         11,
@@ -343,39 +363,11 @@
       ],
       [
         11,
-        3
-      ],
-      [
-        11,
-        5
-      ],
-      [
-        11,
-        7
-      ],
-      [
-        11,
-        9
-      ],
-      [
-        11,
-        10
-      ],
-      [
-        11,
-        11
-      ],
-      [
-        11,
-        13
-      ],
-      [
-        11,
-        15
+        4
       ],
       [
         12,
-        0
+        1
       ],
       [
         12,
@@ -383,11 +375,7 @@
       ],
       [
         12,
-        3
-      ],
-      [
-        12,
-        5
+        4
       ],
       [
         12,
@@ -399,6 +387,10 @@
       ],
       [
         12,
+        8
+      ],
+      [
+        12,
         9
       ],
       [
@@ -411,35 +403,43 @@
       ],
       [
         12,
+        12
+      ],
+      [
+        12,
         13
+      ],
+      [
+        12,
+        14
       ],
       [
         12,
         15
       ],
       [
+        12,
+        16
+      ],
+      [
         13,
         0
       ],
       [
-        13,
+        14,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        14,
         2
       ],
       [
-        13,
-        3
-      ],
-      [
-        13,
-        5
-      ],
-      [
-        13,
-        14
-      ],
-      [
-        13,
-        15
+        14,
+        4
       ],
       [
         14,
@@ -455,15 +455,15 @@
       ],
       [
         14,
-        9
-      ],
-      [
-        14,
         10
       ],
       [
         14,
         11
+      ],
+      [
+        14,
+        12
       ],
       [
         14,
@@ -486,208 +486,215 @@
         0
       ],
       [
-        15,
+        16,
+        0
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        16,
         2
       ],
       [
-        15,
-        3
-      ],
-      [
-        15,
+        16,
         4
       ],
       [
-        15,
-        5
-      ],
-      [
-        15,
+        16,
         6
       ],
       [
-        15,
+        16,
         7
       ],
       [
-        15,
+        16,
         8
       ],
       [
-        15,
-        9
-      ],
-      [
-        15,
+        16,
         10
       ],
       [
-        15,
+        16,
         11
       ],
       [
-        15,
+        16,
+        12
+      ],
+      [
+        16,
         13
       ],
       [
-        15,
+        16,
         14
       ],
       [
-        15,
+        16,
         15
       ],
       [
-        15,
+        16,
         16
       ]
     ]
   },
   "soluzione": [
-    ".......VELEN..L.F",
-    "MALYGOS.L...K.O.I",
-    "A.....P.M...A.T.O",
-    "G.EVOCATORE.E.H.R",
-    "O.....D.D...L.A.D",
-    ".PIETRADELRITORNO",
-    "......D.L...H...U",
-    "CULTODEIDANNATI.L",
-    "......B.O...S...U",
-    ".F..T.A.M...S.N.L",
+    "......KIRINTOR..S",
+    "...M.P.....U....A",
+    "TANARIS.NAGRAND.R",
+    "...I.E.M...A....T",
+    ".KAELTHASSOLEALTO",
+    "...V.R.G.A.Y....R",
+    "..E..A.N.V.O....I",
+    "CULTODEIDANNATI.A",
+    "U.U..E...N.......",
+    "CONCILIODELLOMBRA",
+    "I.E..R...........",
+    "N..U.INCANTAMENTO",
+    "A..N.T...........",
     ".LEGIONEINFUOCATA",
-    ".A..R.O.N...L.G.N",
-    ".G..I...I...E.A.T",
-    ".E..O.SHOLAZAR..E",
-    "ELWYNN......L....",
-    ".L..........T....",
-    "CONCILIODELLOMBRA"
+    "...O.R...A.......",
+    ".CORONADIGHIACCIO",
+    "...O.O...A......."
   ],
   "indizi": [
     {
       "numero": 1,
       "direzione": "orizzontale",
       "riga": 0,
-      "colonna": 7,
-      "testo": "Il profeta dei draenei che guidò il suo popolo in fuga dalla persecuzione della Legione."
+      "colonna": 6,
+      "testo": "La cerchia di maghi che dirige la politica e la difesa della città sospesa."
     },
     {
       "numero": 2,
       "direzione": "verticale",
       "riga": 0,
-      "colonna": 8,
-      "testo": "Il copricapo che conferiva il controllo sul Flagello a chi sedeva sul Trono di Ghiaccio."
+      "colonna": 11,
+      "testo": "Il paladino umano che guidò l'Alleanza nella Seconda Guerra e combatté poi con l'Esercito della Luce."
     },
     {
       "numero": 3,
       "direzione": "verticale",
       "riga": 0,
-      "colonna": 14,
-      "testo": "Il campione umano di Roccavento, figura leggendaria della Prima e della Seconda Guerra."
+      "colonna": 16,
+      "testo": "La professione che lavora i tessuti per creare abiti, borse e armature di stoffa."
     },
     {
       "numero": 4,
       "direzione": "verticale",
-      "riga": 0,
-      "colonna": 16,
-      "testo": "La regione costiera di Nordania caratterizzata da scogliere, foreste e insediamenti vrykul."
-    },
-    {
-      "numero": 5,
-      "direzione": "orizzontale",
       "riga": 1,
-      "colonna": 0,
-      "testo": "L'Aspetto dei draghi blu, un tempo custode della magia arcana."
+      "colonna": 3,
+      "testo": "La custode elfa della notte che inseguì Illidan dopo la sua liberazione dalla prigionia."
     },
     {
       "numero": 5,
       "direzione": "verticale",
       "riga": 1,
-      "colonna": 0,
-      "testo": "La classe che manipola le scuole arcana, del fuoco e del gelo."
+      "colonna": 5,
+      "testo": "L'oggetto che riporta l'avventuriero al luogo in cui ha fissato la propria dimora."
     },
     {
       "numero": 6,
-      "direzione": "verticale",
-      "riga": 1,
-      "colonna": 6,
-      "testo": "L'ordine di cavalieri della morte che si ribellò al controllo del Re dei Lich."
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 0,
+      "testo": "La regione desertica di Kalimdor in cui sorge la città neutrale di Gadgetzan."
     },
     {
       "numero": 7,
-      "direzione": "verticale",
-      "riga": 1,
-      "colonna": 12,
-      "testo": "Il principe degli elfi del sangue che cercò una fonte di magia per il proprio popolo."
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 8,
+      "testo": "La vasta regione verde di Draenor, ricca di pianure, corsi d'acqua e insediamenti dei clan."
     },
     {
       "numero": 8,
-      "direzione": "orizzontale",
+      "direzione": "verticale",
       "riga": 3,
-      "colonna": 2,
-      "testo": "La classe draconica che utilizza i poteri degli stormi dei draghi."
+      "colonna": 7,
+      "testo": "Il re dei nani Barbabronzea trasformato in diamante dopo un rituale nelle profondità di Azeroth."
     },
     {
       "numero": 9,
       "direzione": "orizzontale",
-      "riga": 5,
+      "riga": 4,
       "colonna": 1,
-      "testo": "L'oggetto che riporta l'avventuriero al luogo in cui ha fissato la propria dimora."
+      "testo": "Il principe degli elfi del sangue che cercò una fonte di magia per il proprio popolo."
     },
     {
       "numero": 10,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 9,
+      "testo": "La vasta regione di Kalimdor attraversata da canyon e piste carovaniere."
+    },
+    {
+      "numero": 11,
+      "direzione": "verticale",
+      "riga": 6,
+      "colonna": 2,
+      "testo": "La divinità lunare venerata soprattutto dai sacerdoti e dai druidi degli elfi della notte."
+    },
+    {
+      "numero": 12,
       "direzione": "orizzontale",
       "riga": 7,
       "colonna": 0,
       "testo": "L'organizzazione che diffonde la piaga della non morte e serve il sovrano del Flagello."
     },
     {
-      "numero": 11,
-      "direzione": "verticale",
-      "riga": 9,
-      "colonna": 1,
-      "testo": "L'armata di non morti asservita al sovrano del Trono di Ghiaccio."
-    },
-    {
       "numero": 12,
       "direzione": "verticale",
-      "riga": 9,
-      "colonna": 4,
-      "testo": "Il Gran Signore paladino che guidò la Crociata d'Argento contro il Re dei Lich."
+      "riga": 7,
+      "colonna": 0,
+      "testo": "La professione che prepara pietanze capaci di fornire benefici temporanei."
     },
     {
       "numero": 13,
-      "direzione": "verticale",
+      "direzione": "orizzontale",
       "riga": 9,
-      "colonna": 14,
-      "testo": "Gli antichi elfi trasformati in creature marine dopo la Separazione."
+      "colonna": 0,
+      "testo": "La cabala di stregoni orchi guidata da Gul'dan e legata alla magia demoniaca."
     },
     {
       "numero": 14,
-      "direzione": "orizzontale",
-      "riga": 10,
-      "colonna": 1,
-      "testo": "L'esercito demoniaco guidato dal titano caduto, deciso a corrompere o distruggere i mondi."
+      "direzione": "verticale",
+      "riga": 11,
+      "colonna": 3,
+      "testo": "Il cratere primordiale di Kalimdor popolato da dinosauri e piante gigantesche."
     },
     {
       "numero": 15,
       "direzione": "orizzontale",
-      "riga": 13,
-      "colonna": 6,
-      "testo": "Il bacino verdeggiante di Nordania, ricco di vita e protetto dai custodi titanici."
+      "riga": 11,
+      "colonna": 5,
+      "testo": "La professione che applica poteri magici a equipaggiamento e accessori."
     },
     {
       "numero": 16,
       "direzione": "orizzontale",
-      "riga": 14,
-      "colonna": 0,
-      "testo": "La foresta verdeggiante che circonda la capitale umana e ospita i primi avventurieri."
+      "riga": 13,
+      "colonna": 1,
+      "testo": "L'esercito demoniaco guidato dal titano caduto, deciso a corrompere o distruggere i mondi."
     },
     {
       "numero": 17,
+      "direzione": "verticale",
+      "riga": 13,
+      "colonna": 9,
+      "testo": "Gli antichi elfi trasformati in creature marine dopo la Separazione."
+    },
+    {
+      "numero": 18,
       "direzione": "orizzontale",
-      "riga": 16,
-      "colonna": 0,
-      "testo": "La cabala di stregoni orchi guidata da Gul'dan e legata alla magia demoniaca."
+      "riga": 15,
+      "colonna": 1,
+      "testo": "La regione settentrionale di Nordania che ospita la roccaforte del sovrano del Flagello."
     }
   ]
 }
