@@ -12,6 +12,11 @@ in orizzontale e verticale) e conta quelle presenti nel pool. Poi mostra un
 riepilogo per pool: quante parole distinte sono usate su tutti i puzzle
 del tema, e quali pool non hanno ancora nessun puzzle.
 
+Alla fine scrive le stesse statistiche in strumenti/statistiche.json
+(formato deterministico, senza timestamp), letta dalla pagina
+statistiche.html del sito: rigenerare i puzzle senza cambiare l'uso delle
+parole non produce diff in git.
+
 Uso:
     python3 parole_usate.py
 """
@@ -21,6 +26,7 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent.parent
 POOL_DIR = BASE / "strumenti" / "pool"
 PUZZLE_DIR = BASE / "puzzle"
+PERCORSO_JSON = BASE / "strumenti" / "statistiche.json"
 
 
 def carica_pool():
@@ -87,14 +93,17 @@ def main():
 
         usate, numeri = per_pool.setdefault(nome_pool, [set(), []])
         usate.update(nel_pool)
-        numeri.append(percorso.stem.split("-")[0])
+        # id completo del puzzle (uguale al nome del file senza estensione):
+        # serve alla pagina delle statistiche per linkare il cruciverba
+        numeri.append(percorso.stem)
 
     print("\nRiepilogo per pool (parole distinte usate su tutti i puzzle del tema)")
     for nome in sorted(per_pool):
         usate, numeri = per_pool[nome]
         totale = len(pools[nome])
         percentuale = round(100 * len(usate) / totale)
-        print(f"  {nome}: {len(usate)}/{totale} ({percentuale}%) — puzzle {', '.join(numeri)}")
+        numeri_brevi = ", ".join(n.split("-")[0] for n in numeri)
+        print(f"  {nome}: {len(usate)}/{totale} ({percentuale}%) — puzzle {numeri_brevi}")
 
     senza_puzzle = sorted(set(pools) - set(per_pool))
     if senza_puzzle:
@@ -102,6 +111,37 @@ def main():
 
     if non_trovati:
         print(f"\nFile puzzle senza pool corrispondente: {', '.join(non_trovati)}")
+
+    scrivi_json(per_pool, pools, senza_puzzle, non_trovati)
+
+
+def scrivi_json(per_pool, pools, senza_puzzle, non_trovati):
+    """Scrive le statistiche in strumenti/statistiche.json, nel formato
+    letto dalla pagina statistiche.html del sito.
+
+    Output deterministico (nessun timestamp): rigenerare senza modifiche
+    all'uso delle parole non produce diff in git.
+    """
+    documento = {
+        "pool": [],
+        "senza_puzzle": senza_puzzle,
+        "senza_pool": non_trovati,
+    }
+    for nome in sorted(per_pool):
+        usate, numeri = per_pool[nome]
+        totale = len(pools[nome])
+        documento["pool"].append({
+            "nome": nome,
+            "usate": len(usate),
+            "totale": totale,
+            "percentuale": round(100 * len(usate) / totale),
+            "puzzle": sorted(numeri),
+        })
+    PERCORSO_JSON.write_text(
+        json.dumps(documento, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
+    print(f"\nScritte statistiche in {PERCORSO_JSON}")
 
 
 if __name__ == "__main__":

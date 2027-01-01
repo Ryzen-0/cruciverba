@@ -362,6 +362,23 @@ main {
   font-weight: bold;
 }
 
+/* Link discreto alle statistiche dei pool, nel footer della home */
+.link-statistiche {
+  margin: 0.5rem 0 0;
+  font-weight: normal;
+  font-size: 0.85rem;
+}
+
+.link-statistiche a {
+  color: var(--grigio);
+  text-decoration: none;
+}
+
+.link-statistiche a:hover {
+  color: var(--rosso);
+  text-decoration: underline;
+}
+
 /* ---------- banner ---------- */
 
 .banner {
@@ -509,6 +526,95 @@ main {
 
 .toast.errore {
   background: var(--rosso);
+}
+
+/* ---------- pagina statistiche dei pool ---------- */
+
+/* main è flex (griglia + pannello indizi): sulla pagina statistiche la
+   colonna unica va sovrascritta, il contenuto è a block. */
+.pagina-statistiche main {
+  display: block;
+}
+
+.torna-indietro {
+  display: inline-block;
+  margin: 0 0 0.8rem;
+  color: #fff;
+  font-weight: 600;
+}
+
+.pool-riga {
+  background: var(--carta);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  margin-bottom: 0.8rem;
+}
+
+.pool-intestazione {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.pool-nome {
+  font-weight: 700;
+}
+
+.pool-conteggio {
+  color: var(--grigio);
+  font-size: 0.9rem;
+}
+
+.pool-barra {
+  height: 0.5rem;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.08);
+  margin: 0.45rem 0 0.5rem;
+  overflow: hidden;
+}
+
+.pool-barra-riempita {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  background: linear-gradient(90deg, var(--rosso), var(--rosso-scuro));
+}
+
+.pool-puzzle {
+  font-size: 0.9rem;
+}
+
+.pool-puzzle-etichetta {
+  color: var(--grigio);
+}
+
+.pool-separatore {
+  color: var(--grigio);
+}
+
+.pool-puzzle a {
+  color: var(--rosso);
+  font-weight: 600;
+}
+
+.avviso-pool,
+.errore {
+  color: var(--rosso-scuro);
+  font-weight: 600;
+}
+
+.fonte-statistiche {
+  margin-top: 1.2rem;
+  color: var(--grigio);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.fonte-statistiche code {
+  font-size: 0.95em;
 }
 
 /* ---------- responsive ---------- */

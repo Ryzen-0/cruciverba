@@ -7,9 +7,11 @@ Cruciverba in italiano, con motore di gioco separato dai dati.
 ```
 cruciverba/
 ├── index.html              # pagina principale (entry point)
+├── statistiche.html        # pagina delle statistiche di copertura dei pool
 ├── assets/
 │   ├── stile.css           # stile
 │   ├── motore.js           # motore di gioco (non conosce il contenuto)
+│   ├── statistiche.js      # rendering delle statistiche dei pool
 │   ├── codice.js           # codec del codice di ripresa portatile (funzioni pure)
 │   └── lz-string.min.js    # LZ-String 1.5.0 (MIT), vendorizzato per i codici
 ├── puzzle/
@@ -20,6 +22,8 @@ cruciverba/
 │   └── 004-manga.json      # dati del puzzle "Manga" (indipendente)
 └── strumenti/
     ├── genera_puzzle.py    # generatore/validatore per nuovi puzzle
+    ├── parole_usate.py     # statistiche di copertura dei pool (scrive statistiche.json)
+    ├── statistiche.json    # statistiche precalcolate, lette da statistiche.html
     ├── test_codice.js      # test del codec (Deno): deno run --allow-read ...
     └── pool/
         ├── natale.json       # pool di parole del tema natalizio (default)
@@ -55,6 +59,20 @@ refresh).
 - **Pulisci**: azzera la griglia
 - Progresso e banner di completamento con tempo
 - Salvataggio automatico per puzzle (localStorage)
+
+## Statistiche dei pool
+
+La pagina `statistiche.html` (link nel footer della home) mostra, per ogni
+pool di definizioni, quante parole distinte sono usate su tutti i puzzle
+dello stesso tema. I dati sono precalcolati da `strumenti/parole_usate.py`,
+che li scrive in `strumenti/statistiche.json` (output deterministico, senza
+timestamp): dopo aver aggiunto o rigenerato un puzzle, rigenerare le
+statistiche con
+
+    python3 strumenti/parole_usate.py
+
+Lo script stampa lo stesso riepilogo anche in console, con l'avviso sulle
+eventuali parole fuori pool.
 
 ## Schema JSON di un puzzle
 

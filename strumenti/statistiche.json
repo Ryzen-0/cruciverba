@@ -1,0 +1,124 @@
+{
+  "pool": [
+    {
+      "nome": "alita",
+      "usate": 44,
+      "totale": 134,
+      "percentuale": 33,
+      "puzzle": [
+        "017-alita",
+        "018-alita",
+        "019-alita"
+      ]
+    },
+    {
+      "nome": "finalfantasy",
+      "usate": 29,
+      "totale": 82,
+      "percentuale": 35,
+      "puzzle": [
+        "010-finalfantasy"
+      ]
+    },
+    {
+      "nome": "goonies",
+      "usate": 41,
+      "totale": 89,
+      "percentuale": 46,
+      "puzzle": [
+        "015-goonies",
+        "016-goonies"
+      ]
+    },
+    {
+      "nome": "harrypotter",
+      "usate": 57,
+      "totale": 261,
+      "percentuale": 22,
+      "puzzle": [
+        "001-harrypotter",
+        "002-harrypotter",
+        "003-harrypotter",
+        "005-harrypotter"
+      ]
+    },
+    {
+      "nome": "ralphspaccatutto",
+      "usate": 26,
+      "totale": 75,
+      "percentuale": 35,
+      "puzzle": [
+        "006-ralphspaccatutto"
+      ]
+    },
+    {
+      "nome": "readyplayer",
+      "usate": 51,
+      "totale": 104,
+      "percentuale": 49,
+      "puzzle": [
+        "011-readyplayer",
+        "012-readyplayer"
+      ]
+    },
+    {
+      "nome": "retrogaming",
+      "usate": 27,
+      "totale": 110,
+      "percentuale": 25,
+      "puzzle": [
+        "009-retrogaming"
+      ]
+    },
+    {
+      "nome": "ritornoalfuturo",
+      "usate": 30,
+      "totale": 94,
+      "percentuale": 32,
+      "puzzle": [
+        "013-ritornoalfuturo",
+        "014-ritornoalfuturo"
+      ]
+    },
+    {
+      "nome": "signoredeglianelli",
+      "usate": 58,
+      "totale": 177,
+      "percentuale": 33,
+      "puzzle": [
+        "004-signoredeglianelli",
+        "020-signoredeglianelli",
+        "021-signoredeglianelli"
+      ]
+    },
+    {
+      "nome": "streetfighter",
+      "usate": 50,
+      "totale": 71,
+      "percentuale": 70,
+      "puzzle": [
+        "007-streetfighter",
+        "022-streetfighter"
+      ]
+    },
+    {
+      "nome": "warcraft",
+      "usate": 19,
+      "totale": 194,
+      "percentuale": 10,
+      "puzzle": [
+        "008-warcraft"
+      ]
+    }
+  ],
+  "senza_puzzle": [
+    "cartoni",
+    "informatica",
+    "manga",
+    "marvel",
+    "mtg",
+    "natale",
+    "topolino"
+  ],
+  "senza_pool": []
+}

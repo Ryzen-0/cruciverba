@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cruciverba — Statistiche dei pool</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23b3202e'/><text x='50' y='68' font-size='55' text-anchor='middle' fill='white' font-family='serif' font-weight='bold'>C</text></svg>">
+  <link rel="stylesheet" href="assets/stile.css?v=13">
+</head>
+<body class="pagina-statistiche">
+  <header>
+    <h1>Cruciverba — Statistiche dei pool</h1>
+    <p class="sottotitolo">
+      Copertura di ogni pool di definizioni nei puzzle pubblicati: parole
+      distinte usate su tutti i puzzle dello stesso tema.
+    </p>
+    <p><a class="torna-indietro" href="index.html">← Torna al cruciverba</a></p>
+  </header>
+
+  <main>
+    <div id="statistiche" aria-busy="true" aria-live="polite">
+      <p>Caricamento delle statistiche…</p>
+    </div>
+    <p class="fonte-statistiche">
+      Dati calcolati da <code>strumenti/parole_usate.py</code> sul repository
+      del gioco.
+    </p>
+  </main>
+
+  <script src="assets/statistiche.js?v=13"></script>
+</body>
+</html>
