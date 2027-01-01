@@ -4,7 +4,7 @@
   "parole": [
     {
       "parola": "SILENTE",
-      "definizione": "Il preside dalla lunga barba bianca di Hogwarts, l'unico mago che Voldemort temeva (Albus)"
+      "definizione": "Il preside dalla lunga barba bianca di Hogwarts, l'unico mago che Voldemort temeva"
     },
     {
       "parola": "ALBUS",
@@ -12,7 +12,7 @@
     },
     {
       "parola": "PITON",
-      "definizione": "Il maestro di pozioni di Hogwarts, dal doppio gioco, segretamente leale a Harry (Severus)"
+      "definizione": "Il maestro di pozioni di Hogwarts, dal doppio gioco, segretamente leale a Harry"
     },
     {
       "parola": "VOLDEMORT",
@@ -20,7 +20,7 @@
     },
     {
       "parola": "RON",
-      "definizione": "Il migliore amico di Harry, sesto dei fratelli Weasley, rosso di capelli e di famiglia numerosa"
+      "definizione": "Il migliore amico di Harry, sesto figlio maschio dei Weasley, rosso di capelli e di famiglia numerosa"
     },
     {
       "parola": "GINNY",
@@ -36,7 +36,7 @@
     },
     {
       "parola": "WEASLEY",
-      "definizione": "La famiglia di maghi rossi di capelli, povera ma unita, di cui Ron è il sesto figlio"
+      "definizione": "La famiglia di maghi rossi di capelli, povera ma unita, di cui Ron è il sesto figlio maschio"
     },
     {
       "parola": "MALFOY",
@@ -172,7 +172,7 @@
     },
     {
       "parola": "SAMBUCO",
-      "definizione": "Il legno della bacchetta leggendaria associata a una delle tre Reliquie della Morte."
+      "definizione": "Il legno della bacchetta leggendaria associata a uno dei Doni della Morte."
     },
     {
       "parola": "MANGIAMORTE",
@@ -281,6 +281,10 @@
     {
       "parola": "WINGARDIUMLEVIOSA",
       "definizione": "L'incantesimo che permette di far levitare oggetti."
+    },
+    {
+      "parola": "LEVIOSA",
+      "definizione": "La seconda parola della celebre formula di levitazione insegnata da Vitious"
     },
     {
       "parola": "FELIXFELICIS",
@@ -472,7 +476,7 @@
     },
     {
       "parola": "SERPENTESE",
-      "definizione": "La capacità rara di parlare con i serpenti"
+      "definizione": "La lingua che sa parlare un rettilofono"
     },
     {
       "parola": "DONI",
@@ -492,11 +496,11 @@
     },
     {
       "parola": "COPPA",
-      "definizione": "L'Horcrux di Tosca Tassorosso custodito nella Gringott"
+      "definizione": "L'Horcrux di Tosca Tassorosso custodito presso la banca Gringott"
     },
     {
       "parola": "DIADEMA",
-      "definizione": "L'Horcrux di Priscilla Corvonero nascosto nella Stanza"
+      "definizione": "L'Horcrux di Priscilla Corvonero nascosto nella Stanza delle Necessità"
     },
     {
       "parola": "GRINGOTT",
@@ -548,7 +552,7 @@
     },
     {
       "parola": "LAGO",
-      "definizione": "Lo specchio d'acqua di Hogwarts abitato da Piovra e Tritoni"
+      "definizione": "Lo specchio d'acqua di Hogwarts abitato da Piovra, Sirene e popolo dell'acqua"
     },
     {
       "parola": "FORESTA",
@@ -692,7 +696,7 @@
     },
     {
       "parola": "OBLIVION",
-      "definizione": "La formula italiana dell'incantesimo che cancella o modifica i ricordi."
+      "definizione": "L'incantesimo di memoria, usato per cancellare o modificare i ricordi."
     },
     {
       "parola": "ALOHOMORA",
@@ -739,8 +743,8 @@
       "definizione": "Crea duplicati magici di un oggetto"
     },
     {
-      "parola": "LACARNUMINFLAMARI",
-      "definizione": "La formula cinematografica usata per incendiare il mantello di un insegnante durante una partita di Quidditch."
+      "parola": "LACARNUMINFLAMARE",
+      "definizione": "La formula usata per incendiare il mantello di un insegnante durante una partita di Quidditch."
     },
     {
       "parola": "MOBILICORPUS",
@@ -928,7 +932,7 @@
     },
     {
       "parola": "ARABELLA",
-      "definizione": "Figg, vicina di casa dei Dursley e Magonò legata all'Ordine della Fenice."
+      "definizione": "Figg, vicina di casa dei Dursley e Magono legata all'Ordine della Fenice."
     },
     {
       "parola": "STRILLETTERA",
@@ -1037,10 +1041,6 @@
     {
       "parola": "MANTICORA",
       "definizione": "La creatura simile a un incrocio tra crostaceo e scorpione che fa da guardiana alla prigione magica tedesca di Erkstag."
-    },
-    {
-      "parola": "GUILIN",
-      "definizione": "La località cinese dove avviene la nascita dei gemelli magici"
     }
   ]
 }

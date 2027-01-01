@@ -14,6 +14,10 @@
         15
       ],
       [
+        0,
+        16
+      ],
+      [
         1,
         0
       ],
@@ -74,6 +78,10 @@
         15
       ],
       [
+        1,
+        16
+      ],
+      [
         2,
         0
       ],
@@ -312,6 +320,10 @@
       [
         9,
         15
+      ],
+      [
+        9,
+        16
       ],
       [
         10,
@@ -391,6 +403,10 @@
       ],
       [
         12,
+        14
+      ],
+      [
+        12,
         15
       ],
       [
@@ -432,6 +448,10 @@
       [
         13,
         13
+      ],
+      [
+        13,
+        14
       ],
       [
         13,
@@ -491,6 +511,10 @@
       ],
       [
         15,
+        14
+      ],
+      [
+        15,
         15
       ],
       [
@@ -503,28 +527,32 @@
       ],
       [
         16,
+        14
+      ],
+      [
+        16,
         15
       ]
     ]
   },
   "soluzione": [
-    "EXPECTOPATRONUM.W",
-    "..E.............I",
-    "..T.NOTTETEMPO..N",
-    "C.R...H.S..A....G",
-    "O.I...E.E..N.G..A",
-    "D.F.S.S.RAPTOR..R",
-    "A.I.E.E.C..E.I..D",
-    "LACARNUMINFLAMARI",
-    "I.U.P.S.T..L.M..U",
-    "S.S.E...O..O.S..M",
+    "EXPECTOPATRONUM..",
+    "..E..............",
+    "..T.NOTTETEMPO..D",
+    "C.R...H.S..A....U",
+    "O.I...E.E..N.G..R",
+    "D.F.S.S.RAPTOR..S",
+    "A.I.E.E.C..E.I..L",
+    "LACARNUMINFLAMARE",
+    "I.U.P.S.T..L.M..Y",
+    "S.S.E...O..O.S...",
     "C.TINA.L..R..O..L",
     "I.O.T.MEZZOSANGUE",
-    "A.T.E..T..N.C.U.V",
-    "..A.S..A....C.I.I",
+    "A.T.E..T..N.C...V",
+    "..A.S..A....C...I",
     "POLVERE.CONSIGLIO",
-    "..U.........O.I.S",
-    "TESTADIPORCO..N.A"
+    "..U.........O...S",
+    "TESTADIPORCO....A"
   ],
   "indizi": [
     {
@@ -543,38 +571,38 @@
     },
     {
       "numero": 3,
-      "direzione": "verticale",
-      "riga": 0,
-      "colonna": 16,
-      "testo": "L'incantesimo che permette di far levitare oggetti."
-    },
-    {
-      "numero": 4,
       "direzione": "orizzontale",
       "riga": 2,
       "colonna": 4,
       "testo": "L'autobus notturno viola a tre piani per maghi in difficoltà"
     },
     {
-      "numero": 5,
+      "numero": 4,
       "direzione": "verticale",
       "riga": 2,
       "colonna": 6,
       "testo": "Il fratello maggiore di Newt Scamander, celebre Auror"
     },
     {
-      "numero": 6,
+      "numero": 5,
       "direzione": "verticale",
       "riga": 2,
       "colonna": 8,
       "testo": "Il gruppo segreto di difesa addestrato da Harry (E.S.)"
     },
     {
-      "numero": 7,
+      "numero": 6,
       "direzione": "verticale",
       "riga": 2,
       "colonna": 11,
       "testo": "Uno dei Doni della Morte: il capo d'abbigliamento che rende invisibili, tramandato nella famiglia Potter"
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 16,
+      "testo": "La famiglia babbana composta da Vernon, Petunia e Dudley"
     },
     {
       "numero": 8,
@@ -595,7 +623,7 @@
       "direzione": "verticale",
       "riga": 5,
       "colonna": 4,
-      "testo": "La capacità rara di parlare con i serpenti"
+      "testo": "La lingua che sa parlare un rettilofono"
     },
     {
       "numero": 11,
@@ -609,7 +637,7 @@
       "direzione": "orizzontale",
       "riga": 7,
       "colonna": 0,
-      "testo": "La formula cinematografica usata per incendiare il mantello di un insegnante durante una partita di Quidditch."
+      "testo": "La formula usata per incendiare il mantello di un insegnante durante una partita di Quidditch."
     },
     {
       "numero": 13,
@@ -634,24 +662,24 @@
     },
     {
       "numero": 16,
+      "direzione": "verticale",
+      "riga": 10,
+      "colonna": 16,
+      "testo": "La seconda parola della celebre formula di levitazione insegnata da Vitious"
+    },
+    {
+      "numero": 17,
       "direzione": "orizzontale",
       "riga": 11,
       "colonna": 6,
       "testo": "Mago con genitori in parte maghi e in parte Babbani"
     },
     {
-      "numero": 17,
+      "numero": 18,
       "direzione": "verticale",
       "riga": 11,
       "colonna": 12,
       "testo": "Richiama un oggetto a distanza"
-    },
-    {
-      "numero": 18,
-      "direzione": "verticale",
-      "riga": 11,
-      "colonna": 14,
-      "testo": "La località cinese dove avviene la nascita dei gemelli magici"
     },
     {
       "numero": 19,
