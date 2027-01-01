@@ -116,7 +116,7 @@ Note:
    ```bash
    cd strumenti
    python3 genera_puzzle.py --pool pool/estate.json --righe 11 --colonne 11 \
-       --output ../puzzle/003-estate.json --seed 123 --tentativi 400 \
+       --output ../puzzle/003-estate.json --seed 123 --tentativi 50 \
        --titolo "Estate" --sottotitolo "Cruciverba delle vacanze" --difficolta "Medio"
    ```
 
@@ -126,7 +126,7 @@ Note:
    Con `--tutti-i-pool` invece vengono uniti automaticamente **tutti** i file
    `.json` della cartella `pool/`, senza doverli elencare: il generatore
    piazza solo le parole che stanno in griglia. Con molti pool la ricerca è
-   più lenta: conviene ridurre `--tentativi` (es. 200–400).
+   più lenta: conviene ridurre `--tentativi` (es. 50).
    Il seed è riproducibile: stesso seed + stesso pool = stesso puzzle.
    Il plot in console mostra la griglia e la numerazione.
 3. Aggiungi la voce in `puzzle/indice.json`:
