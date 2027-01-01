@@ -443,7 +443,7 @@ def costruisci_json(piazzamenti, pool, griglia, righe, colonne, meta):
 
 
 def stampa_griglia(griglia, righe, colonne):
-    intestazione = "    " + "".join(f"{c % 10}" for c in range(colonne))
+    intestazione = "     " + "".join(f"{c % 10}" for c in range(colonne))
     print(intestazione)
     for r in range(righe):
         riga = "".join(ch or "." for ch in griglia[r])
