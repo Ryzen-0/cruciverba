@@ -70,17 +70,9 @@ async function avvia() {
     contenitore.textContent = "";
     for (const voce of dati.pool || []) contenitore.appendChild(rigaPool(voce));
 
-    /* Gli avvisi dello script, riportati in pagina */
-    const senzaPuzzle = dati.senza_puzzle || [];
-    if (senzaPuzzle.length > 0) {
-      contenitore.appendChild(
-        nodo(
-          "p",
-          "avviso-pool",
-          "Pool senza ancora puzzle: " + senzaPuzzle.join(", ")
-        )
-      );
-    }
+    /* Gli avvisi dello script, riportati in pagina. I pool senza puzzle
+       non si mostrano (scelti dall'autore del sito): restano solo
+       nell'output dello script in console. */
     const senzaPool = dati.senza_pool || [];
     if (senzaPool.length > 0) {
       contenitore.appendChild(

@@ -12,7 +12,7 @@ in orizzontale e verticale) e conta quelle presenti nel pool. Poi mostra un
 riepilogo per pool: quante parole distinte sono usate su tutti i puzzle
 del tema, e quali pool non hanno ancora nessun puzzle.
 
-Alla fine scrive le stesse statistiche in strumenti/statistiche.json
+Alla fine scrive le statistiche dei pool in strumenti/statistiche.json
 (formato deterministico, senza timestamp), letta dalla pagina
 statistiche.html del sito: rigenerare i puzzle senza cambiare l'uso delle
 parole non produce diff in git.
@@ -112,19 +112,20 @@ def main():
     if non_trovati:
         print(f"\nFile puzzle senza pool corrispondente: {', '.join(non_trovati)}")
 
-    scrivi_json(per_pool, pools, senza_puzzle, non_trovati)
+    scrivi_json(per_pool, pools, non_trovati)
 
 
-def scrivi_json(per_pool, pools, senza_puzzle, non_trovati):
+def scrivi_json(per_pool, pools, non_trovati):
     """Scrive le statistiche in strumenti/statistiche.json, nel formato
     letto dalla pagina statistiche.html del sito.
 
-    Output deterministico (nessun timestamp): rigenerare senza modifiche
-    all'uso delle parole non produce diff in git.
+    Il riepilogo dei pool senza ancora puzzle resta solo nell'output in
+    console (la pagina non lo mostra). Output deterministico (nessun
+    timestamp): rigenerare senza modifiche all'uso delle parole non
+    produce diff in git.
     """
     documento = {
         "pool": [],
-        "senza_puzzle": senza_puzzle,
         "senza_pool": non_trovati,
     }
     for nome in sorted(per_pool):
