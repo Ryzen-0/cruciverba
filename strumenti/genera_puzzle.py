@@ -515,7 +515,8 @@ def main():
                          "utile per un nuovo puzzle dello stesso tema. Se la griglia "
                          "resta troppo rada (sotto il "
                          f"{DENSITA_MINIMA}%% di celle bianche) riprova ammettendo "
-                         "anche le parole già usate")
+                         "anche le parole già usate; in questo caso, tra tutti i "
+                         "tentativi, viene scelto quello con più parole mai usate")
     args = ap.parse_args()
 
     percorsi_pool = [Path(p) for p in args.pool] if args.pool else [POOL_PREDEFINITO]
@@ -543,14 +544,26 @@ def main():
               f"non piazzabili: {', '.join(troppo_lunghe)}")
         pool_completo = [voce for voce in pool_completo if len(voce[0]) <= limite]
         pool = [voce for voce in pool if len(voce[0]) <= limite]
+    # In modalità --solo-mai-usate ricordo quali parole mai usate sono
+    # piazzabili su questa griglia: servono per la scelta del fallback e per
+    # il riepilogo finale.
+    mai_usate_piazzabili = ({v[0] for v in mai_usate if len(v[0]) <= limite}
+                            if args.solo_mai_usate else set())
     rng = random.Random(args.seed)
 
-    def genera(pool_corrente):
-        """Esegue --tentativi prove con il pool indicato e restituisce il migliore."""
+    def genera(pool_corrente, chiave=None):
+        """Esegue --tentativi prove con il pool indicato e restituisce il migliore.
+
+        Con `chiave` (funzione candidato -> valore confrontabile) la scelta del
+        candidato migliore usa quella chiave; altrimenti il punteggio (lettere
+        totali, numero parole).
+        """
+        if chiave is None:
+            chiave = lambda c: c[0]
         migliore = None
         for _ in range(max(1, args.tentativi)):
             candidato = prova(rng, pool_corrente, args.righe, args.colonne)
-            if migliore is None or candidato[0] > migliore[0]:
+            if migliore is None or chiave(candidato) > chiave(migliore):
                 migliore = candidato
         return migliore
 
@@ -579,7 +592,11 @@ def main():
             print(f"Griglia troppo rada ({densita}% di celle bianche, sotto la "
                   f"soglia del {DENSITA_MINIMA}%): riprovo con tutto il pool, "
                   f"anche le parole già usate")
-            candidato = genera(pool_completo)
+            # Fra i --tentativi prove scelgo la griglia che piazza più parole
+            # mai usate (a parità, il punteggio): così le parole rimaste del
+            # pool vengono consumate il più possibile.
+            candidato = genera(pool_completo, lambda c: (
+                sum(1 for p in c[2] if p[0] in mai_usate_piazzabili), c[0]))
             if ((celle_bianche(candidato), len(candidato[2]))
                     > (celle_bianche(migliore), len(migliore[2]))):
                 migliore = candidato
@@ -611,6 +628,9 @@ def main():
     print(f"Griglia {args.righe}x{args.colonne} — parole piazzate: {len(piazzamenti)}/{len(pool)}")
     print(f"Lettere: {tot_caselle} ({100 * tot_caselle // (args.righe * args.colonne)}% "
           f"celle bianche) — punteggio: {punteggio} — seed: {args.seed}")
+    if args.solo_mai_usate and mai_usate_piazzabili:
+        n_mai = sum(1 for p in piazzamenti if p[0] in mai_usate_piazzabili)
+        print(f"Parole mai usate: {n_mai}/{len(mai_usate_piazzabili)}")
     print()
     stampa_griglia(griglia, args.righe, args.colonne)
     print()

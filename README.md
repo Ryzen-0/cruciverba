@@ -150,7 +150,10 @@ Note:
    Se però le parole mai usate sono poche e la griglia resta troppo rada
    (sotto il 45% di celle bianche, troppi buchi neri), il generatore
    riprova automaticamente con tutto il pool, ammettendo anche le parole
-   già usate: è l'unico caso in cui queste tornano disponibili.
+   già usate: è l'unico caso in cui queste tornano disponibili. In questo
+   caso, fra tutti i `--tentativi` prove viene scelta la griglia che piazza
+   **più parole mai usate** (a parità, la migliore in assoluto), così da
+   consumare il più possibile le parole rimaste del pool.
    Il seed è riproducibile: stesso seed + stesso pool = stesso puzzle.
    Il plot in console mostra la griglia e la numerazione.
 3. Aggiungi la voce in `puzzle/indice.json`:
