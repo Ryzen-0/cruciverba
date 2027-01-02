@@ -129,6 +129,18 @@ Note:
    Regole: parole A–Z **senza accenti** (gli accenti vengono rimossi
    automaticamente), almeno 3 lettere, definizione obbligatoria. Duplicati
    e parole troppo corte vengono ignorati con un avviso; il resto è errore.
+   La chiave facoltativa `"condivise"` (stringa o lista di **nomi** di pool
+   in `strumenti/pool/`, estensione `.json` facoltativa) indica altri pool
+   le cui parole vengono considerate come parte di questo, come se stessero
+   nello stesso file — utile per le parole condivise tra più temi, ad
+   esempio `"condivise": "terra-di-mezzo-condivisi"`. Esiste anche
+   `"include"` (stringa o lista di **percorsi**, relativi alla cartella del
+   file pool o assoluti), equivalente ma con percorsi espliciti. I pool
+   collegati possono essere a loro volta collegati ad altri (un collegamento
+   che ricade su se stesso è un errore); a parità di parola prevale la
+   definizione del file che li elenca, e i duplicati sono ignorati con un
+   avviso. Vale anche per `parole_usate.py`: le statistiche di copertura
+   usano il pool effettivo, condiviso compreso.
 2. Genera e prova seed diversi finché la griglia è soddisfacente:
 
    ```bash

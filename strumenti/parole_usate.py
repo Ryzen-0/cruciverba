@@ -29,14 +29,63 @@ PUZZLE_DIR = BASE / "puzzle"
 PERCORSO_JSON = BASE / "strumenti" / "statistiche.json"
 
 
+def parole_pool(percorso, _stack=()):
+    """Parole del file pool più quelle dei file indicati in 'condivise'/'include'.
+
+    'condivise' (stringa o lista di NOMI di pool, estensione '.json'
+    facoltativa) e 'include' (stringa o lista di PERCORSI, relativi alla
+    cartella del file) vengono risolti in modo ricorsivo: le parole
+    condivise contano come parte del pool che le include, perché i puzzle
+    sono generati dall'unione. Gli errori non sono fatali (è uno strumento
+    di statistiche): si avvisa e si continua.
+    """
+    try:
+        dati = json.loads(percorso.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as e:
+        print(f"Avviso: {percorso.name} ignorato ({e})")
+        return set()
+    voci = dati if isinstance(dati, list) else dati.get("parole", [])
+    parole = {voce["parola"] if isinstance(voce, dict) else voce for voce in voci}
+    if isinstance(dati, list):
+        aggiunte = []
+    else:
+        aggiunte = [(n if n.endswith(".json") else n + ".json")
+                    for n in _lista_testo(dati.get("condivise"), "condivise", percorso)]
+        aggiunte += _lista_testo(dati.get("include"), "include", percorso)
+    stack = _stack + (percorso.resolve(),)
+    for inc in aggiunte:
+        percorso_inc = Path(inc)
+        if not percorso_inc.is_absolute():
+            percorso_inc = percorso.parent / percorso_inc
+        if percorso_inc.resolve() in stack:
+            print(f"Avviso: include ciclico in {percorso.name}, ignorato: {inc}")
+            continue
+        parole |= parole_pool(percorso_inc, stack)
+    return parole
+
+
+def _lista_testo(valore, chiave, percorso):
+    """Valore facoltativo 'stringa o lista di stringhe' → lista (vuota se assente)."""
+    if valore is None:
+        return []
+    if isinstance(valore, str):
+        valore = [valore]
+    if not isinstance(valore, list) or not all(isinstance(x, str) for x in valore):
+        print(f"Avviso: {percorso.name}: '{chiave}' non valido (stringa o lista), ignorato")
+        return []
+    return valore
+
+
 def carica_pool():
-    """Nome del pool (senza estensione) -> insieme delle sue parole."""
+    """Nome del pool (senza estensione) -> insieme delle sue parole.
+
+    Per i pool con 'condivise' o 'include' l'insieme comprende anche le
+    parole dei file collegati (il pool efectivo con cui il generatore
+    crea i puzzle).
+    """
     pools = {}
     for percorso in sorted(POOL_DIR.glob("*.json")):
-        dati = json.loads(percorso.read_text(encoding="utf-8"))
-        voci = dati if isinstance(dati, list) else dati.get("parole", [])
-        parole = {voce["parola"] if isinstance(voce, dict) else voce for voce in voci}
-        pools[percorso.stem] = parole
+        pools[percorso.stem] = parole_pool(percorso)
     return pools
 
 

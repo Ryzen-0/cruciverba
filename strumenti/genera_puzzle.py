@@ -65,11 +65,33 @@ def normalizza_parola(testo):
     return "".join(ch for ch in s if not unicodedata.combining(ch))
 
 
-def carica_pool(percorso):
+def normalizza_list_testo(valore, chiave, percorso):
+    """Valore facoltativo 'stringa o lista di stringhe' → lista (vuota se assente)."""
+    if valore is None:
+        return []
+    if isinstance(valore, str):
+        valore = [valore]
+    if not isinstance(valore, list) or not all(isinstance(x, str) for x in valore):
+        errore(f"{percorso}: '{chiave}' deve essere una stringa o una lista di stringhe")
+    return valore
+
+
+def carica_pool(percorso, _stack=()):
     """Legge e valida un file pool di parole.
 
     Formato atteso (vedi README):
-        {"tema": "...", "parole": [{"parola": "NOME", "definizione": "..."}]}
+        {"tema": "...", "condivise": ["nome-pool"], "include": ["file.json"],
+         "parole": [{"parola": "NOME", "definizione": "..."}]}
+
+    'condivise' (facoltativo) è una stringa o una lista di NOMI di pool in
+    strumenti/pool/ (estensione '.json' facoltativa): utile per le parole
+    condivise tra più temi. 'include' (facoltativo) è una stringa o una
+    lista di PERCORSI verso altri file pool — relativi alla cartella di
+    questo file, o assoluti. Le parole dei file indicati fanno parte di
+    questo pool, come se stessero nello stesso file (a parità di parola
+    prevale la definizione di questo file; i duplicati dei file aggiunti
+    sono ignorati con un avviso). Gli include possono essere annidati; un
+    include che ricade su se stesso è un errore.
 
     Sono tollerate anche una lista di voci alla radice e le chiavi
     alternative 'testo'/'indizio'. Restituisce una lista di tuple
@@ -82,13 +104,19 @@ def carica_pool(percorso):
         errore(f"file pool non trovato: {percorso}")
     except json.JSONDecodeError as e:
         errore(f"JSON non valido in {percorso}: {e}")
+    include, condivise = [], []
     if isinstance(dati, dict):
         voci = dati.get("parole")
+        include = normalizza_list_testo(dati.get("include"), "include", percorso)
+        condivise = normalizza_list_testo(dati.get("condivise"), "condivise", percorso)
     elif isinstance(dati, list):
         voci = dati
     else:
         errore(f"{percorso}: atteso un oggetto con la chiave 'parole' o una lista")
-    if not isinstance(voci, list) or not voci:
+    if voci is None:
+        # un pool può limitarsi a includere altri file ("parole" assente)
+        voci = [] if (include or condivise) else None
+    if not isinstance(voci, list) or (not voci and not (include or condivise)):
         errore(f"{percorso}: nessuna parola trovata")
 
     pool, viste = [], set()
@@ -116,6 +144,35 @@ def carica_pool(percorso):
             continue
         viste.add(parola)
         pool.append((parola, definizione))
+
+    # Pool condivisi e inclusi: le loro parole si aggiungono a quelle del
+    # file corrente, che in caso di duplicato prevale (come in
+    # carica_pool_multiple). 'condivise' indica NOMI di pool nella cartella
+    # di questo file (estensione '.json' facoltativa); 'include' indica
+    # PERCORSI (relativi alla cartella del file, o assoluti).
+    aggiunte = [("Condivise", percorso.parent / (n if n.endswith(".json") else n + ".json"))
+                for n in condivise]
+    aggiunte += [("Include", Path(inc) if Path(inc).is_absolute() else percorso.parent / inc)
+                 for inc in include]
+    stack = _stack + (percorso.resolve(),)
+    for etichetta, percorso_inc in aggiunte:
+        if percorso_inc.resolve() in stack:
+            errore(f"include ciclico: {percorso_inc} ricade su se stesso")
+        nuove = carica_pool(percorso_inc, stack)
+        duplicati = 0
+        for parola, definizione in nuove:
+            if parola in viste:
+                duplicati += 1
+                print(f"Avviso: '{parola}' già presente nel pool, ignorata")
+                continue
+            viste.add(parola)
+            pool.append((parola, definizione))
+        print(f"{etichetta}: {percorso_inc} → +{len(nuove) - duplicati} "
+              f"{'parola' if len(nuove) - duplicati == 1 else 'parole'}"
+              + (f" ({duplicati} "
+                 f"{'duplicato ignorato' if duplicati == 1 else 'duplicati ignorati'})"
+                 if duplicati else ""))
+
     if not pool:
         errore(f"{percorso}: il pool non contiene parole utilizzabili")
     return pool
