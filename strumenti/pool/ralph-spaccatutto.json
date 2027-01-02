@@ -1,23 +1,8 @@
 {
-  "tema": "Ralph Spaccatutto e Ralph spacca Internet",
-  "descrizione": "Personaggi, videogiochi, luoghi e termini presenti nelle edizioni italiane di Ralph Spaccatutto e Ralph spacca Internet. I nomi sono riportati secondo la localizzazione italiana, mantenendo in originale quelli che nei film non vengono tradotti.",
+  "tema": "Ralph Spaccatutto",
+  "descrizione": "Personaggi, cabinati, luoghi e termini esclusivi del primo film Ralph Spaccatutto (2012), con localizzazione italiana ufficiale.",
+  "condivise": "_ralph-spaccatutto",
   "parole": [
-    {
-      "parola": "RALPH",
-      "definizione": "Il protagonista del cabinato che si stanca di essere considerato il cattivo e parte in cerca di una medaglia."
-    },
-    {
-      "parola": "VANELLOPE",
-      "definizione": "La giovane pilota di Sugar Rush che convive con un'anomalia del videogioco."
-    },
-    {
-      "parola": "FELIX",
-      "definizione": "L'eroe del cabinato che ripara con il suo martello i danni provocati dal protagonista."
-    },
-    {
-      "parola": "CALHOUN",
-      "definizione": "La sergente che guida i combattenti del gioco Hero's Duty contro gli invasori alieni."
-    },
     {
       "parola": "TURBO",
       "definizione": "Il pilota di un vecchio cabinato di corse che, per invidia, sabotò un gioco rivale."
@@ -111,14 +96,6 @@
       "definizione": "Gli insetti alieni che infestano il gioco sparatutto e minacciano i suoi soldati."
     },
     {
-      "parola": "LITWAK",
-      "definizione": "Il proprietario della sala giochi che spegne i cabinati a fine giornata."
-    },
-    {
-      "parola": "SUGARRUSH",
-      "definizione": "Il videogioco di corse con kart ambientato in un mondo fatto di dolci."
-    },
-    {
       "parola": "HEROSDUTY",
       "definizione": "Lo sparatutto in prima persona in cui la sergente combatte gli invasori."
     },
@@ -159,10 +136,6 @@
       "definizione": "Il fattorino in bicicletta protagonista di un videogioco arcade degli anni Ottanta."
     },
     {
-      "parola": "GLITCH",
-      "definizione": "Il difetto di programmazione che provoca scatti e spostamenti incontrollati nella pilota di Sugar Rush."
-    },
-    {
       "parola": "BELPOSTO",
       "definizione": "Il condominio del videogioco in cui il protagonista svolge il ruolo di demolire gli appartamenti."
     },
@@ -185,122 +158,6 @@
     {
       "parola": "MENTOS",
       "definizione": "Le caramelle che innescano l'eruzione del vulcano di bibita."
-    },
-    {
-      "parola": "SHANK",
-      "definizione": "La pilota esperta e carismatica che guida la banda del gioco di corse online."
-    },
-    {
-      "parola": "SISI",
-      "definizione": "L'algoritmo che dirige BuzzzTube e contribuisce a lanciare contenuti di tendenza."
-    },
-    {
-      "parola": "LESOTUTTE",
-      "definizione": "Il motore di ricerca pedante che aiuta i protagonisti a trovare informazioni in rete."
-    },
-    {
-      "parola": "JPSPAMLEY",
-      "definizione": "L'imprenditore del web che accompagna il protagonista nella rete oscura."
-    },
-    {
-      "parola": "DOPPIAFACCIA",
-      "definizione": "La creatura della rete oscura che vende un pericoloso programma informatico."
-    },
-    {
-      "parola": "ARTHUR",
-      "definizione": "Il virus d'insicurezza che replica i difetti trovati nei programmi e negli avatar."
-    },
-    {
-      "parola": "BUZZZTUBE",
-      "definizione": "La piattaforma video in cui i filmati del protagonista diventano virali."
-    },
-    {
-      "parola": "SLAUGHTERRACE",
-      "definizione": "Il gioco di corse online dal mondo urbano e post-apocalittico in cui gareggia la banda della pilota."
-    },
-    {
-      "parola": "EBAY",
-      "definizione": "Il sito di aste online in cui i protagonisti cercano il ricambio per il cabinato."
-    },
-    {
-      "parola": "FORSE",
-      "definizione": "L'assistente dell'algoritmo capo che tiene traccia delle preferenze e dei cuori degli utenti."
-    },
-    {
-      "parola": "PYRO",
-      "definizione": "Uno dei membri della banda che corre insieme alla pilota nel gioco online."
-    },
-    {
-      "parola": "FELONY",
-      "definizione": "Una delle componenti della banda di piloti guidata dalla protagonista del gioco online."
-    },
-    {
-      "parola": "BUTCHERBOY",
-      "definizione": "Il robusto membro della squadra che gareggia nel mondo di corse online."
-    },
-    {
-      "parola": "LITTLEDEBBIE",
-      "definizione": "La giovane componente della banda di piloti che accompagna la protagonista."
-    },
-    {
-      "parola": "IHOH",
-      "definizione": "L'asinello malinconico che compare tra i personaggi ospitati nel portale Disney."
-    },
-    {
-      "parola": "VAIANA",
-      "definizione": "La principessa polinesiana che suggerisce alla protagonista di trovare la propria canzone."
-    },
-    {
-      "parola": "ARIEL",
-      "definizione": "La principessa sirena che sogna di vivere sulla terraferma."
-    },
-    {
-      "parola": "MERIDA",
-      "definizione": "La principessa scozzese dai capelli ricci e rossi, abile con l'arco."
-    },
-    {
-      "parola": "ELSA",
-      "definizione": "La regina di Arendelle dotata di poteri legati al ghiaccio."
-    },
-    {
-      "parola": "ANNA",
-      "definizione": "La principessa di Arendelle che affronta un viaggio per ritrovare la sorella."
-    },
-    {
-      "parola": "RAPUNZEL",
-      "definizione": "La principessa dai lunghissimi capelli magici che offre un indumento alla protagonista."
-    },
-    {
-      "parola": "BIANCANEVE",
-      "definizione": "La principessa dalla pelle chiarissima che incontra la protagonista nel portale Disney."
-    },
-    {
-      "parola": "CENERENTOLA",
-      "definizione": "La giovane che perde una scarpetta al ballo e compare tra le principesse del portale."
-    },
-    {
-      "parola": "AURORA",
-      "definizione": "La principessa della Bella Addormentata, spesso rappresentata mentre dorme."
-    },
-    {
-      "parola": "BELLE",
-      "definizione": "La principessa amante dei libri che preferisce abiti comodi."
-    },
-    {
-      "parola": "JASMINE",
-      "definizione": "La principessa di Agrabah che indossa abiti turchesi e compare nel gruppo delle principesse."
-    },
-    {
-      "parola": "MULAN",
-      "definizione": "La guerriera cinese che consiglia un abbigliamento pratico per affrontare le avventure."
-    },
-    {
-      "parola": "POCAHONTAS",
-      "definizione": "La principessa che interpreta i segni della natura e segue il vento."
-    },
-    {
-      "parola": "TIANA",
-      "definizione": "La principessa che sogna di aprire un ristorante tutto suo."
     }
   ]
 }

@@ -1,0 +1,167 @@
+{
+  "tema": "Il Silmarillion",
+  "descrizione": "Divinità, eroi, stirpi elfiche, regni e miti della Prima Era tratti da Il Silmarillion.",
+  "condivise": "_terra-di-mezzo",
+  "parole": [
+    {
+      "parola": "SILMARILLION",
+      "definizione": "La raccolta di miti e cronache delle ere più antiche"
+    },
+    {
+      "parola": "ILUVATAR",
+      "definizione": "Eru, il creatore supremo di Arda"
+    },
+    {
+      "parola": "AINUR",
+      "definizione": "Gli spiriti primordiali generati da Eru prima del mondo"
+    },
+    {
+      "parola": "VALAR",
+      "definizione": "Le potenze angeliche che danno forma ad Arda"
+    },
+    {
+      "parola": "MAIAR",
+      "definizione": "Gli spiriti minori dell'ordine di Gandalf, Saruman e Sauron"
+    },
+    {
+      "parola": "MANWE",
+      "definizione": "Il sovrano dei Valar, signore dell'aria e dei venti"
+    },
+    {
+      "parola": "VARDA",
+      "definizione": "La signora delle stelle, venerata come Elbereth"
+    },
+    {
+      "parola": "ULMO",
+      "definizione": "Il signore delle acque"
+    },
+    {
+      "parola": "AULE",
+      "definizione": "Il Vala fabbro creatore dei nani"
+    },
+    {
+      "parola": "YAVANNA",
+      "definizione": "La Vala della natura e dei Due Alberi"
+    },
+    {
+      "parola": "MANDOS",
+      "definizione": "Il Vala custode delle aule del destino e dei defunti"
+    },
+    {
+      "parola": "NIENNA",
+      "definizione": "La Vala del compianto e della pietà"
+    },
+    {
+      "parola": "TULKAS",
+      "definizione": "Il Vala più forte in battaglia"
+    },
+    {
+      "parola": "MELKOR",
+      "definizione": "Il primo ribelle, poi noto come Morgoth"
+    },
+    {
+      "parola": "MORGOTH",
+      "definizione": "Il primo Oscuro Signore che sottrae i gioielli di Fëanor"
+    },
+    {
+      "parola": "FEANOR",
+      "definizione": "L'artefice dei tre gioielli luminosi della Prima Era"
+    },
+    {
+      "parola": "FINGOLFIN",
+      "definizione": "Sommo re dei Noldor che sfida a duello Morgoth"
+    },
+    {
+      "parola": "FINROD",
+      "definizione": "Re di Nargothrond caduto per aiutare Beren"
+    },
+    {
+      "parola": "TURGON",
+      "definizione": "Sovrano della città nascosta di Gondolin"
+    },
+    {
+      "parola": "GONDOLIN",
+      "definizione": "La roccaforte segreta dei Noldor tra le montagne"
+    },
+    {
+      "parola": "BELERIAND",
+      "definizione": "L'antica regione occidentale inabissata alla fine della Prima Era"
+    },
+    {
+      "parola": "ANGABAND",
+      "definizione": "La fortezza sotterranea ai piedi del Thangorodrim"
+    },
+    {
+      "parola": "UTUMNO",
+      "definizione": "La prima roccaforte settentrionale del male"
+    },
+    {
+      "parola": "SILMARIL",
+      "definizione": "Uno dei tre gioielli custodenti la luce dei Due Alberi"
+    },
+    {
+      "parola": "TELPERION",
+      "definizione": "L'Albero d'Argento di Valinor"
+    },
+    {
+      "parola": "LAURELIN",
+      "definizione": "L'Albero d'Oro di Valinor"
+    },
+    {
+      "parola": "UNGOLIANT",
+      "definizione": "L'entità aracnide che divora i Due Alberi"
+    },
+    {
+      "parola": "BEREN",
+      "definizione": "L'eroe mortale che conquista un Silmaril insieme a Lúthien"
+    },
+    {
+      "parola": "LUTHIEN",
+      "definizione": "La principessa elfica che incanta Morgoth con il canto"
+    },
+    {
+      "parola": "HURIN",
+      "definizione": "Signore di Dor-lómin condannato a contemplare la sciagura dei suoi"
+    },
+    {
+      "parola": "TURIN",
+      "definizione": "Figlio di Húrin legato a una sorte tragica e al drago Glaurung"
+    },
+    {
+      "parola": "GLAURUNG",
+      "definizione": "Il primo grande drago di fuoco della Prima Era"
+    },
+    {
+      "parola": "ANCALAGON",
+      "definizione": "Il drago alato più imponente abbattuto da Eärendil"
+    },
+    {
+      "parola": "EARENDIL",
+      "definizione": "Il navigatore mezzelfo che solca i cieli su Vingilot"
+    },
+    {
+      "parola": "GORTHAUR",
+      "definizione": "Antico appellativo con cui era noto Sauron nel Beleriand"
+    },
+    {
+      "parola": "THURINGWETHIL",
+      "definizione": "Messaggera alata al servizio di Sauron nella Prima Era"
+    },
+    {
+      "parola": "NOLDOR",
+      "definizione": "Stirpe elfica celebre per la sapienza e la forgiatura"
+    },
+    {
+      "parola": "SINDA",
+      "definizione": "Elfi Grigi rimasti nella Terra di Mezzo"
+    },
+    {
+      "parola": "VANYAR",
+      "definizione": "La stirpe elfica più vicina ai Valar"
+    },
+    {
+      "parola": "TLERI",
+      "definizione": "Elfi navigatori e costruttori di navi"
+    }
+  ]
+}

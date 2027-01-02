@@ -1,0 +1,79 @@
+{
+  "tema": "Lo Hobbit",
+  "descrizione": "Personaggi, luoghi e oggetti esclusivi o caratteristici de Lo Hobbit.",
+  "condivise": "_terra-di-mezzo",
+  "parole": [
+    {
+      "parola": "THORIN",
+      "definizione": "Il principe dei nani determinato a riconquistare Erebor"
+    },
+    {
+      "parola": "SCUDODIQUERCIA",
+      "definizione": "Il soprannome di Thorin, guadagnato nella battaglia di Azanulbizar usando un ramo d'albero come riparo"
+    },
+    {
+      "parola": "EREBOR",
+      "definizione": "La Montagna Solitaria, antico regno dei nani"
+    },
+    {
+      "parola": "SMAUG",
+      "definizione": "Il drago che devasta la Montagna Solitaria e viene abbattuto da Bard"
+    },
+    {
+      "parola": "ARKENGEMMA",
+      "definizione": "Il Cuore della Montagna, pietra preziosa ricercata da Thorin"
+    },
+    {
+      "parola": "BARD",
+      "definizione": "L'arciere di Valle che colpisce il drago al punto debole"
+    },
+    {
+      "parola": "VALLE",
+      "definizione": "La città ai piedi di Erebor ricostruita dopo la guerra"
+    },
+    {
+      "parola": "THRANDUIL",
+      "definizione": "Re degli elfi silvani, padre di Legolas"
+    },
+    {
+      "parola": "BEORN",
+      "definizione": "Mutapelle capace di assumere l'aspetto di un grande orso"
+    },
+    {
+      "parola": "DAIN",
+      "definizione": "Signore dei Colli Ferrosi poi re sotto la Montagna"
+    },
+    {
+      "parola": "BOMBUR",
+      "definizione": "Il più corpulento tra i nani al seguito di Thorin"
+    },
+    {
+      "parola": "FILI",
+      "definizione": "Fratello di Kíli, caduto a difesa di Thorin"
+    },
+    {
+      "parola": "KILI",
+      "definizione": "Fratello di Fíli, caduto nella battaglia dei Cinque Eserciti"
+    },
+    {
+      "parola": "AZOG",
+      "definizione": "Signore degli orchi che uccide Thrór"
+    },
+    {
+      "parola": "BOLG",
+      "definizione": "Figlio di Azog alla guida dell'assalto finale"
+    },
+    {
+      "parola": "PONTELAGOLUNGO",
+      "definizione": "Esgaroth, il borgo su palafitte"
+    },
+    {
+      "parola": "LAGOLUNGO",
+      "definizione": "Grande specchio d'acqua a sud di Erebor su cui sorge Esgaroth, divenuto la tomba di Smaug"
+    },
+    {
+      "parola": "ORCRIST",
+      "definizione": "La lama elfica di Thorin"
+    }
+  ]
+}

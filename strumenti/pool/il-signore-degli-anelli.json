@@ -1,0 +1,259 @@
+{
+  "tema": "Il Signore degli Anelli",
+  "descrizione": "Personaggi, regni, battaglie, luoghi e oggetti esclusivi o centrali ne Il Signore degli Anelli.",
+  "condivise": "_terra-di-mezzo",
+  "parole": [
+    {
+      "parola": "FRODO",
+      "definizione": "Il nipote incaricato di portare il manufatto fino alle pendici di Mordor"
+    },
+    {
+      "parola": "SAMVISE",
+      "definizione": "Il fedele giardiniere Gamgee, compagno inseparabile di Frodo e per breve tempo Portatore"
+    },
+    {
+      "parola": "MERIADOC",
+      "definizione": "Cugino di Frodo, noto anche come Merry, appartenente ai Brandybuck"
+    },
+    {
+      "parola": "PIPINO",
+      "definizione": "Il più giovane della Compagnia, curioso e imprudente, erede del Thain nella Contea"
+    },
+    {
+      "parola": "TUC",
+      "definizione": "Il casato di appartenenza del più giovane nella Compagnia"
+    },
+    {
+      "parola": "PALANTIR",
+      "definizione": "Sfera di cristallo usata per comunicare a distanza, custodita anche a Isengard"
+    },
+    {
+      "parola": "ARAGORN",
+      "definizione": "L'erede di Isildur, ramingo del Nord destinato al trono di Gondor"
+    },
+    {
+      "parola": "BOROMIR",
+      "definizione": "Il primogenito del Sovrintendente di Gondor, caduto per riscattarsi"
+    },
+    {
+      "parola": "DENETHOR",
+      "definizione": "Il Sovrintendente di Gondor, padre di Boromir e Faramir"
+    },
+    {
+      "parola": "FARAMIR",
+      "definizione": "Il capitano di Gondor che intercetta i due viaggiatori nell'Ithilien"
+    },
+    {
+      "parola": "ARWEN",
+      "definizione": "La figlia di Elrond che rinuncia all'immortalità per amore"
+    },
+    {
+      "parola": "BARBALBERO",
+      "definizione": "Il più antico pastore degli alberi nella foresta di Fangorn"
+    },
+    {
+      "parola": "ENT",
+      "definizione": "Creature arboree senzienti che marciano contro Isengard"
+    },
+    {
+      "parola": "BOMBADIL",
+      "definizione": "L'enigmatico abitante della Vecchia Foresta che salva i viaggiatori dai tumuli"
+    },
+    {
+      "parola": "SHELOB",
+      "definizione": "L'enorme ragno annidato nel passo verso Mordor"
+    },
+    {
+      "parola": "URUK",
+      "definizione": "Stirpe di combattenti più massiccia e resistente alla luce"
+    },
+    {
+      "parola": "GONDOR",
+      "definizione": "Il regno meridionale degli uomini, alleato di Rohan"
+    },
+    {
+      "parola": "ROHAN",
+      "definizione": "Il regno dei cavalieri guidato da Edoras"
+    },
+    {
+      "parola": "THEODEN",
+      "definizione": "Il re dei cavalieri liberato dall'influsso del consigliere traditore"
+    },
+    {
+      "parola": "EOMER",
+      "definizione": "Il nipote di Théoden, maresciallo della Marca"
+    },
+    {
+      "parola": "EOWYN",
+      "definizione": "La dama scudo di Rohan che abbatte il Signore dei Nazgûl"
+    },
+    {
+      "parola": "GRIMA",
+      "definizione": "Il consigliere subdolo soprannominato Vermilinguo"
+    },
+    {
+      "parola": "OSGILIATH",
+      "definizione": "L'antica capitale di Gondor attraversata dall'Anduin"
+    },
+    {
+      "parola": "PELENNOR",
+      "definizione": "La piana davanti alla capitale teatro della grande carica"
+    },
+    {
+      "parola": "NAZGUL",
+      "definizione": "I nove spettri alati al servizio del Signore Oscuro"
+    },
+    {
+      "parola": "ISENGARD",
+      "definizione": "La valle fortificata con la torre di Orthanc"
+    },
+    {
+      "parola": "FANGORN",
+      "definizione": "La foresta abitata dai pastori degli alberi"
+    },
+    {
+      "parola": "EDORAS",
+      "definizione": "La capitale di Rohan arroccata su un colle"
+    },
+    {
+      "parola": "ANDURIL",
+      "definizione": "La lama riforgiata di Aragorn, già Narsil"
+    },
+    {
+      "parola": "LEMBAS",
+      "definizione": "Le focacce elfiche altamente nutrienti per i lunghi viaggi"
+    },
+    {
+      "parola": "CORNO",
+      "definizione": "Strumento a fiato di Boromir per invocare aiuto a Gondor"
+    },
+    {
+      "parola": "CIRITH",
+      "definizione": "Prima parte del nome del valico roccioso che conduce al nido di Shelob"
+    },
+    {
+      "parola": "DUNEDAIN",
+      "definizione": "I discendenti di Númenor rimasti al Nord e al Sud"
+    },
+    {
+      "parola": "ARNOR",
+      "definizione": "Il regno settentrionale fondato da Elendil"
+    },
+    {
+      "parola": "ANNUMINAS",
+      "definizione": "Antica capitale di Arnor sulle rive del lago Nenuial"
+    },
+    {
+      "parola": "FORNOST",
+      "definizione": "Ultima capitale del regno del Nord"
+    },
+    {
+      "parola": "ANGMAR",
+      "definizione": "Il regno settentrionale retto dal Re Stregone"
+    },
+    {
+      "parola": "CARNDUM",
+      "definizione": "La capitale di Angmar"
+    },
+    {
+      "parola": "RANGER",
+      "definizione": "Guardiano errante dei confini settentrionali"
+    },
+    {
+      "parola": "GRAMPASSO",
+      "definizione": "Il soprannome con cui si presenta Aragorn a Brea"
+    },
+    {
+      "parola": "TUMULI",
+      "definizione": "Le colline sepolcrali infestate da spiriti a est della Contea"
+    },
+    {
+      "parola": "NARSIL",
+      "definizione": "La spada di Elendil infranta nella battaglia finale della Seconda Era"
+    },
+    {
+      "parola": "FIALA",
+      "definizione": "Il dono di Galadriel che racchiude la luce della stella"
+    },
+    {
+      "parola": "ATHELAS",
+      "definizione": "Erba curativa nota anche come foglia di re"
+    },
+    {
+      "parola": "MORGUL",
+      "definizione": "La lama stregata che ferisce Frodo sul colle"
+    },
+    {
+      "parola": "ORODRUIN",
+      "definizione": "Nome elfico del Monte Fato"
+    },
+    {
+      "parola": "NURN",
+      "definizione": "Regione meridionale fertile che rifornisce le armate di Mordor"
+    },
+    {
+      "parola": "UDUN",
+      "definizione": "Valle fortificata all'ingresso nord-occidentale di Mordor"
+    },
+    {
+      "parola": "GORGOROTH",
+      "definizione": "Altopiano vulcanico e desolato di Mordor"
+    },
+    {
+      "parola": "CAVERNE",
+      "definizione": "Le grotte scintillanti di Aglarond"
+    },
+    {
+      "parola": "FOSSO",
+      "definizione": "La gola fortificata di Helm teatro dell'assedio di Rohan"
+    },
+    {
+      "parola": "DUNCLIVO",
+      "definizione": "La valle ai piedi di Isengard"
+    },
+    {
+      "parola": "ORTHANC",
+      "definizione": "La torre nera indistruttibile di Isengard"
+    },
+    {
+      "parola": "PALUDE",
+      "definizione": "Distesa acquitrinosa dove affiorano volti di antichi caduti"
+    },
+    {
+      "parola": "ITHILIEN",
+      "definizione": "Regione boscosa tra il Grande Fiume e le montagne d'ombra"
+    },
+    {
+      "parola": "HARAD",
+      "definizione": "Terre meridionali aride a sud di Gondor"
+    },
+    {
+      "parola": "RHUN",
+      "definizione": "Vaste contrade orientali della Terra di Mezzo"
+    },
+    {
+      "parola": "UMBAR",
+      "definizione": "Porto corsaro a sud di Gondor"
+    },
+    {
+      "parola": "ROHIRRIM",
+      "definizione": "Il popolo equestre di Rohan"
+    },
+    {
+      "parola": "DRUADAN",
+      "definizione": "Gente silvestre che indica ai cavalieri il sentiero segreto"
+    },
+    {
+      "parola": "GHANBURI",
+      "definizione": "Capo dei Drúedain che aiuta Théoden"
+    },
+    {
+      "parola": "HALDIR",
+      "definizione": "Guardia di confine di Lórien che accoglie la compagnia"
+    },
+    {
+      "parola": "PELAGIR",
+      "definizione": "Importante porto meridionale di Gondor"
+    }
+  ]
+}

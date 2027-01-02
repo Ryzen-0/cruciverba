@@ -1,0 +1,206 @@
+{
+  "tema": "Ready Player One e Ready Player Two (Condivisi)",
+  "descrizione": "",
+  "parole": [
+	{
+      "parola": "OASIS",
+      "definizione": "Il gigantesco universo virtuale in cui rifugiarsi, creato dal genio solitario"
+    },
+    {
+      "parola": "WADE",
+      "definizione": "Il protagonista orfano che vive in un accampamento roulotte nei paraggi di Oklahoma City"
+    },
+    {
+      "parola": "PARZIVAL",
+      "definizione": "L'avatar usato da Wade, dedicato al cavaliere del Santo Graal"
+    },
+    {
+      "parola": "ARTEMIS",
+      "definizione": "L'avatar di Samantha Evelyn Cook, cacciatrice e grande amore di Wade"
+    },
+    {
+      "parola": "AECH",
+      "definizione": "La migliore amica di Wade, cacciatrice di uova il cui vero nome è Helen"
+    },
+    {
+      "parola": "SHOTO",
+      "definizione": "Il cacciatore di uova giapponese, alleato e partner di Daito nella caccia"
+    },
+    {
+      "parola": "AKIHIDE",
+      "definizione": "Il vero nome del compagno di squadra giapponese di Daito"
+    },
+    {
+      "parola": "HALLIDAY",
+      "definizione": "Il genio eccentrico che nelle sue ultime volontà nasconde una caccia al tesoro"
+    },
+    {
+      "parola": "ANORAK",
+      "definizione": "L'avatar da mago del creatore, guardiano dei segreti del mondo virtuale"
+    },
+    {
+      "parola": "MORROW",
+      "definizione": "Il cognome di Ogden, socio e co-creatore del metaverso"
+    },
+    {
+      "parola": "OGDEN",
+      "definizione": "Il nome di battesimo del socio di Halliday, futuro mentore di Parzival"
+    },
+    {
+      "parola": "GSS",
+      "definizione": "La società fondata da Halliday, creatrice del mondo virtuale (sigla)"
+    },
+    {
+      "parola": "GUNTER",
+      "definizione": "Il cacciatore di uova di Pasqua in competizione per il tesoro"
+    },
+    {
+      "parola": "AVATAR",
+      "definizione": "Il corpo digitale che ogni utente indossa nel mondo virtuale"
+    },
+    {
+      "parola": "COLUMBUS",
+      "definizione": "La città dell'Ohio con sede delle due grandi multinazionali del settore"
+    },
+    {
+      "parola": "OHIO",
+      "definizione": "Lo stato americano che ospita la città sede delle due società rivali"
+    },
+    {
+      "parola": "CLINE",
+      "definizione": "Ernest, autore dei romanzi da cui è tratto il film"
+    },
+    {
+      "parola": "SAMANTHA",
+      "definizione": "Il vero nome di Art3mis, il grande amore di Wade"
+    },
+    {
+      "parola": "GREGARIOUS",
+      "definizione": "Il primo nome della Simulation Systems, l'azienda fondata dal creatore"
+    },
+    {
+      "parola": "ARRAKIS",
+      "definizione": "Il mondo desertico rivisitato dai creatori di OASIS"
+    },
+    {
+      "parola": "MECHA",
+      "definizione": "L'esoscheletro da combattimento pilotato dai giocatori"
+    },
+    {
+      "parola": "VISORE",
+      "definizione": "Il dispositivo ottico per la realtà virtuale"
+    },
+    {
+      "parola": "GUANTI",
+      "definizione": "I controller tattili di precisione per manipolare gli oggetti virtuali"
+    },
+    {
+      "parola": "TUTA",
+      "definizione": "L'indumento a feedback aptico che si indossa per immergersi"
+    },
+    {
+      "parola": "CREDITI",
+      "definizione": "La valuta virtuale del gioco"
+    },
+    {
+      "parola": "CLAN",
+      "definizione": "Il gruppo organizzato di utenti"
+    },
+    {
+      "parola": "RAID",
+      "definizione": "L'assalto coordinato a una base nemica"
+    },
+    {
+      "parola": "QUEST",
+      "definizione": "La missione per l'enigma finale"
+    },
+    {
+      "parola": "PUNTEGGIO",
+      "definizione": "La classifica generale dei cacciatori"
+    },
+    {
+      "parola": "ARCHIVIO",
+      "definizione": "La raccolta di memorie del creatore"
+    },
+    {
+      "parola": "SALA",
+      "definizione": "L'ambiente ricreato degli anni Ottanta"
+    },
+    {
+      "parola": "CABINATO",
+      "definizione": "Il mobile arcade da collezione"
+    },
+    {
+      "parola": "CARTUCCIA",
+      "definizione": "Il supporto fisico delle console retrò"
+    },
+    {
+      "parola": "CHIPTUNE",
+      "definizione": "La musica sintetica a otto bit"
+    },
+    {
+      "parola": "PIXEL",
+      "definizione": "L'unità base della grafica classica"
+    },
+    {
+      "parola": "TRIVIA",
+      "definizione": "Il quiz enciclopedico sul creatore"
+    },
+    {
+      "parola": "ENIGMA",
+      "definizione": "L'indovinello da decifrare"
+    },
+    {
+      "parola": "ALMANACCO",
+      "definizione": "La guida cartacea ai segreti"
+    },
+    {
+      "parola": "OLOGRAMMA",
+      "definizione": "La proiezione tridimensionale"
+    },
+    {
+      "parola": "SERVER",
+      "definizione": "L'infrastruttura del metaverso"
+    },
+    {
+      "parola": "LAG",
+      "definizione": "Il ritardo di rete in partita"
+    },
+    {
+      "parola": "PING",
+      "definizione": "La latenza della connessione"
+    },
+    {
+      "parola": "SPAWN",
+      "definizione": "Il punto di comparsa del personaggio"
+    },
+    {
+      "parola": "RESPAWN",
+      "definizione": "Il ritorno in vita dopo la sconfitta"
+    },
+    {
+      "parola": "GILDA",
+      "definizione": "L'alleanza di giocatori"
+    },
+    {
+      "parola": "BOSS",
+      "definizione": "Il nemico finale del livello"
+    },
+    {
+      "parola": "LOOT",
+      "definizione": "Il bottino raccolto dopo lo scontro"
+    },
+    {
+      "parola": "MOD",
+      "definizione": "La modifica creata dalla community"
+    },
+    {
+      "parola": "SIMULAZIONE",
+      "definizione": "L'ambiente digitale immersivo"
+    },
+    {
+      "parola": "METAVERSO",
+      "definizione": "L'universo digitale condiviso al centro di entrambi i romanzi"
+    }
+  ]
+}

@@ -1,15 +1,8 @@
 {
   "tema": "Harry Potter",
-  "descrizione": "Personaggi, creature, luoghi e oggetti del mondo magico di Harry Potter, con priorità alla terminologia italiana storica delle prime edizioni dei libri e del doppiaggio cinematografico. Include anche Animali Fantastici; dove le opere successive hanno introdotto nomi propri specifici, è mantenuta la forma usata nell'edizione o nel film italiano.",
+  "descrizione": "Personaggi, luoghi, oggetti ed eventi della saga principale di Harry Potter, con terminologia italiana ufficiale.",
+  "condivise": "_harry-potter",
   "parole": [
-    {
-      "parola": "SILENTE",
-      "definizione": "Il preside dalla lunga barba bianca di Hogwarts, l'unico mago che Voldemort temeva"
-    },
-    {
-      "parola": "ALBUS",
-      "definizione": "Il nome di battesimo del celebre preside di Hogwarts dalla lunga barba bianca"
-    },
     {
       "parola": "PITON",
       "definizione": "Il maestro di pozioni di Hogwarts, dal doppio gioco, segretamente leale a Harry"
@@ -63,10 +56,6 @@
       "definizione": "La scuola britannica di magia e stregoneria dove Harry studia per sette anni"
     },
     {
-      "parola": "BABBANO",
-      "definizione": "Chiunque non possieda poteri magici; termine usato dai maghi per i non magici"
-    },
-    {
       "parola": "DISSENNATORE",
       "definizione": "La creatura che sorveglia Azkaban e si nutre della felicità altrui; il suo bacio svuota la vittima di ogni emozione."
     },
@@ -81,14 +70,6 @@
     {
       "parola": "BOCCINO",
       "definizione": "La piccola sfera d'oro alata del Quidditch che Harry catturò al primo anno"
-    },
-    {
-      "parola": "BACCHETTA",
-      "definizione": "Lo strumento legnoso con cui i maghi canalizzano la magia; quella di Harry è di agrifoglio e piuma di fenice"
-    },
-    {
-      "parola": "PASSAPORTA",
-      "definizione": "L'oggetto incantato che teletrasporta i maghi verso una destinazione prefissata"
     },
     {
       "parola": "SCOPA",
@@ -111,10 +92,6 @@
       "definizione": "Il gatto dal pelo fulvo e dal muso schiacciato di Hermione, in realtà incrocio tra un gatto e un Kneazle."
     },
     {
-      "parola": "ANIMAGO",
-      "definizione": "Il mago in grado di trasformarsi liberamente in un animale specifico"
-    },
-    {
       "parola": "BASILISCO",
       "definizione": "L'enorme serpente del fondatore di Serpeverde; il suo sguardo diretto uccide"
     },
@@ -127,36 +104,12 @@
       "definizione": "Il quaderno scolastico di Tom Riddle da studente, un Horcrux celato che parlava con la sua vittima"
     },
     {
-      "parola": "MINISTERO",
-      "definizione": "L'ente che governa il mondo magico, con l'ingresso dietro una cabina telefonica rotta a Londra"
-    },
-    {
       "parola": "CAPPELLO",
       "definizione": "Il copricapo parlante che assegna gli studenti di primo anno alle quattro case di Hogwarts"
     },
     {
       "parola": "PENSATOIO",
       "definizione": "La vasca magica dove versare e rivedere i ricordi; ce n'è uno nell'ufficio del preside"
-    },
-    {
-      "parola": "NEWT",
-      "definizione": "Il magizoologo autore del manuale sulle creature magiche, sempre in viaggio con una valigia piena di animali fantastici."
-    },
-    {
-      "parola": "OCCAMY",
-      "definizione": "L'uccello-serpente dalle uova d'argento, rapace e protettivo dei suoi nidi, capace di adattare le dimensioni allo spazio"
-    },
-    {
-      "parola": "DEMIGUISE",
-      "definizione": "La creatura scimmiosa timida i cui capelli diventano invisibili"
-    },
-    {
-      "parola": "ASTICELLO",
-      "definizione": "Il piccolo guardianello degli alberi dal corpo simile a un rametto"
-    },
-    {
-      "parola": "DIRICAWL",
-      "definizione": "L'uccellino buffo e soffice capace di sparire a volontà"
     },
     {
       "parola": "FENICE",
@@ -187,19 +140,7 @@
       "definizione": "Il guardiacaccia di Hogwarts, amico di draghi e creature pericolose"
     },
     {
-      "parola": "POZIONE",
-      "definizione": "Il liquido magico da bere o da preparare nel calderone; la materia insegnata da Piton"
-    },
-    {
-      "parola": "INCANTO",
-      "definizione": "Le parole pronunciate con la bacchetta per attivare un sortilegio"
-    },
-    {
-      "parola": "CALDERONE",
-      "definizione": "Il grande recipiente di ferro dove si preparano le pozioni"
-    },
-    {
-      "parola": "SPETTRO",
+      "parola": "FANTASMA",
       "definizione": "Lo spirito di un mago defunto che resta a Hogwarts; il più noto è il fantasma di Grifondoro"
     },
     {
@@ -255,30 +196,6 @@
       "definizione": "La piccola clessidra magica che permette a chi la porta di tornare indietro nel tempo."
     },
     {
-      "parola": "PATRONUS",
-      "definizione": "Incantesimo protettivo argenteo"
-    },
-    {
-      "parola": "LUMOS",
-      "definizione": "Luce in cima alla bacchetta"
-    },
-    {
-      "parola": "NOX",
-      "definizione": "Spegne la luce magica"
-    },
-    {
-      "parola": "EXPELLIARMUS",
-      "definizione": "Disarma l'avversario"
-    },
-    {
-      "parola": "PROTEGO",
-      "definizione": "Scudo difensivo temporaneo"
-    },
-    {
-      "parola": "ACCIO",
-      "definizione": "Richiama un oggetto a distanza"
-    },
-    {
       "parola": "WINGARDIUMLEVIOSA",
       "definizione": "L'incantesimo che permette di far levitare oggetti."
     },
@@ -305,22 +222,6 @@
     {
       "parola": "CAPOSCUOLA",
       "definizione": "Massima carica studentesca"
-    },
-    {
-      "parola": "GUFO",
-      "definizione": "Corriere postale del mondo magico"
-    },
-    {
-      "parola": "CIVETTA",
-      "definizione": "Rapace notturno messaggero"
-    },
-    {
-      "parola": "PERGAMENA",
-      "definizione": "Foglio per appunti e compiti"
-    },
-    {
-      "parola": "PIUMA",
-      "definizione": "Strumento di scrittura magico"
     },
     {
       "parola": "HARRY",
@@ -407,32 +308,8 @@
       "definizione": "Il traditore dei Malandrini, Animago topo (Peter Minus)"
     },
     {
-      "parola": "GRINDELWALD",
-      "definizione": "Il mago oscuro sconfitto da Silente nel 1945"
-    },
-    {
-      "parola": "CREDENCE",
-      "definizione": "Il giovane tormentato la cui vera identità è legata a un segreto della famiglia Silente."
-    },
-    {
       "parola": "ABERFORTH",
       "definizione": "Il fratello di Albus Silente, oste del pub Testa di Porco"
-    },
-    {
-      "parola": "TINA",
-      "definizione": "L'Auror americana del MACUSA compagna di Newt"
-    },
-    {
-      "parola": "QUEENIE",
-      "definizione": "La sorella Legilimens capace di leggere i pensieri"
-    },
-    {
-      "parola": "JACOB",
-      "definizione": "Il fornaio No-Mag amico fidato di Newt"
-    },
-    {
-      "parola": "NAGINI",
-      "definizione": "Il serpente Horcrux di Voldemort, un tempo Maledictus"
     },
     {
       "parola": "KREACHER",
@@ -445,42 +322,6 @@
     {
       "parola": "MALANDRINI",
       "definizione": "I quattro amici di Hogwarts: Ramoso, Felpato, Lunastorta e Codaliscia"
-    },
-    {
-      "parola": "AUROR",
-      "definizione": "I cacciatori di maghi oscuri al servizio del Ministero"
-    },
-    {
-      "parola": "OBLIATORE",
-      "definizione": "Il funzionario del Ministero incaricato di modificare o cancellare i ricordi dei Babbani testimoni di eventi magici."
-    },
-    {
-      "parola": "SANGUEPURO",
-      "definizione": "Chi discende interamente da famiglie magiche"
-    },
-    {
-      "parola": "MEZZOSANGUE",
-      "definizione": "Mago con genitori in parte maghi e in parte Babbani"
-    },
-    {
-      "parola": "LEGILIMENS",
-      "definizione": "Chi pratica l'arte di leggere o invadere le menti"
-    },
-    {
-      "parola": "OCCLUMANZIA",
-      "definizione": "La disciplina per proteggere la propria mente"
-    },
-    {
-      "parola": "METAMORFOMAGO",
-      "definizione": "Strega o mago capace di mutare aspetto senza bacchetta"
-    },
-    {
-      "parola": "SERPENTESE",
-      "definizione": "L'antico idioma sibilante usato per comunicare con i rettili, rarissimo tra i maghi"
-    },
-    {
-      "parola": "RETTILOFONO",
-      "definizione": "Strega o mago dotato del raro dono di comprendere e parlare con i serpenti"
     },
     {
       "parola": "DONI",
@@ -563,22 +404,6 @@
       "definizione": "La distesa proibita ai margini del parco di Hogwarts"
     },
     {
-      "parola": "POLVEREVOLANTE",
-      "definizione": "La sostanza magica da gettare nelle fiamme per viaggiare attraverso i camini collegati alla rete magica."
-    },
-    {
-      "parola": "METROPOLVERE",
-      "definizione": "La rete di camini collegati che consente ai maghi di spostarsi o comunicare a distanza."
-    },
-    {
-      "parola": "MATERIALIZZAZIONE",
-      "definizione": "La magia per sparire da un luogo e riapparire altrove"
-    },
-    {
-      "parola": "SMATERIALIZZAZIONE",
-      "definizione": "L'incantesimo per sparire dal punto di partenza e spostarsi istantaneamente altrove"
-    },
-    {
       "parola": "PROFETA",
       "definizione": "La Gazzetta del mondo magico, il quotidiano più letto dai maghi"
     },
@@ -627,14 +452,6 @@
       "definizione": "Marchio storico di scope da Quidditch"
     },
     {
-      "parola": "STREGA",
-      "definizione": "Donna dotata di poteri magici"
-    },
-    {
-      "parola": "MAGO",
-      "definizione": "Uomo dotato di poteri magici"
-    },
-    {
       "parola": "ORDINE",
       "definizione": "L'organizzazione segreta contro Voldemort rifondata da Silente"
     },
@@ -643,108 +460,12 @@
       "definizione": "Il gruppo segreto di difesa addestrato da Harry (E.S.)"
     },
     {
-      "parola": "MINISTERIALE",
-      "definizione": "Relativo al governo del mondo magico"
-    },
-    {
-      "parola": "CONSIGLIO",
-      "definizione": "L'organo legato al governo magico e alla scuola"
-    },
-    {
-      "parola": "TRIBUNALE",
-      "definizione": "La corte del Wizengamot che giudica i crimini magici"
-    },
-    {
-      "parola": "WIZENGAMOT",
-      "definizione": "L'alta corte magica britannica"
-    },
-    {
-      "parola": "VERITASERUM",
-      "definizione": "La pozione della verità assoluta"
-    },
-    {
-      "parola": "POLVERE",
-      "definizione": "Ingrediente macinato per pozioni e incantesimi"
-    },
-    {
-      "parola": "ELISIR",
-      "definizione": "Preparato alchemico o curativo"
-    },
-    {
       "parola": "AMORTENTIA",
       "definizione": "Il filtro d'amore più potente al mondo"
     },
     {
-      "parola": "ANTIDOTO",
-      "definizione": "Rimedio contro veleni e pozioni alterate"
-    },
-    {
-      "parola": "AVADAKEDAVRA",
-      "definizione": "La formula completa dell'anatema che uccide."
-    },
-    {
-      "parola": "CRUCIO",
-      "definizione": "L'incantesimo senza perdono che infligge dolore"
-    },
-    {
-      "parola": "IMPERIO",
-      "definizione": "L'anatema che sottomette la volontà altrui"
-    },
-    {
       "parola": "SECTUMSEMPRA",
       "definizione": "Incantesimo oscuro ideato da Piton che ferisce a morte"
-    },
-    {
-      "parola": "EXPECTOPATRONUM",
-      "definizione": "La formula completa dell'incantesimo che evoca una figura protettiva contro i Dissennatori."
-    },
-    {
-      "parola": "OBLIVION",
-      "definizione": "L'incantesimo di memoria, usato per cancellare o modificare i ricordi."
-    },
-    {
-      "parola": "ALOHOMORA",
-      "definizione": "L'incantesimo per aprire porte e serrature chiuse"
-    },
-    {
-      "parola": "REDUCTO",
-      "definizione": "L'incantesimo che frantuma oggetti solidi"
-    },
-    {
-      "parola": "STUPEFICIO",
-      "definizione": "Lo schiantesimo che stordisce l'avversario"
-    },
-    {
-      "parola": "INCENDIO",
-      "definizione": "L'incantesimo che genera fiamme"
-    },
-    {
-      "parola": "AGUAMENTI",
-      "definizione": "L'incantesimo che fa sgorgare acqua"
-    },
-    {
-      "parola": "SONORUS",
-      "definizione": "Amplifica la voce come un megafono"
-    },
-    {
-      "parola": "QUIETUS",
-      "definizione": "Riporta la voce al volume normale"
-    },
-    {
-      "parola": "COLLOPORTUS",
-      "definizione": "Sigilla magicamente porte e accessi"
-    },
-    {
-      "parola": "DIFFINDO",
-      "definizione": "L'incantesimo di taglio"
-    },
-    {
-      "parola": "EVANESCO",
-      "definizione": "Fa svanire un oggetto"
-    },
-    {
-      "parola": "GEMINIO",
-      "definizione": "Crea duplicati magici di un oggetto"
     },
     {
       "parola": "LACARNUMINFLAMARE",
@@ -759,10 +480,6 @@
       "definizione": "Evoca il Marchio Nero nel cielo"
     },
     {
-      "parola": "PETRIFICUSTOTALUS",
-      "definizione": "L'incantesimo che immobilizza completamente il corpo del bersaglio."
-    },
-    {
       "parola": "RIDDIKULUS",
       "definizione": "L'incantesimo che trasforma un Molliccio in qualcosa di ridicolo, privandolo del suo potere."
     },
@@ -771,20 +488,12 @@
       "definizione": "Evoca un serpente dalla bacchetta"
     },
     {
-      "parola": "TARANTALLEGRA",
-      "definizione": "Costringe a ballare freneticamente"
-    },
-    {
       "parola": "MOLLICCIO",
       "definizione": "Creatura mutaforma che assume la forma della paura peggiore"
     },
     {
       "parola": "GNOMO",
       "definizione": "Parassita dei giardini dei Weasley lanciato in aria"
-    },
-    {
-      "parola": "FOLLETTO",
-      "definizione": "Creatura industriosa che gestisce la banca Gringott"
     },
     {
       "parola": "LUNA",
@@ -827,14 +536,6 @@
       "definizione": "La famiglia babbana composta da Vernon, Petunia e Dudley"
     },
     {
-      "parola": "THESEUS",
-      "definizione": "Il fratello maggiore di Newt Scamander, celebre Auror"
-    },
-    {
-      "parola": "LETA",
-      "definizione": "La strega della famiglia Lestrange legata al passato di Newt e Theseus"
-    },
-    {
       "parola": "MIRTILLA",
       "definizione": "Il fantasma di una studentessa che infesta il bagno delle ragazze al secondo piano e aiuta Harry a risolvere un mistero della scuola."
     },
@@ -847,24 +548,8 @@
       "definizione": "La parola che completa il nome dello specchio custodito a Hogwarts, capace di mostrare il desiderio più profondo di chi vi si riflette."
     },
     {
-      "parola": "BEDA",
-      "definizione": "Il Bardo autore di una celebre raccolta di fiabe magiche"
-    },
-    {
       "parola": "POLTERGEIST",
       "definizione": "Spirito dispettoso e rumoroso di cui Pix è il rappresentante a Hogwarts"
-    },
-    {
-      "parola": "FATTURA",
-      "definizione": "Incantesimo di tipo offensivo o dispettoso nel mondo magico"
-    },
-    {
-      "parola": "MALEFICIO",
-      "definizione": "Sortilegio oscuro di entità intermedia tra fattura e maledizione"
-    },
-    {
-      "parola": "MALEDIZIONE",
-      "definizione": "La categoria più grave e pericolosa di arti oscure"
     },
     {
       "parola": "PHINEAS",
@@ -931,10 +616,6 @@
       "definizione": "Igor, direttore di Durmstrang con un passato da Mangiamorte"
     },
     {
-      "parola": "MAGONO",
-      "definizione": "Chi nasce da genitori magici ma non possiede poteri, come Arabella Figg."
-    },
-    {
       "parola": "ARABELLA",
       "definizione": "Figg, vicina di casa dei Dursley e Magono legata all'Ordine della Fenice."
     },
@@ -955,10 +636,6 @@
       "definizione": "Olympe, la preside semigigante di Beauxbatons"
     },
     {
-      "parola": "SANMUNGO",
-      "definizione": "L'ospedale magico di Londra per malattie e ferite incantate"
-    },
-    {
       "parola": "LUMACLUB",
       "definizione": "Il circolo esclusivo di studenti favoriti dal professor Lumacorno"
     },
@@ -969,82 +646,6 @@
     {
       "parola": "BATHILDA",
       "definizione": "L'anziana storica della magia incontrata a Godric's Hollow, autrice di un noto volume scolastico."
-    },
-    {
-      "parola": "SCORPIUS",
-      "definizione": "Il figlio di Draco Malfoy, amico inseparabile di Albus Severus"
-    },
-    {
-      "parola": "DELPHI",
-      "definizione": "La figura misteriosa legata al passato e al ritorno nel tempo"
-    },
-    {
-      "parola": "SCAMANDER",
-      "definizione": "Il cognome dello studioso di creature magiche autore del celebre manuale"
-    },
-    {
-      "parola": "GOLDSTEIN",
-      "definizione": "Il cognome delle sorelle Auror Tina e Queenie nella New York del 1926"
-    },
-    {
-      "parola": "KOWALSKI",
-      "definizione": "Il cognome del fornaio No-Mag amico di Newt e Queenie"
-    },
-    {
-      "parola": "MACUSA",
-      "definizione": "Il congresso magico degli Stati Uniti d'America"
-    },
-    {
-      "parola": "PICQUERY",
-      "definizione": "Il cognome della presidente del governo magico statunitense"
-    },
-    {
-      "parola": "SNASO",
-      "definizione": "La creatura cleptomane attratta da monete e oggetti scintillanti"
-    },
-    {
-      "parola": "MURTLAP",
-      "definizione": "Il roditore simile a un ratto con escrescenze sul dorso"
-    },
-    {
-      "parola": "OBSCURIALE",
-      "definizione": "Il giovane mago o la giovane strega in cui si manifesta un'entità oscura nata dalla repressione della magia."
-    },
-    {
-      "parola": "MALEDICTUS",
-      "definizione": "Chi porta una maledizione del sangue che trasforma in animale"
-    },
-    {
-      "parola": "YUSUF",
-      "definizione": "Il mago franco-senegalese Kama sulle tracce di Credence"
-    },
-    {
-      "parola": "ABERNATHY",
-      "definizione": "L'ex funzionario del MACUSA passato dalla parte di Grindelwald"
-    },
-    {
-      "parola": "GRIMMSON",
-      "definizione": "Il cacciatore di taglie incaricato di dare la caccia a Newt e alle creature che protegge."
-    },
-    {
-      "parola": "ARCANUS",
-      "definizione": "Il circo magico parigino in cui lavorano Credence e Nagini"
-    },
-    {
-      "parola": "QILIN",
-      "definizione": "La creatura pacifica capace di riconoscere chi ha il cuore puro"
-    },
-    {
-      "parola": "ILVERMORNY",
-      "definizione": "La celebre scuola di magia nordamericana di Eulalie Hicks"
-    },
-    {
-      "parola": "BUNTY",
-      "definizione": "L'assistente fidata che si occupa delle creature di Newt"
-    },
-    {
-      "parola": "MANTICORA",
-      "definizione": "La creatura simile a un incrocio tra crostaceo e scorpione che fa da guardiana alla prigione magica tedesca di Erkstag."
     }
   ]
 }

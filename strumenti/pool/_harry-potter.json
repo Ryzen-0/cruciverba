@@ -1,0 +1,274 @@
+{
+  "tema": "Harry Potter, Animali Fantastici (Condivisi)",
+  "descrizione": "",
+  "parole": [
+    {
+      "parola": "BABBANO",
+      "definizione": "Chiunque non possieda poteri magici; termine usato dai maghi per i non magici"
+    },
+    {
+      "parola": "BACCHETTA",
+      "definizione": "Lo strumento legnoso con cui i maghi canalizzano la magia; quella di Harry è di agrifoglio e piuma di fenice"
+    },
+    {
+      "parola": "PASSAPORTA",
+      "definizione": "L'oggetto incantato che teletrasporta i maghi verso una destinazione prefissata"
+    },
+    {
+      "parola": "ANIMAGO",
+      "definizione": "Il mago in grado di trasformarsi liberamente in un animale specifico"
+    },
+    {
+      "parola": "MINISTERO",
+      "definizione": "L'ente che governa il mondo magico, con l'ingresso dietro una cabina telefonica rotta a Londra"
+    },
+    {
+      "parola": "POZIONE",
+      "definizione": "Il liquido magico da bere o da preparare nel calderone; la materia insegnata da Piton"
+    },
+    {
+      "parola": "INCANTO",
+      "definizione": "Le parole pronunciate con la bacchetta per attivare un sortilegio"
+    },
+    {
+      "parola": "CALDERONE",
+      "definizione": "Il grande recipiente di ferro dove si preparano le pozioni"
+    },
+    {
+      "parola": "PATRONUS",
+      "definizione": "Incantesimo protettivo argenteo"
+    },
+    {
+      "parola": "LUMOS",
+      "definizione": "Luce in cima alla bacchetta"
+    },
+    {
+      "parola": "NOX",
+      "definizione": "Spegne la luce magica"
+    },
+    {
+      "parola": "EXPELLIARMUS",
+      "definizione": "Disarma l'avversario"
+    },
+    {
+      "parola": "PROTEGO",
+      "definizione": "Scudo difensivo temporaneo"
+    },
+    {
+      "parola": "ACCIO",
+      "definizione": "Richiama un oggetto a distanza"
+    },
+    {
+      "parola": "GUFO",
+      "definizione": "Corriere postale del mondo magico"
+    },
+    {
+      "parola": "CIVETTA",
+      "definizione": "Rapace notturno messaggero"
+    },
+    {
+      "parola": "PERGAMENA",
+      "definizione": "Foglio per appunti e compiti"
+    },
+    {
+      "parola": "PIUMA",
+      "definizione": "Strumento di scrittura magico"
+    },
+    {
+      "parola": "AUROR",
+      "definizione": "I cacciatori di maghi oscuri al servizio del Ministero"
+    },
+    {
+      "parola": "OBLIATORE",
+      "definizione": "Il funzionario del Ministero incaricato di modificare o cancellare i ricordi dei Babbani testimoni di eventi magici."
+    },
+    {
+      "parola": "SANGUEPURO",
+      "definizione": "Chi discende interamente da famiglie magiche"
+    },
+    {
+      "parola": "MEZZOSANGUE",
+      "definizione": "Mago con genitori in parte maghi e in parte Babbani"
+    },
+    {
+      "parola": "LEGILIMENS",
+      "definizione": "Chi pratica l'arte di leggere o invadere le menti"
+    },
+    {
+      "parola": "OCCLUMANZIA",
+      "definizione": "La disciplina per proteggere la propria mente"
+    },
+    {
+      "parola": "METAMORFOMAGO",
+      "definizione": "Strega o mago capace di mutare aspetto senza bacchetta"
+    },
+    {
+      "parola": "SERPENTESE",
+      "definizione": "L'antico idioma sibilante usato per comunicare con i rettili, rarissimo tra i maghi"
+    },
+    {
+      "parola": "RETTILOFONO",
+      "definizione": "Strega o mago dotato del raro dono di comprendere e parlare con i serpenti"
+    },
+    {
+      "parola": "POLVEREVOLANTE",
+      "definizione": "La sostanza magica da gettare nelle fiamme per viaggiare attraverso i camini collegati alla rete magica."
+    },
+    {
+      "parola": "METROPOLVERE",
+      "definizione": "La rete di camini collegati che consente ai maghi di spostarsi o comunicare a distanza."
+    },
+    {
+      "parola": "MATERIALIZZAZIONE",
+      "definizione": "La magia per sparire da un luogo e riapparire altrove"
+    },
+    {
+      "parola": "SMATERIALIZZAZIONE",
+      "definizione": "L'incantesimo per sparire dal punto di partenza e spostarsi istantaneamente altrove"
+    },
+    {
+      "parola": "STREGA",
+      "definizione": "Donna dotata di poteri magici"
+    },
+    {
+      "parola": "MAGO",
+      "definizione": "Uomo dotato di poteri magici"
+    },
+    {
+      "parola": "MINISTERIALE",
+      "definizione": "Relativo al governo del mondo magico"
+    },
+    {
+      "parola": "CONSIGLIO",
+      "definizione": "L'organo legato al governo magico e alla scuola"
+    },
+    {
+      "parola": "TRIBUNALE",
+      "definizione": "La corte del Wizengamot che giudica i crimini magici"
+    },
+    {
+      "parola": "WIZENGAMOT",
+      "definizione": "L'alta corte magica britannica"
+    },
+    {
+      "parola": "VERITASERUM",
+      "definizione": "La pozione della verità assoluta"
+    },
+    {
+      "parola": "POLVERE",
+      "definizione": "Ingrediente macinato per pozioni e incantesimi"
+    },
+    {
+      "parola": "ELISIR",
+      "definizione": "Preparato alchemico o curativo"
+    },
+    {
+      "parola": "ANTIDOTO",
+      "definizione": "Rimedio contro veleni e pozioni alterate"
+    },
+    {
+      "parola": "AVADAKEDAVRA",
+      "definizione": "La formula completa dell'anatema che uccide."
+    },
+    {
+      "parola": "CRUCIO",
+      "definizione": "L'incantesimo senza perdono che infligge dolore"
+    },
+    {
+      "parola": "IMPERIO",
+      "definizione": "L'anatema che sottomette la volontà altrui"
+    },
+    {
+      "parola": "EXPECTOPATRONUM",
+      "definizione": "La formula completa dell'incantesimo che evoca una figura protettiva contro i Dissennatori."
+    },
+    {
+      "parola": "OBLIVION",
+      "definizione": "L'incantesimo di memoria, usato per cancellare o modificare i ricordi."
+    },
+    {
+      "parola": "ALOHOMORA",
+      "definizione": "L'incantesimo per aprire porte e serrature chiuse"
+    },
+    {
+      "parola": "REDUCTO",
+      "definizione": "L'incantesimo che frantuma oggetti solidi"
+    },
+    {
+      "parola": "STUPEFICIO",
+      "definizione": "Lo schiantesimo che stordisce l'avversario"
+    },
+    {
+      "parola": "INCENDIO",
+      "definizione": "L'incantesimo che genera fiamme"
+    },
+    {
+      "parola": "AGUAMENTI",
+      "definizione": "L'incantesimo che fa sgorgare acqua"
+    },
+    {
+      "parola": "SONORUS",
+      "definizione": "Amplifica la voce come un megafono"
+    },
+    {
+      "parola": "QUIETUS",
+      "definizione": "Riporta la voce al volume normale"
+    },
+    {
+      "parola": "COLLOPORTUS",
+      "definizione": "Sigilla magicamente porte e accessi"
+    },
+    {
+      "parola": "DIFFINDO",
+      "definizione": "L'incantesimo di taglio"
+    },
+    {
+      "parola": "EVANESCO",
+      "definizione": "Fa svanire un oggetto"
+    },
+    {
+      "parola": "GEMINIO",
+      "definizione": "Crea duplicati magici di un oggetto"
+    },
+    {
+      "parola": "PETRIFICUSTOTALUS",
+      "definizione": "L'incantesimo che immobilizza completamente il corpo del bersaglio."
+    },
+    {
+      "parola": "FOLLETTO",
+      "definizione": "Creatura industriosa che gestisce la banca Gringott"
+    },
+    {
+      "parola": "BEDA",
+      "definizione": "Il Bardo autore di una celebre raccolta di fiabe magiche"
+    },
+    {
+      "parola": "FATTURA",
+      "definizione": "Incantesimo di tipo offensivo o dispettoso nel mondo magico"
+    },
+    {
+      "parola": "MALEFICIO",
+      "definizione": "Sortilegio oscuro di entità intermedia tra fattura e maledizione"
+    },
+    {
+      "parola": "MALEDIZIONE",
+      "definizione": "La categoria più grave e pericolosa di arti oscure"
+    },
+    {
+      "parola": "SANMUNGO",
+      "definizione": "L'ospedale magico di Londra per malattie e ferite incantate"
+    },
+    {
+      "parola": "MAGONO",
+      "definizione": "Chi nasce da genitori magici ma non possiede poteri, come Arabella Figg."
+    },
+    {
+      "parola": "ALBUS",
+      "definizione": "Il nome di battesimo del celebre preside di Hogwarts dalla lunga barba bianca"
+    },
+    {
+      "parola": "SILENTE",
+      "definizione": "Il preside dalla lunga barba bianca di Hogwarts, l'unico mago che Voldemort temeva"
+    }
+  ]
+}

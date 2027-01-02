@@ -1,0 +1,190 @@
+{
+  "tema": "Terra di Mezzo (Condivisi)",
+  "descrizione": "Protagonisti, luoghi, popoli, lingue e manufatti trasversali a più opere del legendarium tolkieniano.",
+  "parole": [
+    {
+      "parola": "HOBBIT",
+      "definizione": "Popolo minuto dai piedi pelosi che abita nelle dimore sotterranee della Contea"
+    },
+    {
+      "parola": "CONTEA",
+      "definizione": "La regione pacifica da cui parte la spedizione verso il Monte Fato"
+    },
+    {
+      "parola": "BAGGINS",
+      "definizione": "La famiglia a cui appartengono Bilbo e Frodo"
+    },
+    {
+      "parola": "BILBO",
+      "definizione": "Lo zio che trova il gioiello del potere e vince la sfida di enigmi nelle tenebre"
+    },
+    {
+      "parola": "GOLLUM",
+      "definizione": "La creatura ossessionata dal monile, un tempo nota come Sméagol"
+    },
+    {
+      "parola": "SAURON",
+      "definizione": "Il Signore Oscuro che forgia l'anello dominante per asservire i Popoli Liberi"
+    },
+    {
+      "parola": "ANELLO",
+      "definizione": "Il monile forgiato nel vulcano di Mordor che deve essere gettato nelle fiamme"
+    },
+    {
+      "parola": "GANDALF",
+      "definizione": "Lo stregone prima Grigio e poi Bianco che affronta il demone sul ponte"
+    },
+    {
+      "parola": "SARUMAN",
+      "definizione": "Lo stregone Bianco traditore, signore di Isengard"
+    },
+    {
+      "parola": "RADAGAST",
+      "definizione": "Lo stregone Brunastro, vicino agli animali e alle foreste"
+    },
+    {
+      "parola": "LEGOLAS",
+      "definizione": "L'arciere elfico, figlio del sovrano del Bosco Atro"
+    },
+    {
+      "parola": "GIMLI",
+      "definizione": "Il nano figlio di Glóin, inseparabile amico dell'arciere elfico"
+    },
+    {
+      "parola": "ELROND",
+      "definizione": "Il signore mezzelfo che presiede il consiglio a Gran Burrone"
+    },
+    {
+      "parola": "GALADRIEL",
+      "definizione": "La dama elfica dei boschi dorati, custode di Nenya"
+    },
+    {
+      "parola": "CELEBORN",
+      "definizione": "Il signore elfico consorte di Galadriel"
+    },
+    {
+      "parola": "GRANBURRONE",
+      "definizione": "Rivendell, la valle rifugio retta da Elrond dove si riunisce la compagnia"
+    },
+    {
+      "parola": "PUNGOLO",
+      "definizione": "La corta lama elfica che si illumina in presenza degli orchi"
+    },
+    {
+      "parola": "BALROG",
+      "definizione": "Il flagello di fuoco e ombra risvegliato nelle profondità di Moria"
+    },
+    {
+      "parola": "MORIA",
+      "definizione": "L'immenso regno sotterraneo dei nani sotto le Montagne Nebbiose"
+    },
+    {
+      "parola": "GOBLIN",
+      "definizione": "Creature sotterranee ostili legate alle Montagne Nebbiose"
+    },
+    {
+      "parola": "ORCO",
+      "definizione": "Soldato al servizio delle forze oscure"
+    },
+    {
+      "parola": "ISILDUR",
+      "definizione": "Il re che strappa il monile dalla mano del nemico con la spada spezzata"
+    },
+    {
+      "parola": "ELENDIL",
+      "definizione": "Il sovrano in esilio fondatore di Arnor e Gondor"
+    },
+    {
+      "parola": "NUMENOR",
+      "definizione": "L'isola regno degli uomini sommersa dalle acque"
+    },
+    {
+      "parola": "MORDOR",
+      "definizione": "La terra nera dominata dal vulcano e dalla torre del male"
+    },
+    {
+      "parola": "ANDUIN",
+      "definizione": "Il Grande Fiume che scorre tra le terre occidentali e Mordor"
+    },
+    {
+      "parola": "ARDA",
+      "definizione": "Il mondo plasmato dai Valar nell'opera di Tolkien"
+    },
+    {
+      "parola": "HOBBITON",
+      "definizione": "Il borgo della Contea dove sorge Casa Baggins"
+    },
+    {
+      "parola": "BREA",
+      "definizione": "Il borgo crocevia con la locanda del Puledro Impennato"
+    },
+    {
+      "parola": "LOTHLORIEN",
+      "definizione": "Il bosco dorato governato da Galadriel e Celeborn"
+    },
+    {
+      "parola": "MITHRIL",
+      "definizione": "Il metallo argenteo leggerissimo estratto a Moria"
+    },
+    {
+      "parola": "VALINOR",
+      "definizione": "Le terre beate d'Occidente, dimora dei Valar"
+    },
+    {
+      "parola": "BALIN",
+      "definizione": "Nano compagno di Thorin che tenta di ricolonizzare Moria"
+    },
+    {
+      "parola": "GLOIN",
+      "definizione": "Nano compagno di Thorin e padre di Gimli"
+    },
+    {
+      "parola": "GLAMDRING",
+      "definizione": "La spada elfica impugnata da Gandalf"
+    },
+    {
+      "parola": "DOLGULDUR",
+      "definizione": "Fortezza meridionale del Bosco Atro dove si nasconde il Negromante"
+    },
+    {
+      "parola": "LINDON",
+      "definizione": "Regno costiero elfico a ovest delle Montagne Azzurre"
+    },
+    {
+      "parola": "MITHLOND",
+      "definizione": "I Porti Grigi da cui salpano le navi verso Occidente"
+    },
+    {
+      "parola": "CIRDAN",
+      "definizione": "Signore dei Porti Grigi, custode di Narya"
+    },
+    {
+      "parola": "NARYA",
+      "definizione": "L'anello elfico del Fuoco, con pietra rossa"
+    },
+    {
+      "parola": "NENYA",
+      "definizione": "L'anello elfico dell'Acqua, con pietra bianca"
+    },
+    {
+      "parola": "VILYA",
+      "definizione": "L'anello elfico dell'Aria, custodito da Elrond"
+    },
+    {
+      "parola": "DURIN",
+      "definizione": "Capostipite dei Lungobarba"
+    },
+    {
+      "parola": "QUENYA",
+      "definizione": "L'Alto Elfico, lingua cerimoniale dei Noldor"
+    },
+    {
+      "parola": "SINDARIN",
+      "definizione": "La lingua elfica più diffusa nella Terza Era"
+    },
+    {
+      "parola": "KHUZDUL",
+      "definizione": "L'idioma segreto dei nani"
+    }
+  ]
+}
