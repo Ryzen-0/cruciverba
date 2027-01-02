@@ -2,7 +2,7 @@
   "id": "001-harrypotter",
   "titolo": "Harry Potter 001",
   "sottotitolo": "Cruciverba a tema Harry Potter",
-  "difficolta": "Alto",
+  "difficolta": "Alta",
   "autore": "generato con strumenti/genera_puzzle.py",
   "data": "2026-12-29",
   "griglia": {
