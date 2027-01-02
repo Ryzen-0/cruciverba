@@ -48,9 +48,9 @@
     },
     {
       "nome": "harrypotter",
-      "usate": 213,
+      "usate": 256,
       "totale": 261,
-      "percentuale": 82,
+      "percentuale": 98,
       "puzzle": [
         "001-harrypotter",
         "002-harrypotter",
@@ -62,7 +62,9 @@
         "034-harrypotter",
         "035-harrypotter",
         "036-harrypotter",
-        "037-harrypotter"
+        "037-harrypotter",
+        "049-harrypotter",
+        "050-harrypotter"
       ]
     },
     {

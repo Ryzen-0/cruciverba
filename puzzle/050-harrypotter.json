@@ -1,0 +1,802 @@
+{
+  "id": "050-harrypotter",
+  "titolo": "Harry Potter 050",
+  "sottotitolo": "",
+  "difficolta": "Alta",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2027-01-02",
+  "griglia": {
+    "righe": 17,
+    "colonne": 17,
+    "caselleNere": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        4,
+        15
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        6,
+        15
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        9,
+        16
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        7
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        10,
+        16
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        9
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        11,
+        14
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        11,
+        16
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        11
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        12,
+        16
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        6
+      ],
+      [
+        13,
+        7
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        9
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        13,
+        16
+      ],
+      [
+        14,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        14,
+        11
+      ],
+      [
+        14,
+        12
+      ],
+      [
+        14,
+        13
+      ],
+      [
+        14,
+        14
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        14,
+        16
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        15,
+        3
+      ],
+      [
+        15,
+        4
+      ],
+      [
+        15,
+        5
+      ],
+      [
+        15,
+        6
+      ],
+      [
+        15,
+        7
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        15,
+        9
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        16,
+        8
+      ],
+      [
+        16,
+        9
+      ],
+      [
+        16,
+        10
+      ],
+      [
+        16,
+        11
+      ],
+      [
+        16,
+        12
+      ],
+      [
+        16,
+        13
+      ],
+      [
+        16,
+        14
+      ],
+      [
+        16,
+        15
+      ],
+      [
+        16,
+        16
+      ]
+    ]
+  },
+  "soluzione": [
+    "..C.....QUIETUS..",
+    "PORTIERE......E..",
+    "..U......HOGWARTS",
+    "LOCKHART...R..P.I",
+    "..I.....F..I..E.L",
+    "ALOHOMORA..N..V.E",
+    "B..O....T..G..E.N",
+    "E.PREFETTO.O..R.T",
+    "R..C....U..T..D.E",
+    "F..R..CERCATORE..",
+    "O..U....A.Z......",
+    "R..X......K......",
+    "T.W.FORESTA......",
+    "H.I.......BUNTY..",
+    "..NECESSITA......",
+    "..K.......NIMBUS.",
+    "..YAXLEY........."
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 2,
+      "testo": "L'incantesimo senza perdono che infligge dolore"
+    },
+    {
+      "numero": 2,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 8,
+      "testo": "Riporta la voce al volume normale"
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 14,
+      "testo": "La casa di Hogwarts fondata da Salazar, che premia ambizione e astuzia"
+    },
+    {
+      "numero": 4,
+      "direzione": "orizzontale",
+      "riga": 1,
+      "colonna": 0,
+      "testo": "Difende i tre anelli del campo da Quidditch"
+    },
+    {
+      "numero": 5,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 9,
+      "testo": "La scuola britannica di magia e stregoneria dove Harry studia per sette anni"
+    },
+    {
+      "numero": 6,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 11,
+      "testo": "La banca magica gestita dai folletti a Diagon Alley"
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 16,
+      "testo": "Il preside dalla lunga barba bianca di Hogwarts, l'unico mago che Voldemort temeva"
+    },
+    {
+      "numero": 8,
+      "direzione": "orizzontale",
+      "riga": 3,
+      "colonna": 0,
+      "testo": "Il vanitoso docente di Difesa contro le Arti Oscure, noto per i suoi libri"
+    },
+    {
+      "numero": 9,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 8,
+      "testo": "Incantesimo di tipo offensivo o dispettoso nel mondo magico"
+    },
+    {
+      "numero": 10,
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 0,
+      "testo": "L'incantesimo per aprire porte e serrature chiuse"
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 0,
+      "testo": "Il fratello di Albus Silente, oste del pub Testa di Porco"
+    },
+    {
+      "numero": 11,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 3,
+      "testo": "Oggetto contenente un frammento dell'anima, il segreto dell'immortalità del Signore Oscuro"
+    },
+    {
+      "numero": 12,
+      "direzione": "orizzontale",
+      "riga": 7,
+      "colonna": 2,
+      "testo": "Studente con incarico disciplinare"
+    },
+    {
+      "numero": 13,
+      "direzione": "orizzontale",
+      "riga": 9,
+      "colonna": 6,
+      "testo": "Il ruolo di Harry nella squadra di Quidditch"
+    },
+    {
+      "numero": 14,
+      "direzione": "verticale",
+      "riga": 9,
+      "colonna": 10,
+      "testo": "La prigione insulare del mondo magico britannico, sorvegliata dai Dissennatori."
+    },
+    {
+      "numero": 15,
+      "direzione": "verticale",
+      "riga": 12,
+      "colonna": 2,
+      "testo": "L'elfa domestica legata alla famiglia Crouch"
+    },
+    {
+      "numero": 16,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 4,
+      "testo": "La distesa proibita ai margini del parco di Hogwarts"
+    },
+    {
+      "numero": 17,
+      "direzione": "orizzontale",
+      "riga": 13,
+      "colonna": 10,
+      "testo": "L'assistente fidata che si occupa delle creature di Newt"
+    },
+    {
+      "numero": 18,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 2,
+      "testo": "La stanza che compare solo quando serve davvero"
+    },
+    {
+      "numero": 19,
+      "direzione": "orizzontale",
+      "riga": 15,
+      "colonna": 10,
+      "testo": "Scopa volante da corsa"
+    },
+    {
+      "numero": 20,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 2,
+      "testo": "Il cognome del Mangiamorte Corban, infiltrato al Ministero"
+    }
+  ]
+}

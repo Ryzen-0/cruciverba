@@ -335,6 +335,20 @@
       "titolo": "Ritorno al Futuro 048",
       "sottotitolo": "",
       "difficolta": "Alta"
+    },
+    {
+      "id": "049-harrypotter",
+      "file": "049-harrypotter.json",
+      "titolo": "Harry Potter 049",
+      "sottotitolo": "",
+      "difficolta": "Alta"
+    },
+    {
+      "id": "050-harrypotter",
+      "file": "050-harrypotter.json",
+      "titolo": "Harry Potter 050",
+      "sottotitolo": "",
+      "difficolta": "Alta"
     }
   ]
 }
