@@ -707,7 +707,10 @@ function costruisciSelettore() {
   for (const p of STATO.indice.puzzle) {
     const opt = document.createElement("option");
     opt.value = p.id;
-    opt.textContent = p.titolo + (p.difficolta ? ` (${p.difficolta})` : "");
+    // Formato: "<numero> <argomento> (difficoltà)", es. "001 Harry Potter (Alto)"
+    const numero = String(p.id).split("-")[0];
+    const argomento = p.titolo.replace(/\s+\d+$/, "");
+    opt.textContent = `${numero} ${argomento}` + (p.difficolta ? ` (${p.difficolta})` : "");
     if (p.id === STATO.idCorrente) opt.selected = true;
     selettore.appendChild(opt);
   }
