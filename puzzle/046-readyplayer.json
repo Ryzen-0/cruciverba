@@ -1,0 +1,777 @@
+{
+  "id": "046-readyplayer",
+  "titolo": "Ready Player One 046",
+  "sottotitolo": "Cruciverba a tema Ready Player One e Two",
+  "difficolta": "Alta",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2027-01-02",
+  "griglia": {
+    "righe": 17,
+    "colonne": 17,
+    "caselleNere": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        12
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        3,
+        16
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        14
+      ],
+      [
+        4,
+        16
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        5,
+        16
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        16
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        7,
+        14
+      ],
+      [
+        7,
+        16
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        8,
+        16
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        11,
+        14
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        12,
+        7
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        10
+      ],
+      [
+        13,
+        11
+      ],
+      [
+        13,
+        12
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        14,
+        3
+      ],
+      [
+        14,
+        5
+      ],
+      [
+        14,
+        7
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        15,
+        2
+      ],
+      [
+        15,
+        3
+      ],
+      [
+        15,
+        5
+      ],
+      [
+        15,
+        6
+      ],
+      [
+        15,
+        7
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        15,
+        10
+      ],
+      [
+        15,
+        11
+      ],
+      [
+        15,
+        12
+      ],
+      [
+        15,
+        13
+      ],
+      [
+        15,
+        15
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        16,
+        10
+      ],
+      [
+        16,
+        11
+      ]
+    ]
+  },
+  "soluzione": [
+    "...C..M.W..S.PING",
+    "..HALLIDAY.IOI..S",
+    ".M.R..D.D..M.X..S",
+    "LOOT.ADVENTURE.E.",
+    ".D.U..L....L.L.V.",
+    "G..C..E..L.A...E.",
+    "R..C..T.PARZIVAL.",
+    "E.RIZZO..G.I...Y.",
+    "G..A..W...ZORK.N.",
+    "A.G.W.N..A.N....D",
+    "R.U.A..SORRENTO.E",
+    "I.A.R.C..C......L",
+    "O.N.G.L.CHIAVE..O",
+    "ULTRAMAN.I....S.R",
+    "S.I.M.N..VISORE.E",
+    "....E....I....G.A",
+    "..CASTELLO..SPAWN"
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 3,
+      "testo": "Il supporto fisico delle console retrò"
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 6,
+      "testo": "Il pianeta che ricrea l'infanzia del creatore e custodisce il primo varco"
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 8,
+      "testo": "Il protagonista orfano che vive in un accampamento roulotte nei paraggi di Oklahoma City"
+    },
+    {
+      "numero": 4,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 11,
+      "testo": "L'ambiente digitale immersivo"
+    },
+    {
+      "numero": 5,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 13,
+      "testo": "La latenza della connessione"
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 13,
+      "testo": "L'unità base della grafica classica"
+    },
+    {
+      "numero": 6,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 16,
+      "testo": "La società fondata da Halliday, creatrice del mondo virtuale (sigla)"
+    },
+    {
+      "numero": 7,
+      "direzione": "orizzontale",
+      "riga": 1,
+      "colonna": 2,
+      "testo": "Il genio eccentrico che nelle sue ultime volontà nasconde una caccia al tesoro"
+    },
+    {
+      "numero": 8,
+      "direzione": "orizzontale",
+      "riga": 1,
+      "colonna": 11,
+      "testo": "La multinazionale delle telecomunicazioni che vuole controllare il metaverso (sigla)"
+    },
+    {
+      "numero": 9,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 1,
+      "testo": "La modifica creata dalla community"
+    },
+    {
+      "numero": 10,
+      "direzione": "orizzontale",
+      "riga": 3,
+      "colonna": 0,
+      "testo": "Il bottino raccolto dopo lo scontro"
+    },
+    {
+      "numero": 11,
+      "direzione": "orizzontale",
+      "riga": 3,
+      "colonna": 5,
+      "testo": "Il classico per console a 8 bit che contiene il primo uovo di Pasqua della storia"
+    },
+    {
+      "numero": 12,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 15,
+      "testo": "Nome di battesimo della nonna materna di Art3mis, legata alle sue riserve sull'interfaccia neurale"
+    },
+    {
+      "numero": 13,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 0,
+      "testo": "Il primo nome della Simulation Systems, l'azienda fondata dal creatore"
+    },
+    {
+      "numero": 14,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 9,
+      "testo": "Il ritardo di rete in partita"
+    },
+    {
+      "numero": 15,
+      "direzione": "orizzontale",
+      "riga": 6,
+      "colonna": 8,
+      "testo": "L'avatar usato da Wade, dedicato al cavaliere del Santo Graal"
+    },
+    {
+      "numero": 16,
+      "direzione": "orizzontale",
+      "riga": 7,
+      "colonna": 2,
+      "testo": "Uno dei cinque giovani cacciatori del clan che affianca Wade nel sequel"
+    },
+    {
+      "numero": 17,
+      "direzione": "orizzontale",
+      "riga": 8,
+      "colonna": 10,
+      "testo": "Il gioco testuale che vale la chiave di giada a chi lo completa"
+    },
+    {
+      "numero": 18,
+      "direzione": "verticale",
+      "riga": 9,
+      "colonna": 2,
+      "testo": "I controller tattili di precisione per manipolare gli oggetti virtuali"
+    },
+    {
+      "numero": 19,
+      "direzione": "verticale",
+      "riga": 9,
+      "colonna": 4,
+      "testo": "Il film del 1983 la cui interpretazione apre il primo varco"
+    },
+    {
+      "numero": 20,
+      "direzione": "verticale",
+      "riga": 9,
+      "colonna": 9,
+      "testo": "La raccolta di memorie del creatore"
+    },
+    {
+      "numero": 21,
+      "direzione": "verticale",
+      "riga": 9,
+      "colonna": 16,
+      "testo": "L'auto del tempo modificata, simbolo della trilogia di Ritorno al Futuro"
+    },
+    {
+      "numero": 22,
+      "direzione": "orizzontale",
+      "riga": 10,
+      "colonna": 7,
+      "testo": "Il responsabile delle operazioni del consorzio rivale, nemico giurato del protagonista"
+    },
+    {
+      "numero": 23,
+      "direzione": "verticale",
+      "riga": 11,
+      "colonna": 6,
+      "testo": "Il gruppo organizzato di utenti"
+    },
+    {
+      "numero": 24,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 8,
+      "testo": "Di rame, giada o cristallo: apre una soglia della caccia"
+    },
+    {
+      "numero": 25,
+      "direzione": "orizzontale",
+      "riga": 13,
+      "colonna": 0,
+      "testo": "L'eroe gigante il cui artefatto permette a Parzival di distruggere il mecha del rivale"
+    },
+    {
+      "numero": 26,
+      "direzione": "verticale",
+      "riga": 13,
+      "colonna": 14,
+      "testo": "La casa giapponese il cui gioco ninja ispira uno dei mondi della seconda caccia"
+    },
+    {
+      "numero": 27,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 9,
+      "testo": "Il dispositivo ottico per la realtà virtuale"
+    },
+    {
+      "numero": 28,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 2,
+      "testo": "La fortezza di Anorak, meta dell'ultima porta della caccia"
+    },
+    {
+      "numero": 29,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 12,
+      "testo": "Il punto di comparsa del personaggio"
+    }
+  ]
+}

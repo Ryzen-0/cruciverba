@@ -1,0 +1,726 @@
+{
+  "id": "043-warcraft",
+  "titolo": "World of Warcraft 043",
+  "sottotitolo": "",
+  "difficolta": "Alta",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2027-01-02",
+  "griglia": {
+    "righe": 17,
+    "colonne": 17,
+    "caselleNere": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        0,
+        13
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        12
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        4,
+        15
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        6,
+        15
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        7,
+        14
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        10,
+        16
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        9
+      ],
+      [
+        12,
+        11
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        12,
+        16
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        6
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        9
+      ],
+      [
+        13,
+        11
+      ],
+      [
+        13,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        16
+      ],
+      [
+        14,
+        14
+      ],
+      [
+        14,
+        16
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        15,
+        2
+      ],
+      [
+        15,
+        4
+      ],
+      [
+        15,
+        5
+      ],
+      [
+        15,
+        6
+      ],
+      [
+        15,
+        7
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        15,
+        9
+      ],
+      [
+        15,
+        11
+      ],
+      [
+        15,
+        12
+      ],
+      [
+        15,
+        14
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        16,
+        2
+      ],
+      [
+        16,
+        3
+      ],
+      [
+        16,
+        14
+      ],
+      [
+        16,
+        16
+      ]
+    ]
+  },
+  "soluzione": [
+    "......J..........",
+    ".TUNDRABOREALE..K",
+    "......I....L..L.E",
+    "TERREINFETTE..A.L",
+    "E.....A..H.X..D.T",
+    "REXXAR..VALSHARAH",
+    "R........L.T..O.U",
+    "E..M.K.G.Y.R.S..Z",
+    "E..A.A.O.S.A.P..A",
+    "SHOLAZAR.S.S.E..D",
+    "T..F.Z.G.R.Z.D.Y.",
+    "E..U.A.R.A.ATIESH",
+    "R.ARAKKOA.G..Z.H.",
+    "N..I...N..L..I.A.",
+    "ELMODELDOMINIO.A.",
+    "...N......F..N.R.",
+    "....ARCHIMONDE.J."
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 6,
+      "testo": "La maga umana che guidò i sopravvissuti di Theramore ed è figlia dell'ammiraglio Proudmoore."
+    },
+    {
+      "numero": 2,
+      "direzione": "orizzontale",
+      "riga": 1,
+      "colonna": 1,
+      "testo": "La distesa ghiacciata occidentale di Nordania, abitata anche dai tuskarr."
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 11,
+      "testo": "L'Aspetto dei draghi rossi, associata alla vita e alla protezione di Azeroth."
+    },
+    {
+      "numero": 4,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 16,
+      "testo": "L'arcilich che servì il Flagello e fu uno dei principali luogotenenti del Re dei Lich."
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 14,
+      "testo": "La classe specializzata in furtività, veleni, imboscate e colpi precisi."
+    },
+    {
+      "numero": 6,
+      "direzione": "orizzontale",
+      "riga": 3,
+      "colonna": 0,
+      "testo": "Le zone dei Regni Orientali sconvolte dalla piaga dei non morti."
+    },
+    {
+      "numero": 6,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 0,
+      "testo": "I resti frammentati del pianeta Draenor, raggiungibili attraverso il Portale Oscuro."
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 9,
+      "testo": "La guida dei Nobili Oscuri che si ribellò alla reggente Elisande a Suramar."
+    },
+    {
+      "numero": 8,
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 0,
+      "testo": "Il campione mezzorco dell'Orda, celebre per combattere al fianco delle proprie bestie."
+    },
+    {
+      "numero": 9,
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 8,
+      "testo": "La regione boscosa delle Isole Disperse considerata la culla del druidismo."
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 3,
+      "testo": "Il druido più celebre di Azeroth, compagno di Tyrande e fratello di Illidan."
+    },
+    {
+      "numero": 11,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 5,
+      "testo": "Il signore della rovina demoniaco che sorvegliò a lungo il Portale Oscuro."
+    },
+    {
+      "numero": 12,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 7,
+      "testo": "La regione rocciosa di Draenor dominata da creature gigantesche e macchine da guerra."
+    },
+    {
+      "numero": 13,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 13,
+      "testo": "L'istanza progettata per gruppi ridotti di avventurieri."
+    },
+    {
+      "numero": 14,
+      "direzione": "orizzontale",
+      "riga": 9,
+      "colonna": 0,
+      "testo": "Il bacino verdeggiante di Nordania, ricco di vita e protetto dai custodi titanici."
+    },
+    {
+      "numero": 15,
+      "direzione": "verticale",
+      "riga": 10,
+      "colonna": 15,
+      "testo": "L'antico Dio che lasciò su Pandaria una terribile eredità sotto forma di emozioni corrotte."
+    },
+    {
+      "numero": 16,
+      "direzione": "orizzontale",
+      "riga": 11,
+      "colonna": 11,
+      "testo": "Il bastone leggendario associato ai Guardiani di Tirisfal e in particolare a Medivh."
+    },
+    {
+      "numero": 17,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 2,
+      "testo": "Il popolo alato originario di Draenor, legato alle guglie e ai misteri di Arak."
+    },
+    {
+      "numero": 18,
+      "direzione": "verticale",
+      "riga": 12,
+      "colonna": 10,
+      "testo": "L'iscrizione che modifica l'aspetto o alcuni effetti di determinate abilità."
+    },
+    {
+      "numero": 19,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 0,
+      "testo": "Il copricapo che conferiva il controllo sul Flagello a chi sedeva sul Trono di Ghiaccio."
+    },
+    {
+      "numero": 20,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 4,
+      "testo": "Il comandante demoniaco che guidò l'invasione della Legione durante la Terza Guerra."
+    }
+  ]
+}

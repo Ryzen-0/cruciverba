@@ -1,0 +1,742 @@
+{
+  "id": "035-harrypotter",
+  "titolo": "Harry Potter 035",
+  "sottotitolo": "Cruciverba a tema Harry Potter",
+  "difficolta": "Alta",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2027-01-02",
+  "griglia": {
+    "righe": 17,
+    "colonne": 17,
+    "caselleNere": [
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        2,
+        16
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        6,
+        15
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        9
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        0
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        12,
+        8
+      ],
+      [
+        12,
+        9
+      ],
+      [
+        12,
+        10
+      ],
+      [
+        12,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        13,
+        6
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        9
+      ],
+      [
+        13,
+        10
+      ],
+      [
+        13,
+        11
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        0
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        14,
+        14
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        14,
+        16
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        15,
+        2
+      ],
+      [
+        15,
+        4
+      ],
+      [
+        15,
+        5
+      ],
+      [
+        15,
+        6
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        15,
+        9
+      ],
+      [
+        15,
+        10
+      ],
+      [
+        15,
+        11
+      ],
+      [
+        15,
+        13
+      ],
+      [
+        15,
+        14
+      ],
+      [
+        15,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        16,
+        8
+      ]
+    ]
+  },
+  "soluzione": [
+    "HERMIONE...SPRITE",
+    "...A....G...I....",
+    "..EXPELLIARMUS...",
+    "...I....R...M...M",
+    ".D.M...MANDRAGORA",
+    ".E.E.T..T.....B.R",
+    ".M..CAPPELLO..S.C",
+    ".I...S..M...S.C.H",
+    ".G.B.S..P...C.U.I",
+    "LUMACORNO...R.R.O",
+    ".I.C.R.A.OBLIVION",
+    ".S.C.O.R....M.A.E",
+    ".E.H.S.C....G.L.R",
+    "...E.S.I....E.E.O",
+    ".VITIOUS.JACOB...",
+    "...T...S....U....",
+    ".DIADEMA.ESPRESSO"
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 0,
+      "testo": "Strega geniale amica di Harry"
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 3,
+      "testo": "Olympe, la preside semigigante di Beauxbatons"
+    },
+    {
+      "numero": 3,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 11,
+      "testo": "Il cognome della docente di Erbologia e direttrice di Tassorosso"
+    },
+    {
+      "numero": 4,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 12,
+      "testo": "Strumento di scrittura magico"
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 8,
+      "testo": "La piccola clessidra magica che permette a chi la porta di tornare indietro nel tempo."
+    },
+    {
+      "numero": 6,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 2,
+      "testo": "Disarma l'avversario"
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 16,
+      "testo": "Il teschio con un serpente che i seguaci del Signore Oscuro proiettano nel cielo."
+    },
+    {
+      "numero": 8,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 1,
+      "testo": "La creatura scimmiosa timida i cui capelli diventano invisibili"
+    },
+    {
+      "numero": 9,
+      "direzione": "orizzontale",
+      "riga": 4,
+      "colonna": 7,
+      "testo": "Pianta dal grido letale"
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 14,
+      "testo": "Il giovane mago o la giovane strega in cui si manifesta un'entità oscura nata dalla repressione della magia."
+    },
+    {
+      "numero": 11,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 5,
+      "testo": "La casa di Hogwarts fondata da Tosca, che premia lealtà, pazienza e giustizia"
+    },
+    {
+      "numero": 12,
+      "direzione": "orizzontale",
+      "riga": 6,
+      "colonna": 4,
+      "testo": "Il copricapo parlante che assegna gli studenti di primo anno alle quattro case di Hogwarts"
+    },
+    {
+      "numero": 13,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 12,
+      "testo": "Il Ministro della Magia ex-Auror dal carattere duro"
+    },
+    {
+      "numero": 14,
+      "direzione": "verticale",
+      "riga": 8,
+      "colonna": 3,
+      "testo": "Lo strumento legnoso con cui i maghi canalizzano la magia; quella di Harry è di agrifoglio e piuma di fenice"
+    },
+    {
+      "numero": 15,
+      "direzione": "orizzontale",
+      "riga": 9,
+      "colonna": 0,
+      "testo": "L'ex direttore di Serpeverde amante delle pozioni e dei dolci"
+    },
+    {
+      "numero": 16,
+      "direzione": "verticale",
+      "riga": 9,
+      "colonna": 7,
+      "testo": "La madre di Draco che mentì a Voldemort per salvare Harry"
+    },
+    {
+      "numero": 17,
+      "direzione": "orizzontale",
+      "riga": 10,
+      "colonna": 9,
+      "testo": "L'incantesimo di memoria, usato per cancellare o modificare i ricordi."
+    },
+    {
+      "numero": 18,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 1,
+      "testo": "Il piccolo docente di Incantesimi e campione di duello"
+    },
+    {
+      "numero": 19,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 9,
+      "testo": "Il fornaio No-Mag amico fidato di Newt"
+    },
+    {
+      "numero": 20,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 1,
+      "testo": "L'Horcrux di Priscilla Corvonero nascosto nella Stanza delle Necessità"
+    },
+    {
+      "numero": 21,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 9,
+      "testo": "Treno rosso verso la scuola"
+    }
+  ]
+}

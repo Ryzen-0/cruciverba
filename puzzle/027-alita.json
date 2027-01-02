@@ -1,0 +1,573 @@
+{
+  "id": "027-alita",
+  "titolo": "Alita 027",
+  "sottotitolo": "Battle Angel Alita, Last Order e Mars Chronicle",
+  "difficolta": "Molto difficile",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2027-01-02",
+  "griglia": {
+    "righe": 15,
+    "colonne": 15,
+    "caselleNere": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        9
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        14
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        6
+      ],
+      [
+        13,
+        7
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        9
+      ],
+      [
+        13,
+        10
+      ],
+      [
+        13,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        14,
+        9
+      ]
+    ]
+  },
+  "soluzione": [
+    "...Y..F..TERRA.",
+    "MOTORBALL.M.E.K",
+    "...K..T...B.A.A",
+    "JIRO..A..VECTOR",
+    "....J.M...Y.T.M",
+    ".ORFANOTROFIO.A",
+    "....S.R...O.R.T",
+    "C.M.HOGAN.W.E.R",
+    "E.A.U.A.......O",
+    "R.U.G.N....D..N",
+    "VILMAFACHIRI.S.",
+    "E.W.N......N.F.",
+    "L.U..ZWEIKLAUE.",
+    "L.R........M.R.",
+    "O.FACTORY.NOVAX"
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 3,
+      "testo": "L'identità che la protagonista ricorda di aver avuto prima della caduta sulla Terra."
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 6,
+      "testo": "Il misterioso nucleo nanotecnologico che accompagna le trasformazioni del corpo artificiale."
+    },
+    {
+      "numero": 3,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 9,
+      "testo": "Il pianeta devastato dall'impatto di un meteorite che ha quasi cancellato l'umanità."
+    },
+    {
+      "numero": 4,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 10,
+      "testo": "Il gruppo oracolare marziano che predice un destino eccezionale per due bambine."
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 12,
+      "testo": "Il dispositivo energetico associato al sistema di passaggio spazio-temporale e alle funzioni del corpo Imaginos."
+    },
+    {
+      "numero": 6,
+      "direzione": "orizzontale",
+      "riga": 1,
+      "colonna": 0,
+      "testo": "Lo sport su pattini motorizzati in cui i cyborg si contendono una sfera lungo un tracciato."
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 14,
+      "testo": "La dottrina seguita da Desty Nova per studiare gli effetti delle azioni sul destino degli individui."
+    },
+    {
+      "numero": 8,
+      "direzione": "orizzontale",
+      "riga": 3,
+      "colonna": 0,
+      "testo": "Il giovane comandante del plotone di bambini che Zaji e gli altri non riescono a salvare in tempo."
+    },
+    {
+      "numero": 9,
+      "direzione": "orizzontale",
+      "riga": 3,
+      "colonna": 9,
+      "testo": "Il capo del mercato nero che promette a Yugo di aiutarlo a raggiungere la città sospesa."
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 4,
+      "testo": "Il campione assoluto di Motorball, maestro della disciplina Maschine Klatsch."
+    },
+    {
+      "numero": 11,
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 1,
+      "testo": "La struttura diretta da C. Sanguis che si prende cura dei bambini in una società poco attenta a loro."
+    },
+    {
+      "numero": 12,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 0,
+      "testo": "La parte organica che può essere conservata e trasferita in un corpo artificiale."
+    },
+    {
+      "numero": 13,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 2,
+      "testo": "Il nome in codice dell’operazione militare marziana a cui partecipa Yoko durante le guerre di terraformazione."
+    },
+    {
+      "numero": 14,
+      "direzione": "orizzontale",
+      "riga": 7,
+      "colonna": 4,
+      "testo": "Il combattente che appartiene alla squadra dei Karateka Spaziali e viene sconfitto dalla guardia marziana."
+    },
+    {
+      "numero": 15,
+      "direzione": "verticale",
+      "riga": 9,
+      "colonna": 11,
+      "testo": "L'enorme struttura energetica che avvolge il pianeta della squadra gioviana e riceve l'energia scaricata dal suo combattente."
+    },
+    {
+      "numero": 16,
+      "direzione": "orizzontale",
+      "riga": 10,
+      "colonna": 0,
+      "testo": "Uno dei nomi assunti nel corso dei secoli dalla donna immortale legata alla storia di Alita."
+    },
+    {
+      "numero": 17,
+      "direzione": "verticale",
+      "riga": 10,
+      "colonna": 13,
+      "testo": "L'oggetto che i partecipanti devono contendersi e portare fino al termine del tracciato."
+    },
+    {
+      "numero": 18,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 5,
+      "testo": "L’ex superiore di Yoko nel corpo d’élite dei Panzer Kunstler, che la intercetta su Jeru."
+    },
+    {
+      "numero": 19,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 2,
+      "testo": "L’organizzazione che amministra la città inferiore e punisce chi viola le sue leggi."
+    },
+    {
+      "numero": 20,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 10,
+      "testo": "La nuova incarnazione dello scienziato di Salem, ottenuta attraverso una procedura di ricostruzione del corpo e trasferimento della coscienza."
+    }
+  ]
+}

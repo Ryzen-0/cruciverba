@@ -1,0 +1,592 @@
+{
+  "id": "028-alita",
+  "titolo": "Alita 028",
+  "sottotitolo": "Battle Angel Alita, Last Order e Mars Chronicle",
+  "difficolta": "Molto difficile",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2027-01-02",
+  "griglia": {
+    "righe": 15,
+    "colonne": 15,
+    "caselleNere": [
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        12
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        10,
+        7
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        12,
+        0
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        12,
+        7
+      ],
+      [
+        12,
+        8
+      ],
+      [
+        12,
+        9
+      ],
+      [
+        12,
+        10
+      ],
+      [
+        12,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        14,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        14,
+        3
+      ],
+      [
+        14,
+        5
+      ],
+      [
+        14,
+        6
+      ],
+      [
+        14,
+        7
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        14,
+        11
+      ],
+      [
+        14,
+        13
+      ],
+      [
+        14,
+        14
+      ]
+    ]
+  },
+  "soluzione": [
+    "MAKAKU....DANKO",
+    "A...A....B.L...",
+    "SUPERFICIE.I...",
+    "K...M....R.T...",
+    "E.N.A.PLASMA..L",
+    "T.O......E....O",
+    "U.L.J.Z..R..T.U",
+    "MELKIZEDEK..I.C",
+    "O.I.M.K..E..G.O",
+    "R.N.R.K.ERIKA.L",
+    "..S.O.A.....Z.L",
+    "..O.S..AGAMBADI",
+    "..N.C.......U.N",
+    ".NANOMACCHINE.S",
+    "..N.E.......R.."
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 0,
+      "testo": "Il criminale potenziato che rappresenta uno dei primi grandi avversari della protagonista."
+    },
+    {
+      "numero": 1,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 0,
+      "testo": "La particolare anomalia biologica che può manifestarsi come un volto cosciente sul corpo di un ospite."
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 4,
+      "testo": "La dottrina filosofica che guida gli esperimenti e le riflessioni dello scienziato di Salem."
+    },
+    {
+      "numero": 3,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 10,
+      "testo": "L’arma berserker senziente che compare sulla spalla di Alita in Mars Chronicle."
+    },
+    {
+      "numero": 4,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 11,
+      "testo": "Il nome attribuito alla cyborg dopo il suo ritrovamento tra i rottami della città inferiore."
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 9,
+      "testo": "Il modello di corpo da combattimento fornito alla protagonista dal cybermedico."
+    },
+    {
+      "numero": 6,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 0,
+      "testo": "Il mondo inferiore su cui vivono gli abitanti della città discarica, sotto la metropoli sospesa."
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 2,
+      "testo": "La donna che lavora nelle miniere d'oro e ha un legame decisivo con la nascita di Yoko."
+    },
+    {
+      "numero": 8,
+      "direzione": "orizzontale",
+      "riga": 4,
+      "colonna": 6,
+      "testo": "La materia energetica che il corpo da combattimento più avanzato può manipolare a scopo offensivo."
+    },
+    {
+      "numero": 9,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 14,
+      "testo": "L'operatrice del G.I.B. che diventa una delle più importanti alleate della protagonista."
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 6,
+      "colonna": 4,
+      "testo": "L'assistente dello scienziato di Salem che finisce per affidare a un robot il compito di distruggere la città."
+    },
+    {
+      "numero": 11,
+      "direzione": "verticale",
+      "riga": 6,
+      "colonna": 6,
+      "testo": "Il karateka spaziale che sfida Sechs e rivela un legame con il passato di Toji."
+    },
+    {
+      "numero": 12,
+      "direzione": "verticale",
+      "riga": 6,
+      "colonna": 12,
+      "testo": "Fondatrice dell'arte di combattimento Panzer Kunst, devastante contro i cyborg."
+    },
+    {
+      "numero": 13,
+      "direzione": "orizzontale",
+      "riga": 7,
+      "colonna": 0,
+      "testo": "Il sistema informatico che esercita il controllo sulla città sospesa e sulla sua struttura gemella."
+    },
+    {
+      "numero": 14,
+      "direzione": "orizzontale",
+      "riga": 9,
+      "colonna": 8,
+      "testo": "La bambina che stringe un legame con Yoko durante gli eventi ambientati sul pianeta rosso."
+    },
+    {
+      "numero": 15,
+      "direzione": "orizzontale",
+      "riga": 11,
+      "colonna": 7,
+      "testo": "Il governatore di Jeru, noto anche con un titolo legato alla Trinità."
+    },
+    {
+      "numero": 16,
+      "direzione": "orizzontale",
+      "riga": 13,
+      "colonna": 1,
+      "testo": "Gli elementi microscopici capaci di ricostruire corpi artificiali, alterare la materia e sfuggire ai sistemi di contenimento."
+    }
+  ]
+}

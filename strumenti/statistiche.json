@@ -2,14 +2,18 @@
   "pool": [
     {
       "nome": "alita",
-      "usate": 61,
+      "usate": 133,
       "totale": 134,
-      "percentuale": 46,
+      "percentuale": 99,
       "puzzle": [
         "017-alita",
         "018-alita",
         "019-alita",
-        "023-alita"
+        "023-alita",
+        "027-alita",
+        "028-alita",
+        "029-alita",
+        "030-alita"
       ]
     },
     {
@@ -44,14 +48,21 @@
     },
     {
       "nome": "harrypotter",
-      "usate": 57,
+      "usate": 213,
       "totale": 261,
-      "percentuale": 22,
+      "percentuale": 82,
       "puzzle": [
         "001-harrypotter",
         "002-harrypotter",
         "003-harrypotter",
-        "005-harrypotter"
+        "005-harrypotter",
+        "031-harrypotter",
+        "032-harrypotter",
+        "033-harrypotter",
+        "034-harrypotter",
+        "035-harrypotter",
+        "036-harrypotter",
+        "037-harrypotter"
       ]
     },
     {
@@ -65,12 +76,14 @@
     },
     {
       "nome": "readyplayer",
-      "usate": 51,
+      "usate": 86,
       "totale": 104,
-      "percentuale": 49,
+      "percentuale": 83,
       "puzzle": [
         "011-readyplayer",
-        "012-readyplayer"
+        "012-readyplayer",
+        "045-readyplayer",
+        "046-readyplayer"
       ]
     },
     {
@@ -84,23 +97,29 @@
     },
     {
       "nome": "ritornoalfuturo",
-      "usate": 30,
+      "usate": 76,
       "totale": 94,
-      "percentuale": 32,
+      "percentuale": 81,
       "puzzle": [
         "013-ritornoalfuturo",
-        "014-ritornoalfuturo"
+        "014-ritornoalfuturo",
+        "047-ritornoalfuturo",
+        "048-ritornoalfuturo"
       ]
     },
     {
       "nome": "signoredeglianelli",
-      "usate": 58,
+      "usate": 144,
       "totale": 177,
-      "percentuale": 33,
+      "percentuale": 81,
       "puzzle": [
         "004-signoredeglianelli",
         "020-signoredeglianelli",
-        "021-signoredeglianelli"
+        "021-signoredeglianelli",
+        "038-signoredeglianelli",
+        "039-signoredeglianelli",
+        "040-signoredeglianelli",
+        "041-signoredeglianelli"
       ]
     },
     {
@@ -115,11 +134,14 @@
     },
     {
       "nome": "warcraft",
-      "usate": 19,
+      "usate": 81,
       "totale": 199,
-      "percentuale": 10,
+      "percentuale": 41,
       "puzzle": [
-        "008-warcraft"
+        "008-warcraft",
+        "042-warcraft",
+        "043-warcraft",
+        "044-warcraft"
       ]
     }
   ],

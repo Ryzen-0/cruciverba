@@ -5,21 +5,21 @@
       "file": "001-harrypotter.json",
       "titolo": "Harry Potter 001",
       "sottotitolo": "Cruciverba a tema Harry Potter",
-      "difficolta": "Alto"
+      "difficolta": "Alta"
     },
     {
       "id": "002-harrypotter",
       "file": "002-harrypotter.json",
       "titolo": "Harry Potter 002",
       "sottotitolo": "Cruciverba a tema Harry Potter",
-      "difficolta": "Alto"
+      "difficolta": "Alta"
     },
     {
       "id": "003-harrypotter",
       "file": "003-harrypotter.json",
       "titolo": "Harry Potter 003",
       "sottotitolo": "Cruciverba a tema Harry Potter",
-      "difficolta": "Alto"
+      "difficolta": "Alta"
     },
     {
       "id": "004-signoredeglianelli",
@@ -33,14 +33,14 @@
       "file": "005-harrypotter.json",
       "titolo": "Harry Potter 005",
       "sottotitolo": "Cruciverba a tema Harry Potter",
-      "difficolta": "Alto"
+      "difficolta": "Alta"
     },
     {
       "id": "006-ralphspaccatutto",
       "file": "006-ralphspaccatutto.json",
       "titolo": "Ralph Spaccatutto 006",
       "sottotitolo": "Cruciverba a tema Ralph Spaccatutto",
-      "difficolta": "Alto"
+      "difficolta": "Alta"
     },
     {
       "id": "007-streetfighter",
@@ -54,63 +54,63 @@
       "file": "008-warcraft.json",
       "titolo": "World of Warcraft 008",
       "sottotitolo": "Cruciverba a tema Warcraft",
-      "difficolta": "Alto"
+      "difficolta": "Alta"
     },
     {
       "id": "009-retrogaming",
       "file": "009-retrogaming.json",
       "titolo": "Retrogaming 009",
       "sottotitolo": "Cruciverba a tema Warcraft",
-      "difficolta": "Alto"
+      "difficolta": "Alta"
     },
     {
       "id": "010-finalfantasy",
       "file": "010-finalfantasy.json",
       "titolo": "Final Fantasy 010",
       "sottotitolo": "Cruciverba a tema Final Fantasy",
-      "difficolta": "Alto"
+      "difficolta": "Alta"
     },
     {
       "id": "011-readyplayer",
       "file": "011-readyplayer.json",
       "titolo": "Ready Player One 011",
       "sottotitolo": "Cruciverba a tema Ready Player One e Two",
-      "difficolta": "Alto"
+      "difficolta": "Alta"
     },
     {
       "id": "012-readyplayer",
       "file": "012-readyplayer.json",
       "titolo": "Ready Player One 012",
       "sottotitolo": "Cruciverba a tema Ready Player One e Two",
-      "difficolta": "Alto"
+      "difficolta": "Alta"
     },
     {
-      "id": "013-ritornoalfuruto",
+      "id": "013-ritornoalfuturo",
       "file": "013-ritornoalfuturo.json",
       "titolo": "Ritorno al Futuro 013",
       "sottotitolo": "Cruciverba a tema Ritorno al Futuro",
-      "difficolta": "Alto"
+      "difficolta": "Alta"
     },
     {
-      "id": "014-ritornoalfuruto",
+      "id": "014-ritornoalfuturo",
       "file": "014-ritornoalfuturo.json",
       "titolo": "Ritorno al Futuro 014",
       "sottotitolo": "Cruciverba a tema Ritorno al Futuro",
-      "difficolta": "Alto"
+      "difficolta": "Alta"
     },
     {
       "id": "015-goonies",
       "file": "015-goonies.json",
       "titolo": "I Goonies 015",
       "sottotitolo": "Cruciverba a tema Goonies",
-      "difficolta": "Alto"
+      "difficolta": "Alta"
     },
     {
       "id": "016-goonies",
       "file": "016-goonies.json",
       "titolo": "I Goonies 016",
       "sottotitolo": "Cruciverba a tema Goonies",
-      "difficolta": "Alto"
+      "difficolta": "Alta"
     },
     {
       "id": "017-alita",
@@ -180,6 +180,160 @@
       "file": "026-film-80-90.json",
       "titolo": "Film anni 80 e 90 026",
       "sottotitolo": "Titoli cult del cinema degli anni '80 e '90",
+      "difficolta": "Alta"
+    },
+    {
+      "id": "027-alita",
+      "file": "027-alita.json",
+      "titolo": "Alita 027",
+      "sottotitolo": "Battle Angel Alita, Last Order e Mars Chronicle",
+      "difficolta": "Molto difficile"
+    },
+    {
+      "id": "028-alita",
+      "file": "028-alita.json",
+      "titolo": "Alita 028",
+      "sottotitolo": "Battle Angel Alita, Last Order e Mars Chronicle",
+      "difficolta": "Molto difficile"
+    },
+    {
+      "id": "029-alita",
+      "file": "029-alita.json",
+      "titolo": "Alita 029",
+      "sottotitolo": "Battle Angel Alita, Last Order e Mars Chronicle",
+      "difficolta": "Molto difficile"
+    },
+    {
+      "id": "030-alita",
+      "file": "030-alita.json",
+      "titolo": "Alita 030",
+      "sottotitolo": "Battle Angel Alita, Last Order e Mars Chronicle",
+      "difficolta": "Molto difficile"
+    },
+    {
+      "id": "031-harrypotter",
+      "file": "031-harrypotter.json",
+      "titolo": "Harry Potter 031",
+      "sottotitolo": "Cruciverba a tema Harry Potter",
+      "difficolta": "Alta"
+    },
+    {
+      "id": "032-harrypotter",
+      "file": "032-harrypotter.json",
+      "titolo": "Harry Potter 032",
+      "sottotitolo": "Cruciverba a tema Harry Potter",
+      "difficolta": "Alta"
+    },
+    {
+      "id": "033-harrypotter",
+      "file": "033-harrypotter.json",
+      "titolo": "Harry Potter 033",
+      "sottotitolo": "Cruciverba a tema Harry Potter",
+      "difficolta": "Alta"
+    },
+    {
+      "id": "034-harrypotter",
+      "file": "034-harrypotter.json",
+      "titolo": "Harry Potter 034",
+      "sottotitolo": "Cruciverba a tema Harry Potter",
+      "difficolta": "Alta"
+    },
+    {
+      "id": "035-harrypotter",
+      "file": "035-harrypotter.json",
+      "titolo": "Harry Potter 035",
+      "sottotitolo": "Cruciverba a tema Harry Potter",
+      "difficolta": "Alta"
+    },
+    {
+      "id": "036-harrypotter",
+      "file": "036-harrypotter.json",
+      "titolo": "Harry Potter 036",
+      "sottotitolo": "Cruciverba a tema Harry Potter",
+      "difficolta": "Alta"
+    },
+    {
+      "id": "037-harrypotter",
+      "file": "037-harrypotter.json",
+      "titolo": "Harry Potter 037",
+      "sottotitolo": "Cruciverba a tema Harry Potter",
+      "difficolta": "Alta"
+    },
+    {
+      "id": "038-signoredeglianelli",
+      "file": "038-signoredeglianelli.json",
+      "titolo": "Signore degli Anelli 038",
+      "sottotitolo": "",
+      "difficolta": "Molto difficile"
+    },
+    {
+      "id": "039-signoredeglianelli",
+      "file": "039-signoredeglianelli.json",
+      "titolo": "Signore degli Anelli 039",
+      "sottotitolo": "",
+      "difficolta": "Molto difficile"
+    },
+    {
+      "id": "040-signoredeglianelli",
+      "file": "040-signoredeglianelli.json",
+      "titolo": "Signore degli Anelli 040",
+      "sottotitolo": "",
+      "difficolta": "Molto difficile"
+    },
+    {
+      "id": "041-signoredeglianelli",
+      "file": "041-signoredeglianelli.json",
+      "titolo": "Signore degli Anelli 041",
+      "sottotitolo": "",
+      "difficolta": "Molto difficile"
+    },
+    {
+      "id": "042-warcraft",
+      "file": "042-warcraft.json",
+      "titolo": "World of Warcraft 042",
+      "sottotitolo": "",
+      "difficolta": "Alta"
+    },
+    {
+      "id": "043-warcraft",
+      "file": "043-warcraft.json",
+      "titolo": "World of Warcraft 043",
+      "sottotitolo": "",
+      "difficolta": "Alta"
+    },
+    {
+      "id": "044-warcraft",
+      "file": "044-warcraft.json",
+      "titolo": "World of Warcraft 044",
+      "sottotitolo": "",
+      "difficolta": "Alta"
+    },
+    {
+      "id": "045-readyplayer",
+      "file": "045-readyplayer.json",
+      "titolo": "Ready Player One 045",
+      "sottotitolo": "Cruciverba a tema Ready Player One e Two",
+      "difficolta": "Alta"
+    },
+    {
+      "id": "046-readyplayer",
+      "file": "046-readyplayer.json",
+      "titolo": "Ready Player One 046",
+      "sottotitolo": "Cruciverba a tema Ready Player One e Two",
+      "difficolta": "Alta"
+    },
+    {
+      "id": "047-ritornoalfuturo",
+      "file": "047-ritornoalfuturo.json",
+      "titolo": "Ritorno al Futuro 047",
+      "sottotitolo": "",
+      "difficolta": "Alta"
+    },
+    {
+      "id": "048-ritornoalfuturo",
+      "file": "048-ritornoalfuturo.json",
+      "titolo": "Ritorno al Futuro 048",
+      "sottotitolo": "",
       "difficolta": "Alta"
     }
   ]

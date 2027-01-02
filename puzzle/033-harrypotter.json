@@ -1,0 +1,728 @@
+{
+  "id": "033-harrypotter",
+  "titolo": "Harry Potter 033",
+  "sottotitolo": "Cruciverba a tema Harry Potter",
+  "difficolta": "Alta",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2027-01-02",
+  "griglia": {
+    "righe": 17,
+    "colonne": 17,
+    "caselleNere": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        13
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        2,
+        16
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        3,
+        16
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        5,
+        16
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        6,
+        15
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        7
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        10
+      ],
+      [
+        13,
+        11
+      ],
+      [
+        13,
+        12
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        14,
+        3
+      ],
+      [
+        14,
+        4
+      ],
+      [
+        14,
+        5
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        15,
+        2
+      ],
+      [
+        15,
+        3
+      ],
+      [
+        15,
+        4
+      ],
+      [
+        15,
+        5
+      ],
+      [
+        15,
+        7
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        15,
+        9
+      ],
+      [
+        15,
+        10
+      ],
+      [
+        15,
+        11
+      ],
+      [
+        15,
+        12
+      ],
+      [
+        15,
+        13
+      ],
+      [
+        15,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        16,
+        5
+      ],
+      [
+        16,
+        7
+      ],
+      [
+        16,
+        15
+      ],
+      [
+        16,
+        16
+      ]
+    ]
+  },
+  "soluzione": [
+    "S..D.ARABELLA....",
+    "A..R........V.A..",
+    "MALANDRINI..A.B..",
+    "B..C..I.....D.E..",
+    "U..O..D..S.HAGRID",
+    "C...O.D..H..K.N..",
+    "O.G.M.I.MARGE.A.C",
+    "..O.N.K..C..D.T.O",
+    "S.L.I.U..KREACHER",
+    "C.D.O.L..L..V.Y.V",
+    "A.SECTUMSEMPRA..O",
+    "M.T.O.S..B..A.M.N",
+    "ANELLO.GNOMO..A.E",
+    "N.I.O.G..L....G.R",
+    "D.N...RETTILOFONO",
+    "E.....O.......N..",
+    "REMUS.P.BABBANO.."
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 0,
+      "testo": "Il legno della bacchetta leggendaria associata a uno dei Doni della Morte."
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 3,
+      "testo": "Rivale biondo di Serpeverde, figlio di Lucius e Narcissa Malfoy"
+    },
+    {
+      "numero": 3,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 5,
+      "testo": "Figg, vicina di casa dei Dursley e Magono legata all'Ordine della Fenice."
+    },
+    {
+      "numero": 4,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 12,
+      "testo": "La formula completa dell'anatema che uccide."
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 14,
+      "testo": "L'ex funzionario del MACUSA passato dalla parte di Grindelwald"
+    },
+    {
+      "numero": 6,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 0,
+      "testo": "I quattro amici di Hogwarts: Ramoso, Felpato, Lunastorta e Codaliscia"
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 6,
+      "testo": "L'incantesimo che trasforma un Molliccio in qualcosa di ridicolo, privandolo del suo potere."
+    },
+    {
+      "numero": 8,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 9,
+      "testo": "Il cognome dell'Auror Kingsley, membro dell'Ordine e futuro Ministro della Magia"
+    },
+    {
+      "numero": 9,
+      "direzione": "orizzontale",
+      "riga": 4,
+      "colonna": 11,
+      "testo": "Il guardiacaccia di Hogwarts, amico di draghi e creature pericolose"
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 4,
+      "testo": "Il binocolo magico che permette di rivedere le azioni e rallentare le partite di Quidditch."
+    },
+    {
+      "numero": 11,
+      "direzione": "verticale",
+      "riga": 6,
+      "colonna": 2,
+      "testo": "Il cognome delle sorelle Auror Tina e Queenie nella New York del 1926"
+    },
+    {
+      "numero": 12,
+      "direzione": "orizzontale",
+      "riga": 6,
+      "colonna": 8,
+      "testo": "La sorella di zio Vernon, gonfiata accidentalmente da Harry"
+    },
+    {
+      "numero": 13,
+      "direzione": "verticale",
+      "riga": 6,
+      "colonna": 16,
+      "testo": "La casa di Hogwarts fondata da Priscilla, che valorizza intelligenza e ingegno"
+    },
+    {
+      "numero": 14,
+      "direzione": "verticale",
+      "riga": 8,
+      "colonna": 0,
+      "testo": "Il cognome dello studioso di creature magiche autore del celebre manuale"
+    },
+    {
+      "numero": 15,
+      "direzione": "orizzontale",
+      "riga": 8,
+      "colonna": 9,
+      "testo": "L'elfo domestico anziano della casa dei Black"
+    },
+    {
+      "numero": 16,
+      "direzione": "orizzontale",
+      "riga": 10,
+      "colonna": 2,
+      "testo": "Incantesimo oscuro ideato da Piton che ferisce a morte"
+    },
+    {
+      "numero": 17,
+      "direzione": "verticale",
+      "riga": 11,
+      "colonna": 14,
+      "testo": "Chi nasce da genitori magici ma non possiede poteri, come Arabella Figg."
+    },
+    {
+      "numero": 18,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 0,
+      "testo": "Il gioiello Horcrux maledetto della famiglia Marvolo Gaunt"
+    },
+    {
+      "numero": 19,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 7,
+      "testo": "Parassita dei giardini dei Weasley lanciato in aria"
+    },
+    {
+      "numero": 20,
+      "direzione": "verticale",
+      "riga": 13,
+      "colonna": 6,
+      "testo": "Il fratellastro gigante di Hagrid nascosto nella Foresta Proibita"
+    },
+    {
+      "numero": 21,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 6,
+      "testo": "Strega o mago dotato del raro dono di comprendere e parlare con i serpenti"
+    },
+    {
+      "numero": 22,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 0,
+      "testo": "Il professore di Difesa contro le Arti Oscure, licantropo (Lupin)"
+    },
+    {
+      "numero": 23,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 8,
+      "testo": "Chiunque non possieda poteri magici; termine usato dai maghi per i non magici"
+    }
+  ]
+}

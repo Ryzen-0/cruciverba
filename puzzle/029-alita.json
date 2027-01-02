@@ -1,0 +1,603 @@
+{
+  "id": "029-alita",
+  "titolo": "Alita 029",
+  "sottotitolo": "Battle Angel Alita, Last Order e Mars Chronicle",
+  "difficolta": "Molto difficile",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2027-01-02",
+  "griglia": {
+    "righe": 15,
+    "colonne": 15,
+    "caselleNere": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        13
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        7,
+        14
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        7
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        11,
+        9
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        14
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        7
+      ],
+      [
+        13,
+        9
+      ],
+      [
+        13,
+        10
+      ],
+      [
+        13,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        14,
+        11
+      ],
+      [
+        14,
+        12
+      ],
+      [
+        14,
+        14
+      ]
+    ]
+  },
+  "soluzione": [
+    "..SPUTNIK.P.Q.Z",
+    "...S......I.U.A",
+    "LEVIATHAN.L.T.P",
+    "...C.....KAGURA",
+    ".ZWOLF..C.S.A.N",
+    "...M...PLUTONE.",
+    "GINEVRA.O.R.G..",
+    "R..T....N.O..T.",
+    "A.GRUNTHAL.C.U.",
+    "V..I....Z..Y.N.",
+    "I..A....I..B.G.",
+    "T.....G.O..O.U.",
+    "A....JEANVARES.",
+    "......N.E..G.K.",
+    "KUNSTLER.....A."
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 2,
+      "testo": "Il calendario adottato nella cronologia del seguito, il cui conteggio parte dal lancio del primo satellite artificiale."
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 3,
+      "testo": "La capacità di Kaos di percepire il passato degli oggetti attraverso il contatto."
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 10,
+      "testo": "La struttura marziana che richiede riparazioni e diventa parte del destino delle bambine."
+    },
+    {
+      "numero": 4,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 12,
+      "testo": "La capitana dei Guntroll, cyborg esperta di arti marziali cinesi e impegnata nella tutela dei bambini."
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 14,
+      "testo": "Il cacciatore di taglie cibernetico che sviluppa un'ossessione per la guerriera."
+    },
+    {
+      "numero": 6,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 0,
+      "testo": "La colonia spaziale raggiunta durante il lungo viaggio oltre la città sospesa."
+    },
+    {
+      "numero": 7,
+      "direzione": "orizzontale",
+      "riga": 3,
+      "colonna": 9,
+      "testo": "La principessa marziana coinvolta nei misteri sulle origini di Yoko."
+    },
+    {
+      "numero": 8,
+      "direzione": "orizzontale",
+      "riga": 4,
+      "colonna": 1,
+      "testo": "La compagna di battaglia inseparabile che fa parte del gruppo di alleati diretto su Jeru."
+    },
+    {
+      "numero": 9,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 8,
+      "testo": "La tecnica con cui vengono prodotti nuovi corpi per ospitare copie della stessa coscienza."
+    },
+    {
+      "numero": 10,
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 7,
+      "testo": "Il corpo celeste dove il governatore di Jeru catturò un celebre scienziato per impadronirsi del suo biochip cerebrale."
+    },
+    {
+      "numero": 11,
+      "direzione": "orizzontale",
+      "riga": 6,
+      "colonna": 0,
+      "testo": "Il nome del programma-virus inserito da Yoko nel supercomputer di Salem."
+    },
+    {
+      "numero": 11,
+      "direzione": "verticale",
+      "riga": 6,
+      "colonna": 0,
+      "testo": "La forza fisica che condiziona le tecniche marziali concepite per gli ambienti senza peso."
+    },
+    {
+      "numero": 12,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 13,
+      "testo": "Il modulo cyborg definitivo schierato dalla squadra del pianeta Giove."
+    },
+    {
+      "numero": 13,
+      "direzione": "orizzontale",
+      "riga": 8,
+      "colonna": 2,
+      "testo": "Il plotone di guerrieri marziani esperti nell'antica disciplina di combattimento."
+    },
+    {
+      "numero": 14,
+      "direzione": "verticale",
+      "riga": 8,
+      "colonna": 11,
+      "testo": "L'essere il cui corpo combina componenti biologiche e meccaniche."
+    },
+    {
+      "numero": 15,
+      "direzione": "verticale",
+      "riga": 11,
+      "colonna": 6,
+      "testo": "Il progetto di ingegneria biologica nato a Salem per creare scienziati dotati di intelligenza eccezionale."
+    },
+    {
+      "numero": 16,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 5,
+      "testo": "Il primo scienziato di Salem a fornire al governatore un biochip dei ricercatori pazzi."
+    },
+    {
+      "numero": 17,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 0,
+      "testo": "Il termine tedesco usato per indicare chi pratica l’arte marziale Panzer Kunst."
+    }
+  ]
+}

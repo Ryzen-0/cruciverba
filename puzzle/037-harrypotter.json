@@ -1,0 +1,767 @@
+{
+  "id": "037-harrypotter",
+  "titolo": "Harry Potter 037",
+  "sottotitolo": "Cruciverba a tema Harry Potter",
+  "difficolta": "Alta",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2027-01-02",
+  "griglia": {
+    "righe": 17,
+    "colonne": 17,
+    "caselleNere": [
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        0,
+        13
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        12
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        4,
+        15
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        6,
+        15
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        16
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        11,
+        14
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        12,
+        8
+      ],
+      [
+        12,
+        9
+      ],
+      [
+        12,
+        11
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        6
+      ],
+      [
+        13,
+        7
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        9
+      ],
+      [
+        13,
+        11
+      ],
+      [
+        13,
+        12
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        14,
+        3
+      ],
+      [
+        14,
+        4
+      ],
+      [
+        14,
+        5
+      ],
+      [
+        14,
+        6
+      ],
+      [
+        14,
+        14
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        15,
+        3
+      ],
+      [
+        15,
+        4
+      ],
+      [
+        15,
+        5
+      ],
+      [
+        15,
+        6
+      ],
+      [
+        15,
+        7
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        15,
+        9
+      ],
+      [
+        15,
+        11
+      ],
+      [
+        15,
+        12
+      ],
+      [
+        15,
+        13
+      ],
+      [
+        15,
+        14
+      ],
+      [
+        15,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        16,
+        8
+      ]
+    ]
+  },
+  "soluzione": [
+    "YUSUF......J.....",
+    "..P..TRIBUNALE..C",
+    "B.E........M..M.R",
+    "I.T....STUPEFICIO",
+    "N.T........S..G.S",
+    "N.R..LUCIUS...R.T",
+    "SCOPA..R......A.A",
+    "....N.LEGILIMENS.",
+    "..H.T..D......I.B",
+    ".POZIONE.FOLLETTO",
+    "M.G.D..N......T.C",
+    "A.S.O.SCORPIUS..C",
+    "COMETA.E..L.....I",
+    "U.E.O.....U.....N",
+    "S.A....PROFETA..O",
+    "A.D.......F......",
+    ".GEMINIO.CARAMELL"
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 0,
+      "testo": "Il mago franco-senegalese Kama sulle tracce di Credence"
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 2,
+      "testo": "Lo spirito di un mago defunto che resta a Hogwarts; il più noto è il fantasma di Grifondoro"
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 11,
+      "testo": "Il padre di Harry, Animago cervo e membro dell'Ordine"
+    },
+    {
+      "numero": 4,
+      "direzione": "orizzontale",
+      "riga": 1,
+      "colonna": 5,
+      "testo": "La corte del Wizengamot che giudica i crimini magici"
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 16,
+      "testo": "Il topo da compagnia di Ron Weasley, in realtà l'Animago Peter Minus"
+    },
+    {
+      "numero": 6,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 0,
+      "testo": "L'unico docente fantasma di Storia della Magia"
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 14,
+      "testo": "Il cognome italiano della professoressa Minerva, vicedirettrice e direttrice di Grifondoro"
+    },
+    {
+      "numero": 8,
+      "direzione": "orizzontale",
+      "riga": 3,
+      "colonna": 7,
+      "testo": "Lo schiantesimo che stordisce l'avversario"
+    },
+    {
+      "numero": 9,
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 5,
+      "testo": "Il patriarca dei Malfoy, a lungo influente al Ministero"
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 7,
+      "testo": "Il giovane tormentato la cui vera identità è legata a un segreto della famiglia Silente."
+    },
+    {
+      "numero": 11,
+      "direzione": "orizzontale",
+      "riga": 6,
+      "colonna": 0,
+      "testo": "Lo strumento volante; la prima di Harry fu una Nimbus 2000"
+    },
+    {
+      "numero": 12,
+      "direzione": "verticale",
+      "riga": 6,
+      "colonna": 4,
+      "testo": "Rimedio contro veleni e pozioni alterate"
+    },
+    {
+      "numero": 13,
+      "direzione": "orizzontale",
+      "riga": 7,
+      "colonna": 6,
+      "testo": "Chi pratica l'arte di leggere o invadere le menti"
+    },
+    {
+      "numero": 14,
+      "direzione": "verticale",
+      "riga": 8,
+      "colonna": 2,
+      "testo": "Villaggio vicino a Hogwarts"
+    },
+    {
+      "numero": 15,
+      "direzione": "verticale",
+      "riga": 8,
+      "colonna": 16,
+      "testo": "La piccola sfera d'oro alata del Quidditch che Harry catturò al primo anno"
+    },
+    {
+      "numero": 16,
+      "direzione": "orizzontale",
+      "riga": 9,
+      "colonna": 1,
+      "testo": "Il liquido magico da bere o da preparare nel calderone; la materia insegnata da Piton"
+    },
+    {
+      "numero": 17,
+      "direzione": "orizzontale",
+      "riga": 9,
+      "colonna": 9,
+      "testo": "Creatura industriosa che gestisce la banca Gringott"
+    },
+    {
+      "numero": 18,
+      "direzione": "verticale",
+      "riga": 10,
+      "colonna": 0,
+      "testo": "Il congresso magico degli Stati Uniti d'America"
+    },
+    {
+      "numero": 19,
+      "direzione": "orizzontale",
+      "riga": 11,
+      "colonna": 6,
+      "testo": "Il figlio di Draco Malfoy, amico inseparabile di Albus Severus"
+    },
+    {
+      "numero": 20,
+      "direzione": "verticale",
+      "riga": 11,
+      "colonna": 10,
+      "testo": "La palla rossa del Quidditch lanciata negli anelli"
+    },
+    {
+      "numero": 21,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 0,
+      "testo": "Marchio storico di scope da Quidditch"
+    },
+    {
+      "numero": 22,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 7,
+      "testo": "La Gazzetta del mondo magico, il quotidiano più letto dai maghi"
+    },
+    {
+      "numero": 23,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 1,
+      "testo": "Crea duplicati magici di un oggetto"
+    },
+    {
+      "numero": 24,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 9,
+      "testo": "Il Ministro della Magia ossessionato dalla poltrona"
+    }
+  ]
+}

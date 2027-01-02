@@ -1,0 +1,742 @@
+{
+  "id": "044-warcraft",
+  "titolo": "World of Warcraft 044",
+  "sottotitolo": "",
+  "difficolta": "Alta",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2027-01-02",
+  "griglia": {
+    "righe": 17,
+    "colonne": 17,
+    "caselleNere": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        2,
+        16
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        3,
+        16
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        16
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        5,
+        16
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        6,
+        15
+      ],
+      [
+        6,
+        16
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        12,
+        8
+      ],
+      [
+        12,
+        9
+      ],
+      [
+        12,
+        10
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        13,
+        6
+      ],
+      [
+        13,
+        7
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        9
+      ],
+      [
+        13,
+        11
+      ],
+      [
+        13,
+        12
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        14,
+        3
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        15,
+        3
+      ],
+      [
+        15,
+        4
+      ],
+      [
+        15,
+        5
+      ],
+      [
+        15,
+        6
+      ],
+      [
+        15,
+        7
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        15,
+        9
+      ],
+      [
+        15,
+        11
+      ],
+      [
+        15,
+        12
+      ],
+      [
+        15,
+        13
+      ],
+      [
+        15,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        16,
+        9
+      ],
+      [
+        16,
+        11
+      ],
+      [
+        16,
+        12
+      ],
+      [
+        16,
+        13
+      ],
+      [
+        16,
+        14
+      ],
+      [
+        16,
+        15
+      ],
+      [
+        16,
+        16
+      ]
+    ]
+  },
+  "soluzione": [
+    "..S....INCURSIONE",
+    ".BAINE......P....",
+    "..C...NERUBIANI..",
+    "..E......R..D....",
+    ".ORCO.SHALAMAYNE.",
+    "..D......O..D....",
+    ".MONTEHYJAL.E.Q..",
+    "T.T..R...T..B.U.W",
+    "E.E..B.N.R..A.E.R",
+    "M....A.Z.O..N.L.A",
+    "PORTALEOSCURO.T.T",
+    "I.E..I.T.E....H.H",
+    "ORIBOS.H...QIRAJI",
+    "N.E..M....O...L.O",
+    "E.T.FONTEFREDDA.N",
+    "R.T.......D...S..",
+    "O.ILLIDAN.A......"
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 2,
+      "testo": "La classe che padroneggia sia la magia sacra sia le arti dell'Ombra."
+    },
+    {
+      "numero": 2,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 7,
+      "testo": "L'attività di gruppo su larga scala in cui si affrontano boss molto potenti."
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 12,
+      "testo": "L'ordine di cavalieri della morte che si ribellò al controllo del Re dei Lich."
+    },
+    {
+      "numero": 4,
+      "direzione": "orizzontale",
+      "riga": 1,
+      "colonna": 1,
+      "testo": "Il figlio di Cairne che guida il popolo tauren da Picco del Tuono."
+    },
+    {
+      "numero": 5,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 6,
+      "testo": "L'antico popolo aracnide sotterraneo coinvolto nelle trame del sottosuolo"
+    },
+    {
+      "numero": 6,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 9,
+      "testo": "L'ascia leggendaria impugnata da Grommash e tramandata nella sua famiglia."
+    },
+    {
+      "numero": 7,
+      "direzione": "orizzontale",
+      "riga": 4,
+      "colonna": 1,
+      "testo": "La razza guerriera originaria di Draenor, legata alla cultura dei clan e allo sciamanesimo."
+    },
+    {
+      "numero": 8,
+      "direzione": "orizzontale",
+      "riga": 4,
+      "colonna": 6,
+      "testo": "La spada composta da due lame che apparteneva al re Varian Wrynn."
+    },
+    {
+      "numero": 9,
+      "direzione": "orizzontale",
+      "riga": 6,
+      "colonna": 1,
+      "testo": "La montagna sacra di Kalimdor, teatro della battaglia contro Archimonde."
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 6,
+      "colonna": 5,
+      "testo": "La professione di raccolta delle piante usate soprattutto per preparare pozioni."
+    },
+    {
+      "numero": 11,
+      "direzione": "verticale",
+      "riga": 6,
+      "colonna": 14,
+      "testo": "Il regno ancestrale degli elfi del sangue, devastato dall'invasione del Flagello."
+    },
+    {
+      "numero": 12,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 0,
+      "testo": "La fortezza nelle Terre Esterne conquistata da Illidan e dai suoi alleati."
+    },
+    {
+      "numero": 13,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 16,
+      "testo": "Il giovane drago nero che cercò di guidare Azeroth verso un futuro senza la Legione."
+    },
+    {
+      "numero": 14,
+      "direzione": "verticale",
+      "riga": 8,
+      "colonna": 7,
+      "testo": "L'ultimo degli Dei Antichi a essere sconfitto, legato alla città sommersa di Ny'alotha."
+    },
+    {
+      "numero": 15,
+      "direzione": "orizzontale",
+      "riga": 10,
+      "colonna": 0,
+      "testo": "Il gigantesco passaggio dimensionale che rese possibile l'invasione orchesca di Azeroth."
+    },
+    {
+      "numero": 16,
+      "direzione": "verticale",
+      "riga": 10,
+      "colonna": 2,
+      "testo": "I non morti che si liberarono dal dominio del loro antico sovrano e seguirono Sylvanas."
+    },
+    {
+      "numero": 17,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 0,
+      "testo": "La città eterna delle Terre d'Ombra, punto d'incontro delle anime appena giunte nell'aldilà."
+    },
+    {
+      "numero": 18,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 11,
+      "testo": "Gli insettoidi che servono C'Thun e abitano le rovine di Ahn'Qiraj."
+    },
+    {
+      "numero": 19,
+      "direzione": "verticale",
+      "riga": 13,
+      "colonna": 10,
+      "testo": "La confederazione nata dall'unione di orchi, tauren, troll e altri popoli."
+    },
+    {
+      "numero": 20,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 4,
+      "testo": "La regione innevata di Kalimdor in cui vivono draghi blu e creature del gelo."
+    },
+    {
+      "numero": 21,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 2,
+      "testo": "Il cacciatore di demoni noto come Traditore, fratello di Malfurion."
+    }
+  ]
+}

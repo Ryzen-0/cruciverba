@@ -1,0 +1,592 @@
+{
+  "id": "038-signoredeglianelli",
+  "titolo": "Signore degli Anelli 038",
+  "sottotitolo": "",
+  "difficolta": "Molto difficile",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2027-01-02",
+  "griglia": {
+    "righe": 15,
+    "colonne": 15,
+    "caselleNere": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        7
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        11,
+        9
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        13,
+        6
+      ],
+      [
+        13,
+        7
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        9
+      ],
+      [
+        13,
+        11
+      ],
+      [
+        13,
+        12
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        14,
+        0
+      ],
+      [
+        14,
+        8
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        14,
+        10
+      ]
+    ]
+  },
+  "soluzione": [
+    ".G...ANCALAGON.",
+    ".O.S.T..R.....B",
+    ".R.I.H..N.NARYA",
+    ".TELPERION....L",
+    ".H.M.L..R...D.I",
+    "RADAGAST..GLOIN",
+    ".U.R.S.U..A.L..",
+    ".R.I...C..L.G.D",
+    "...L....F.A.U.E",
+    "...L.T.GONDOLIN",
+    "..AINUR.S.R.D.E",
+    "...O.M..S.I.U.T",
+    "GRANBURRONE.R.H",
+    ".....L....L...O",
+    ".BAGGINS...ADAR"
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 1,
+      "testo": "Antico appellativo con cui era noto Sauron nel Beleriand"
+    },
+    {
+      "numero": 2,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 5,
+      "testo": "Il drago alato più imponente abbattuto da Eärendil"
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 5,
+      "testo": "Erba curativa nota anche come foglia di re"
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 8,
+      "testo": "Il regno settentrionale fondato da Elendil"
+    },
+    {
+      "numero": 4,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 3,
+      "testo": "La raccolta di miti e cronache delle ere più antiche"
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 14,
+      "testo": "Nano compagno di Thorin che tenta di ricolonizzare Moria"
+    },
+    {
+      "numero": 6,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 10,
+      "testo": "L'anello elfico del Fuoco, con pietra rossa"
+    },
+    {
+      "numero": 7,
+      "direzione": "orizzontale",
+      "riga": 3,
+      "colonna": 1,
+      "testo": "L'Albero d'Argento di Valinor"
+    },
+    {
+      "numero": 8,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 12,
+      "testo": "Fortezza meridionale del Bosco Atro dove si nasconde il Negromante"
+    },
+    {
+      "numero": 9,
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 0,
+      "testo": "Lo stregone Brunastro, vicino agli animali e alle foreste"
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 7,
+      "testo": "Il casato di appartenenza del più giovane nella Compagnia"
+    },
+    {
+      "numero": 11,
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 10,
+      "testo": "Nano compagno di Thorin e padre di Gimli"
+    },
+    {
+      "numero": 11,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 10,
+      "testo": "La dama elfica dei boschi dorati, custode di Nenya"
+    },
+    {
+      "numero": 12,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 14,
+      "testo": "Il Sovrintendente di Gondor, padre di Boromir e Faramir"
+    },
+    {
+      "numero": 13,
+      "direzione": "verticale",
+      "riga": 8,
+      "colonna": 8,
+      "testo": "La gola fortificata di Helm teatro dell'assedio di Rohan"
+    },
+    {
+      "numero": 14,
+      "direzione": "verticale",
+      "riga": 9,
+      "colonna": 5,
+      "testo": "Le colline sepolcrali infestate da spiriti a est della Contea"
+    },
+    {
+      "numero": 15,
+      "direzione": "orizzontale",
+      "riga": 9,
+      "colonna": 7,
+      "testo": "La roccaforte segreta dei Noldor tra le montagne"
+    },
+    {
+      "numero": 16,
+      "direzione": "orizzontale",
+      "riga": 10,
+      "colonna": 2,
+      "testo": "Gli spiriti primordiali generati da Eru prima del mondo"
+    },
+    {
+      "numero": 17,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 0,
+      "testo": "Rivendell, la valle rifugio retta da Elrond dove si riunisce la compagnia"
+    },
+    {
+      "numero": 18,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 1,
+      "testo": "La famiglia a cui appartengono Bilbo e Frodo"
+    },
+    {
+      "numero": 19,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 11,
+      "testo": "Capo degli orchi nelle Terre del Sud nella serie televisiva"
+    }
+  ]
+}

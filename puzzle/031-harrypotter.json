@@ -1,0 +1,705 @@
+{
+  "id": "031-harrypotter",
+  "titolo": "Harry Potter 031",
+  "sottotitolo": "Cruciverba a tema Harry Potter",
+  "difficolta": "Alta",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2027-01-02",
+  "griglia": {
+    "righe": 17,
+    "colonne": 17,
+    "caselleNere": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        13
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        4,
+        15
+      ],
+      [
+        4,
+        16
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        0
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        12,
+        8
+      ],
+      [
+        12,
+        9
+      ],
+      [
+        12,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        13,
+        6
+      ],
+      [
+        13,
+        7
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        10
+      ],
+      [
+        13,
+        11
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        14,
+        3
+      ],
+      [
+        14,
+        13
+      ],
+      [
+        14,
+        14
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        15,
+        3
+      ],
+      [
+        15,
+        4
+      ],
+      [
+        15,
+        6
+      ],
+      [
+        15,
+        7
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        15,
+        10
+      ],
+      [
+        15,
+        11
+      ],
+      [
+        15,
+        13
+      ],
+      [
+        15,
+        14
+      ],
+      [
+        15,
+        15
+      ],
+      [
+        16,
+        7
+      ],
+      [
+        16,
+        16
+      ]
+    ]
+  },
+  "soluzione": [
+    "...S.W....T.M...B",
+    "..BASILISCO.A.M.E",
+    "I..N.N....R.T.E.D",
+    "N..M.G.AMORTENTIA",
+    "C.LUNA..I.E.R.A..",
+    "E..N.R..N...I.M.B",
+    "N..G.DELUMINATORE",
+    "D..O.I..S.N.L.R.A",
+    "I....U.S..C.I.F.U",
+    "OCCLUMANZIA.Z.O.X",
+    ".....L.A..N.Z.M.B",
+    ".SERPENSORTIA.A.A",
+    "..L..V.O..O.Z.G.T",
+    "..I..I...G..I.O.O",
+    "..S.POLISUCCO...N",
+    "..I..S...F..N...S",
+    "MURTLAP.NORBERTO."
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 3,
+      "testo": "L'ospedale magico di Londra per malattie e ferite incantate"
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 5,
+      "testo": "L'incantesimo che permette di far levitare oggetti."
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 10,
+      "testo": "La sommità del castello da cui cadde Silente"
+    },
+    {
+      "numero": 4,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 12,
+      "testo": "La magia per sparire da un luogo e riapparire altrove"
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 16,
+      "testo": "Il Bardo autore di una celebre raccolta di fiabe magiche"
+    },
+    {
+      "numero": 6,
+      "direzione": "orizzontale",
+      "riga": 1,
+      "colonna": 2,
+      "testo": "L'enorme serpente del fondatore di Serpeverde; il suo sguardo diretto uccide"
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 14,
+      "testo": "Strega o mago capace di mutare aspetto senza bacchetta"
+    },
+    {
+      "numero": 8,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 0,
+      "testo": "L'incantesimo che genera fiamme"
+    },
+    {
+      "numero": 9,
+      "direzione": "orizzontale",
+      "riga": 3,
+      "colonna": 7,
+      "testo": "Il filtro d'amore più potente al mondo"
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 3,
+      "colonna": 8,
+      "testo": "Il cognome di Peter, traditore dei Malandrini e Animago topo"
+    },
+    {
+      "numero": 11,
+      "direzione": "orizzontale",
+      "riga": 4,
+      "colonna": 2,
+      "testo": "La studentessa eccentrica e sognatrice di Corvonero, figlia di Xenophilius Lovegood."
+    },
+    {
+      "numero": 12,
+      "direzione": "verticale",
+      "riga": 5,
+      "colonna": 16,
+      "testo": "La scuola di magia francese partecipante al Torneo Tremaghi"
+    },
+    {
+      "numero": 13,
+      "direzione": "orizzontale",
+      "riga": 6,
+      "colonna": 5,
+      "testo": "L'oggetto magico di Silente che assorbe e restituisce la luce"
+    },
+    {
+      "numero": 14,
+      "direzione": "verticale",
+      "riga": 6,
+      "colonna": 10,
+      "testo": "Le parole pronunciate con la bacchetta per attivare un sortilegio"
+    },
+    {
+      "numero": 15,
+      "direzione": "verticale",
+      "riga": 8,
+      "colonna": 7,
+      "testo": "La creatura cleptomane attratta da monete e oggetti scintillanti"
+    },
+    {
+      "numero": 16,
+      "direzione": "orizzontale",
+      "riga": 9,
+      "colonna": 0,
+      "testo": "La disciplina per proteggere la propria mente"
+    },
+    {
+      "numero": 17,
+      "direzione": "orizzontale",
+      "riga": 11,
+      "colonna": 1,
+      "testo": "Evoca un serpente dalla bacchetta"
+    },
+    {
+      "numero": 18,
+      "direzione": "verticale",
+      "riga": 11,
+      "colonna": 2,
+      "testo": "Preparato alchemico o curativo"
+    },
+    {
+      "numero": 19,
+      "direzione": "verticale",
+      "riga": 13,
+      "colonna": 9,
+      "testo": "Corriere postale del mondo magico"
+    },
+    {
+      "numero": 20,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 4,
+      "testo": "Elisir per cambiare aspetto"
+    },
+    {
+      "numero": 21,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 0,
+      "testo": "Il roditore simile a un ratto con escrescenze sul dorso"
+    },
+    {
+      "numero": 22,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 8,
+      "testo": "Il cucciolo di drago Dorsorugoso di Norvegia allevato da Hagrid nel primo anno"
+    }
+  ]
+}

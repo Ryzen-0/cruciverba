@@ -1,0 +1,784 @@
+{
+  "id": "048-ritornoalfuturo",
+  "titolo": "Ritorno al Futuro 048",
+  "sottotitolo": "",
+  "difficolta": "Alta",
+  "autore": "generato con strumenti/genera_puzzle.py",
+  "data": "2027-01-02",
+  "griglia": {
+    "righe": 17,
+    "colonne": 17,
+    "caselleNere": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        16
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        7,
+        16
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        8,
+        16
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        9,
+        16
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        11,
+        9
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        11,
+        14
+      ],
+      [
+        11,
+        16
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        12,
+        16
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        13,
+        6
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        13,
+        9
+      ],
+      [
+        13,
+        10
+      ],
+      [
+        13,
+        11
+      ],
+      [
+        13,
+        12
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        16
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        14,
+        2
+      ],
+      [
+        14,
+        11
+      ],
+      [
+        14,
+        12
+      ],
+      [
+        14,
+        13
+      ],
+      [
+        14,
+        14
+      ],
+      [
+        14,
+        16
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        15,
+        2
+      ],
+      [
+        15,
+        4
+      ],
+      [
+        15,
+        6
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        15,
+        9
+      ],
+      [
+        15,
+        10
+      ],
+      [
+        15,
+        11
+      ],
+      [
+        15,
+        12
+      ],
+      [
+        15,
+        13
+      ],
+      [
+        15,
+        14
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        16,
+        2
+      ],
+      [
+        16,
+        3
+      ],
+      [
+        16,
+        4
+      ],
+      [
+        16,
+        5
+      ],
+      [
+        16,
+        6
+      ],
+      [
+        16,
+        15
+      ],
+      [
+        16,
+        16
+      ]
+    ]
+  },
+  "soluzione": [
+    "...FAGIANO.VERNE.",
+    ".S.U.......O....R",
+    ".C.C.STRICKLAND.O",
+    ".E.I.Q.....A....S",
+    ".R.N.U..TWINPINES",
+    "GIGAWATT...T..E.O",
+    ".F...L...FRISBEE.",
+    ".F...O.T...N..D..",
+    ".O....GANCIO..L..",
+    "...F.L.C......E..",
+    "MIGLIA.H...FLUSSO",
+    "I..I.V.I.......C.",
+    "N..P.ALMANACCO.A.",
+    "I..P.G.E.......R.",
+    "E..EINSTEIN....P.",
+    "R..R.A.R.......E.",
+    "A......OCCHIALI.."
+  ],
+  "indizi": [
+    {
+      "numero": 1,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 3,
+      "testo": "Il volatile con cui il protagonista cerca di farsi pagare una scommessa nel 1955"
+    },
+    {
+      "numero": 1,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 3,
+      "testo": "L'officina del maniscalco dove lo scienziato lavora nel 1885"
+    },
+    {
+      "numero": 2,
+      "direzione": "orizzontale",
+      "riga": 0,
+      "colonna": 11,
+      "testo": "Uno dei due figli avuti dallo scienziato nel Far West"
+    },
+    {
+      "numero": 2,
+      "direzione": "verticale",
+      "riga": 0,
+      "colonna": 11,
+      "testo": "Il foglietto distribuito da una donna per salvare la torre civica"
+    },
+    {
+      "numero": 3,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 1,
+      "testo": "La carica locale del 1885 legata alla legge e all'ordine cittadino"
+    },
+    {
+      "numero": 4,
+      "direzione": "verticale",
+      "riga": 1,
+      "colonna": 16,
+      "testo": "La tinta del gilet imbottito indossato spesso dal protagonista, scambiato per un giubbotto di salvataggio"
+    },
+    {
+      "numero": 5,
+      "direzione": "orizzontale",
+      "riga": 2,
+      "colonna": 5,
+      "testo": "Il severo preside del liceo, discendente di un tutore dell'ordine del 1885"
+    },
+    {
+      "numero": 5,
+      "direzione": "verticale",
+      "riga": 2,
+      "colonna": 5,
+      "testo": "L'ologramma del diciannovesimo capitolo cinematografico che spaventa il protagonista nel 2015"
+    },
+    {
+      "numero": 6,
+      "direzione": "orizzontale",
+      "riga": 4,
+      "colonna": 8,
+      "testo": "Il centro commerciale del 1985 nella linea temporale originaria"
+    },
+    {
+      "numero": 7,
+      "direzione": "verticale",
+      "riga": 4,
+      "colonna": 14,
+      "testo": "Il rivale sbruffone che sfida il protagonista a una gara d'auto nel futuro"
+    },
+    {
+      "numero": 8,
+      "direzione": "orizzontale",
+      "riga": 5,
+      "colonna": 0,
+      "testo": "L'unità di potenza necessaria per il salto temporale, citata nella celebre esclamazione dello scienziato"
+    },
+    {
+      "numero": 9,
+      "direzione": "orizzontale",
+      "riga": 6,
+      "colonna": 9,
+      "testo": "Il nome stampato sul piatto lanciato nel 1885 per deviare il colpo del fuorilegge"
+    },
+    {
+      "numero": 10,
+      "direzione": "verticale",
+      "riga": 7,
+      "colonna": 7,
+      "testo": "Lo strumento sul cruscotto che deve raggiungere la soglia critica per il salto temporale"
+    },
+    {
+      "numero": 11,
+      "direzione": "orizzontale",
+      "riga": 8,
+      "colonna": 6,
+      "testo": "Il cavo metallico teso fino alla cima per deviare la saetta"
+    },
+    {
+      "numero": 12,
+      "direzione": "verticale",
+      "riga": 9,
+      "colonna": 3,
+      "testo": "I vecchi giochi da bar richiamati dall'inventore per descrivere l'assemblaggio del congegno"
+    },
+    {
+      "numero": 13,
+      "direzione": "verticale",
+      "riga": 9,
+      "colonna": 5,
+      "testo": "Il pannello su cui lo scienziato disegna lo schema del continuum spaziotemporale"
+    },
+    {
+      "numero": 14,
+      "direzione": "orizzontale",
+      "riga": 10,
+      "colonna": 0,
+      "testo": "L'unità di misura legata alla soglia critica sul tachimetro"
+    },
+    {
+      "numero": 14,
+      "direzione": "verticale",
+      "riga": 10,
+      "colonna": 0,
+      "testo": "Il sito sotterraneo dove viene murato il veicolo in attesa del 1985"
+    },
+    {
+      "numero": 15,
+      "direzione": "orizzontale",
+      "riga": 10,
+      "colonna": 11,
+      "testo": "La corrente energetica che alimenta il salto temporale nella versione italiana"
+    },
+    {
+      "numero": 16,
+      "direzione": "verticale",
+      "riga": 10,
+      "colonna": 15,
+      "testo": "Le calzature del 2015 che si allacciano automaticamente"
+    },
+    {
+      "numero": 17,
+      "direzione": "orizzontale",
+      "riga": 12,
+      "colonna": 5,
+      "testo": "Il volume con i risultati sportivi dal 1950 al 2000 rubato dal bullo"
+    },
+    {
+      "numero": 18,
+      "direzione": "orizzontale",
+      "riga": 14,
+      "colonna": 3,
+      "testo": "Il cane dello scienziato, prima cavia del salto temporale di un minuto"
+    },
+    {
+      "numero": 19,
+      "direzione": "orizzontale",
+      "riga": 16,
+      "colonna": 7,
+      "testo": "La montatura futuristica indossata dai gemelli della famiglia nel 2015"
+    }
+  ]
+}
