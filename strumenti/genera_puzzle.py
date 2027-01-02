@@ -47,7 +47,7 @@ LUNGHEZZA_MIN = 3
 # Con --solo-mai-usate, sotto questa percentuale di celle bianche la griglia
 # è troppo rada (troppi buchi neri): si riprova usando anche le parole
 # già usate. È l'unico caso in cui tornano disponibili parole già impiegate.
-DENSITA_MINIMA = 50
+DENSITA_MINIMA = 45
 CARTELLA_POOL = Path(__file__).resolve().parent / "pool"
 CARTELLA_PUZZLE = CARTELLA_POOL.parent.parent / "puzzle"
 POOL_PREDEFINITO = CARTELLA_POOL / "natale.json"

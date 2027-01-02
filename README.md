@@ -148,7 +148,7 @@ Note:
    senza ripetere le parole già usate (le statistiche aggiornate sono in
    `statistiche.html`).
    Se però le parole mai usate sono poche e la griglia resta troppo rada
-   (sotto il 50% di celle bianche, troppi buchi neri), il generatore
+   (sotto il 45% di celle bianche, troppi buchi neri), il generatore
    riprova automaticamente con tutto il pool, ammettendo anche le parole
    già usate: è l'unico caso in cui queste tornano disponibili.
    Il seed è riproducibile: stesso seed + stesso pool = stesso puzzle.
