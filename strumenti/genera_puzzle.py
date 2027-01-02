@@ -44,6 +44,10 @@ from pathlib import Path
 # ---------------------------------------------------------------------------
 
 LUNGHEZZA_MIN = 3
+# Con --solo-mai-usate, sotto questa percentuale di celle bianche la griglia
+# è troppo rada (troppi buchi neri): si riprova usando anche le parole
+# già usate. È l'unico caso in cui tornano disponibili parole già impiegate.
+DENSITA_MINIMA = 50
 CARTELLA_POOL = Path(__file__).resolve().parent / "pool"
 CARTELLA_PUZZLE = CARTELLA_POOL.parent.parent / "puzzle"
 POOL_PREDEFINITO = CARTELLA_POOL / "natale.json"
@@ -508,12 +512,16 @@ def main():
     ap.add_argument("--solo-mai-usate", action="store_true",
                     help="con un singolo pool: piazza solo le parole non comparse "
                          "in nessun puzzle con lo stesso tema (puzzle/NNN-tema.json); "
-                         "utile per un nuovo puzzle dello stesso tema")
+                         "utile per un nuovo puzzle dello stesso tema. Se la griglia "
+                         "resta troppo rada (sotto il "
+                         f"{DENSITA_MINIMA}%% di celle bianche) riprova ammettendo "
+                         "anche le parole già usate")
     args = ap.parse_args()
 
     percorsi_pool = [Path(p) for p in args.pool] if args.pool else [POOL_PREDEFINITO]
     pool = carica_pool_multiple(percorsi_pool)
     print(f"Pool: {', '.join(str(p) for p in percorsi_pool)} — {len(pool)} parole")
+    pool_completo = pool  # serve per il fallback di --solo-mai-usate (più sotto)
     if args.solo_mai_usate:
         if len(percorsi_pool) != 1:
             errore("--solo-mai-usate richiede un singolo pool "
@@ -529,18 +537,53 @@ def main():
               + (f" — escluse {escluse} parole già usate" if escluse else ""))
         pool = mai_usate
     limite = max(args.righe, args.colonne)
-    troppo_lunghe = [p for p, _ in pool if len(p) > limite]
+    troppo_lunghe = [p for p, _ in pool_completo if len(p) > limite]
     if troppo_lunghe:
         print(f"Avviso: parole più lunghe della griglia ({limite}), "
               f"non piazzabili: {', '.join(troppo_lunghe)}")
+        pool_completo = [voce for voce in pool_completo if len(voce[0]) <= limite]
         pool = [voce for voce in pool if len(voce[0]) <= limite]
     rng = random.Random(args.seed)
 
-    migliore = None
-    for _ in range(max(1, args.tentativi)):
-        candidato = prova(rng, pool, args.righe, args.colonne)
-        if migliore is None or candidato[0] > migliore[0]:
-            migliore = candidato
+    def genera(pool_corrente):
+        """Esegue --tentativi prove con il pool indicato e restituisce il migliore."""
+        migliore = None
+        for _ in range(max(1, args.tentativi)):
+            candidato = prova(rng, pool_corrente, args.righe, args.colonne)
+            if migliore is None or candidato[0] > migliore[0]:
+                migliore = candidato
+        return migliore
+
+    def celle_bianche(di_migliore):
+        gr = di_migliore[1][0]
+        return sum(1 for riga in gr for ch in riga if ch is not None)
+
+    # Se il pool "mai usate" è vuoto (ad es. tutte le parole rimaste sono più
+    # lunghe della griglia), col --solo-mai-usate si passa direttamente al
+    # pool completo, invece di crashare.
+    if not pool and args.solo_mai_usate and pool_completo:
+        print("Nessuna parola mai usata piazzabile in questa griglia: "
+              "provo con tutto il pool, anche le parole già usate")
+        pool = pool_completo
+    if not pool:
+        errore("il pool non contiene parole piazzabili in questa griglia")
+
+    migliore = genera(pool)
+
+    # Fallback: con --solo-mai-usate, se le parole mai usate sono poche e la
+    # griglia resta troppo rada (troppi buchi neri), si riprova ammettendo
+    # anche le parole già usate. È l'unico caso in cui tornano disponibili.
+    if args.solo_mai_usate and pool_completo is not pool:
+        densita = 100 * celle_bianche(migliore) // (args.righe * args.colonne)
+        if densita < DENSITA_MINIMA:
+            print(f"Griglia troppo rada ({densita}% di celle bianche, sotto la "
+                  f"soglia del {DENSITA_MINIMA}%): riprovo con tutto il pool, "
+                  f"anche le parole già usate")
+            candidato = genera(pool_completo)
+            if ((celle_bianche(candidato), len(candidato[2]))
+                    > (celle_bianche(migliore), len(migliore[2]))):
+                migliore = candidato
+                pool = pool_completo
     punteggio, stato, piazzamenti = migliore
     griglia = stato[0]
 
@@ -566,7 +609,8 @@ def main():
 
     tot_caselle = sum(1 for riga in griglia for ch in riga if ch is not None)
     print(f"Griglia {args.righe}x{args.colonne} — parole piazzate: {len(piazzamenti)}/{len(pool)}")
-    print(f"Lettere: {tot_caselle} — punteggio: {punteggio} — seed: {args.seed}")
+    print(f"Lettere: {tot_caselle} ({100 * tot_caselle // (args.righe * args.colonne)}% "
+          f"celle bianche) — punteggio: {punteggio} — seed: {args.seed}")
     print()
     stampa_griglia(griglia, args.righe, args.colonne)
     print()
